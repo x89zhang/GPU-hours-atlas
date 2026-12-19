@@ -1,40 +1,40 @@
 ## 1. Compute Statistics by Research Area
 
-| Research Area | Surveyed Papers | Included Papers | Measured Stage | Range (GPU-hours) | Mean (GPU-hours) | Median (GPU-hours) | Estimated Papers | Estimated Mean (GPU-hours) | Estimated Median (GPU-hours) | Combined Mean (GPU-hours) | Combined Median (GPU-hours) |
-|---|---:|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Benchmarking and Evaluation Methodology | 109 | 50 | One full evaluation run (CPU or light GPU) | 0–94,900 | 3,206 | 53 | 59 | 584 | 100 | 1,787 | 100 |
-| Causal Discovery and Dynamical Systems | 12 | 10 | One full experiment run | 0–480 | 53 | 2 | 2 | 5 | 5 | 45 | 2 |
-| Interpretability: Probing, Steering and Intervention | 79 | 43 | Activation extraction + probe / intervention experiments | 0–16,500 | 448 | 6 | 36 | 66 | 20 | 274 | 10 |
-| Efficient Inference | 309 | 206 | Data collection / calibration / training of the method | 0–3,000 | 129 | 7 | 103 | 124 | 11 | 128 | 8 |
-| Agent Failure Attribution and Repair | 7 | 3 | One repair pipeline (editing or SFT→DPO→GRPO) | 1–38 | 20 | 22 | 4 | 62 | 50 | 44 | 50 |
-| Multi-Agent Communication and Debate Analysis | 7 | 3 | Inference-only analysis | 0–180 | 60 | 0 | 4 | 94 | 28 | 79 | 25 |
-| Agent Self-Evolution and Search (frozen LLMs) | 101 | 47 | One evolution / search run (local GPU only) | 0–5,000 | 227 | 28 | 54 | 669 | 55 | 463 | 43 |
-| Multi-Agent System Design and Orchestration | 36 | 21 | One design search or orchestrator training run | 0–1,900 | 216 | 10 | 15 | 837 | 10 | 475 | 10 |
-| Harness Learning and Harness–Model Co-Evolution | 29 | 21 | One full training run | 4–1,920 | 646 | 310 | 8 | 275 | 210 | 544 | 300 |
-| Agent Reinforcement Learning | 187 | 113 | One training pipeline | 5–25,000 | 1,655 | 318 | 74 | 649 | 250 | 1,257 | 300 |
-| Multi-Agent / Multi-Role Reinforcement Learning | 30 | 22 | One training pipeline | 7–3,000 | 557 | 282 | 8 | 264 | 300 | 479 | 292 |
-| Preference Optimization and Unlearning | 90 | 51 | Data generation + optimization | <1–2,500 | 207 | 14 | 39 | 68 | 40 | 147 | 21 |
-| On-Policy Distillation | 184 | 113 | Full pipeline incl. teacher preparation | <1–5,300 | 315 | 68 | 71 | 190 | 100 | 266 | 94 |
-| Reinforcement Learning for Reasoning | 168 | 90 | One training run | <1–13,700 | 754 | 175 | 78 | 371 | 250 | 576 | 249 |
-| Multimodal and Embodied Models | 357 | 218 | One training / adaptation run | <1–133,000 | 3,045 | 150 | 139 | 744 | 150 | 2,149 | 150 |
-| Diffusion and Visual Generative Models | 433 | 276 | One training / distillation run | <1–390,000 | 4,729 | 155 | 157 | 2,312 | 200 | 3,853 | 200 |
-| Continual Learning and Knowledge Distillation | 49 | 28 | One training run | <1–5,000 | 264 | 13 | 21 | 90 | 20 | 190 | 20 |
-| LLM Pretraining, Architecture and Scaling | 203 | 90 | One pretraining / architecture training run | 0–127,000 | 3,804 | 284 | 113 | 6,864 | 360 | 5,507 | 300 |
-| LLM Fine-Tuning and Adaptation | 124 | 73 | One fine-tuning / adaptation run | 0–6,400 | 289 | 13 | 51 | 191 | 20 | 249 | 16 |
-| Reasoning and Test-Time Methods (non-RL) | 54 | 23 | One training run or full test-time experiment | <1–516 | 109 | 13 | 31 | 167 | 50 | 143 | 34 |
-| Retrieval, RAG and LLM Applications | 78 | 37 | One training run or full pipeline | 0–2,688 | 277 | 96 | 41 | 389 | 35 | 336 | 50 |
-| Safety, Security, Privacy and Fairness | 126 | 65 | One attack / defense / training run | <1–1,040 | 84 | 10 | 61 | 64 | 20 | 74 | 12 |
-| Computer Vision and 3D | 187 | 102 | One training run | <1–20,811 | 445 | 36 | 85 | 199 | 44 | 333 | 42 |
-| Representation and Self-Supervised Learning | 49 | 32 | One pretraining / training run | <1–27,648 | 1,018 | 50 | 17 | 153 | 23 | 718 | 44 |
-| Reinforcement Learning (non-LLM) | 100 | 51 | One training run | <1–2,400 | 79 | 15 | 49 | 117 | 10 | 98 | 15 |
-| Robot Learning and Autonomous Driving | 73 | 48 | One training run | <1–5,940 | 570 | 72 | 25 | 123 | 100 | 417 | 89 |
-| AI for Science and Medicine | 334 | 186 | One training run | 0–61,000 | 1,274 | 40 | 148 | 1,228 | 69 | 1,254 | 51 |
-| Time Series and Spatio-Temporal Learning | 44 | 26 | One training run | <1–1,478 | 200 | 17 | 18 | 328 | 18 | 252 | 18 |
-| Graph Learning and Geometric Deep Learning | 34 | 14 | One training run | <1–127 | 37 | 14 | 20 | 31 | 11 | 34 | 13 |
-| Learning Theory and Optimization | 49 | 21 | One full experiment run | <1–4,000 | 252 | 15 | 28 | 46 | 13 | 135 | 15 |
-| Probabilistic Methods and Uncertainty | 33 | 18 | One full experiment run | 0–2,640 | 165 | 4 | 15 | 32 | 20 | 105 | 10 |
-| Audio, Speech and Music | 26 | 17 | One training run | 0–14,208 | 2,577 | 80 | 9 | 457 | 300 | 1,843 | 200 |
-| Other Applications | 102 | 61 | One training run | 0–10,000 | 328 | 10 | 41 | 51 | 20 | 217 | 14 |
+| Research Area | Surveyed Papers | Included Papers | Measured Stage | Range (GPU-hours) | Mean (GPU-hours) | Median (GPU-hours) | Estimated Papers | Estimated Mean (GPU-hours) | Estimated Median (GPU-hours) | Combined Mean (GPU-hours) | Combined Median (GPU-hours) | GPU Type Known | Combined Mean (A100-eq GPU-hours) | Combined Median (A100-eq GPU-hours) |
+|---|---:|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Benchmarking and Evaluation Methodology | 109 | 50 | One full evaluation run (CPU or light GPU) | 0–94,900 | 3,206 | 53 | 59 | 584 | 100 | 1,787 | 100 | 65 | 2,109 | 95 |
+| Causal Discovery and Dynamical Systems | 12 | 10 | One full experiment run | 0–480 | 53 | 2 | 2 | 5 | 5 | 45 | 2 | 9 | 26 | 1 |
+| Interpretability: Probing, Steering and Intervention | 79 | 43 | Activation extraction + probe / intervention experiments | 0–16,500 | 448 | 6 | 36 | 66 | 20 | 274 | 10 | 52 | 313 | 16 |
+| Efficient Inference | 309 | 206 | Data collection / calibration / training of the method | 0–3,000 | 129 | 7 | 103 | 124 | 11 | 128 | 8 | 201 | 223 | 9 |
+| Agent Failure Attribution and Repair | 7 | 3 | One repair pipeline (editing or SFT→DPO→GRPO) | 1–38 | 20 | 22 | 4 | 62 | 50 | 44 | 50 | 5 | 87 | 70 |
+| Multi-Agent Communication and Debate Analysis | 7 | 3 | Inference-only analysis | 0–180 | 60 | 0 | 4 | 94 | 28 | 79 | 25 | 5 | 89 | 25 |
+| Agent Self-Evolution and Search (frozen LLMs) | 101 | 47 | One evolution / search run (local GPU only) | 0–5,000 | 227 | 28 | 54 | 669 | 55 | 463 | 43 | 46 | 708 | 44 |
+| Multi-Agent System Design and Orchestration | 36 | 21 | One design search or orchestrator training run | 0–1,900 | 216 | 10 | 15 | 837 | 10 | 475 | 10 | 24 | 589 | 13 |
+| Harness Learning and Harness–Model Co-Evolution | 29 | 21 | One full training run | 4–1,920 | 646 | 310 | 8 | 275 | 210 | 544 | 300 | 18 | 2,010 | 951 |
+| Agent Reinforcement Learning | 187 | 113 | One training pipeline | 5–25,000 | 1,655 | 318 | 74 | 649 | 250 | 1,257 | 300 | 102 | 2,936 | 634 |
+| Multi-Agent / Multi-Role Reinforcement Learning | 30 | 22 | One training pipeline | 7–3,000 | 557 | 282 | 8 | 264 | 300 | 479 | 292 | 19 | 1,311 | 808 |
+| Preference Optimization and Unlearning | 90 | 51 | Data generation + optimization | <1–2,500 | 207 | 14 | 39 | 68 | 40 | 147 | 21 | 49 | 218 | 34 |
+| On-Policy Distillation | 184 | 113 | Full pipeline incl. teacher preparation | <1–5,300 | 315 | 68 | 71 | 190 | 100 | 266 | 94 | 89 | 683 | 184 |
+| Reinforcement Learning for Reasoning | 168 | 90 | One training run | <1–13,700 | 754 | 175 | 78 | 371 | 250 | 576 | 249 | 88 | 1,732 | 634 |
+| Multimodal and Embodied Models | 357 | 218 | One training / adaptation run | <1–133,000 | 3,045 | 150 | 139 | 744 | 150 | 2,149 | 150 | 247 | 6,433 | 177 |
+| Diffusion and Visual Generative Models | 433 | 276 | One training / distillation run | <1–390,000 | 4,729 | 155 | 157 | 2,312 | 200 | 3,853 | 200 | 287 | 6,175 | 241 |
+| Continual Learning and Knowledge Distillation | 49 | 28 | One training run | <1–5,000 | 264 | 13 | 21 | 90 | 20 | 190 | 20 | 28 | 534 | 23 |
+| LLM Pretraining, Architecture and Scaling | 203 | 90 | One pretraining / architecture training run | 0–127,000 | 3,804 | 284 | 113 | 6,864 | 360 | 5,507 | 300 | 122 | 15,581 | 900 |
+| LLM Fine-Tuning and Adaptation | 124 | 73 | One fine-tuning / adaptation run | 0–6,400 | 289 | 13 | 51 | 191 | 20 | 249 | 16 | 74 | 428 | 16 |
+| Reasoning and Test-Time Methods (non-RL) | 54 | 23 | One training run or full test-time experiment | <1–516 | 109 | 13 | 31 | 167 | 50 | 143 | 34 | 27 | 397 | 103 |
+| Retrieval, RAG and LLM Applications | 78 | 37 | One training run or full pipeline | 0–2,688 | 277 | 96 | 41 | 389 | 35 | 336 | 50 | 47 | 432 | 50 |
+| Safety, Security, Privacy and Fairness | 126 | 65 | One attack / defense / training run | <1–1,040 | 84 | 10 | 61 | 64 | 20 | 74 | 12 | 77 | 115 | 12 |
+| Computer Vision and 3D | 187 | 102 | One training run | <1–20,811 | 445 | 36 | 85 | 199 | 44 | 333 | 42 | 133 | 432 | 38 |
+| Representation and Self-Supervised Learning | 49 | 32 | One pretraining / training run | <1–27,648 | 1,018 | 50 | 17 | 153 | 23 | 718 | 44 | 30 | 2,065 | 50 |
+| Reinforcement Learning (non-LLM) | 100 | 51 | One training run | <1–2,400 | 79 | 15 | 49 | 117 | 10 | 98 | 15 | 60 | 100 | 13 |
+| Robot Learning and Autonomous Driving | 73 | 48 | One training run | <1–5,940 | 570 | 72 | 25 | 123 | 100 | 417 | 89 | 53 | 514 | 67 |
+| AI for Science and Medicine | 334 | 186 | One training run | 0–61,000 | 1,274 | 40 | 148 | 1,228 | 69 | 1,254 | 51 | 221 | 2,987 | 64 |
+| Time Series and Spatio-Temporal Learning | 44 | 26 | One training run | <1–1,478 | 200 | 17 | 18 | 328 | 18 | 252 | 18 | 30 | 494 | 26 |
+| Graph Learning and Geometric Deep Learning | 34 | 14 | One training run | <1–127 | 37 | 14 | 20 | 31 | 11 | 34 | 13 | 21 | 29 | 9 |
+| Learning Theory and Optimization | 49 | 21 | One full experiment run | <1–4,000 | 252 | 15 | 28 | 46 | 13 | 135 | 15 | 24 | 151 | 16 |
+| Probabilistic Methods and Uncertainty | 33 | 18 | One full experiment run | 0–2,640 | 165 | 4 | 15 | 32 | 20 | 105 | 10 | 19 | 34 | 9 |
+| Audio, Speech and Music | 26 | 17 | One training run | 0–14,208 | 2,577 | 80 | 9 | 457 | 300 | 1,843 | 200 | 19 | 4,977 | 196 |
+| Other Applications | 102 | 61 | One training run | 0–10,000 | 328 | 10 | 41 | 51 | 20 | 217 | 14 | 55 | 818 | 13 |
 
 ## 2. Surveyed Papers
 
@@ -140,6 +140,9 @@
 - When the main method is run at several scales or settings, the mean is used and the range is noted.
 - **[ … ]** means not included in the statistics: nothing reported, only a partial stage (e.g. final stage only, screening only), only a whole-study total, or not confirmed to be API-only.
 - **Estimates:** papers without a usable figure get an estimate, shown as "estimate ≈N" in their bracket note and counted only in the Estimated and Combined columns. In order of preference, an estimate scales a partial or whole-study figure to one run, multiplies the stated hardware by a typical duration for that kind of run, or uses comparable papers in the same area that report a figure. API-only or CPU-only methods are estimated as 0. Treat single estimates as rough (often within a factor of 2–3); the Combined columns use all surveyed papers.
+- **GPU-hour:** one accelerator of the type the paper used, running for one hour. The raw columns mix hardware types as reported.
+- **A100-equivalent (A100-eq):** each value is multiplied by the GPU's dense BF16 peak throughput relative to an A100 (312 TFLOPS). The GPU type comes from the paper's own figures where stated. For papers with no stated type (about 38%, mostly estimates), the area's median conversion factor is used. "GPU Type Known" counts the papers with a stated type (or a value of 0). Mixed-hardware runs use the average factor.
+- **Conversion factors (× A100):** RTX 3090 0.23 · L20 0.38 · L4 0.39 · V100 / A10 0.4 · RTX 8000 0.42 · H20 0.47 · A40 0.48 · A6000 0.5 · RTX 4090 / A30 0.53 · L40 / RTX 6000 Ada / MI210 0.58 · RTX 5090 0.67 · TPU v5e 0.63 · TPU v4 0.88 · A100 / A800 / Ascend 910B 1.0 · L40S 1.16 · MI250 1.23 · TPU v5p 1.47 · RTX PRO 6000 1.6 · TPU v6e 2.95 · H100 / H800 / H200 / GH200 3.17 · MI300X 4.19 · B200 / GB200 / B300 / GB300 7.2. Real speedups are usually smaller than peak ratios (H100 ≈ 2–3× A100 in practice), and memory-bound work such as LLM inference and RL rollouts runs closer to parity, so H20 in particular is undervalued for rollout-heavy runs. Treat A100-eq figures as approximate.
 - **Paper coverage:** every non-withdrawn ICLR 2027 (33,171) and NeurIPS 2026 (9,085) listing on acceptodds.com was scanned. A paper is included when its reviews or author responses mention GPU time; papers that never discuss their compute (about 90% of submissions) are not listed. AAAI 2027 papers come from arXiv papers marked "AAAI 2027" whose full text states GPU time; the official AAAI list was not yet available. The original 17 areas come from the first screening; areas 18–33 were added for the full sweep.
 - **Large values:** areas that include large pretraining or video-model runs (up to several hundred thousand GPU-hours) have means far above their medians. The medians are the better guide to a typical paper.
 - **Consistency:** the first 480 papers were checked one by one; the later ~3,300 were classified and extracted in batches by the same rules, with spot checks of doubtful and very large values. Treat individual values in the later batches as somewhat less certain.
