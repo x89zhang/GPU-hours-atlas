@@ -615,13 +615,66 @@ function applyStaticLabels() {
   ps.value = psVal;
 }
 
-function switchTab(tabName) {
+function buildHash() {
+  const params = new URLSearchParams();
+  if (activeTab !== "summary") params.set("tab", activeTab);
+  if (activeTab === "summary" && sumView !== "tree") params.set("view", sumView);
+  if (activeTab === "papers") {
+    const a = document.getElementById("filter-area").value;
+    const s = document.getElementById("filter-sub").value;
+    const v = document.getElementById("filter-venue").value;
+    const st = document.getElementById("filter-status").value;
+    if (a !== "") params.set("area", a);
+    if (s !== "") params.set("sub", s);
+    if (v !== "") params.set("venue", v);
+    if (st !== "") params.set("status", st);
+  }
+  const qs = params.toString();
+  return qs ? "#" + qs : "#summary";
+}
+
+function syncUrl(push = true) {
+  const target = buildHash();
+  if (window.location.hash === target) return;
+  if (push) history.pushState(null, "", target);
+  else history.replaceState(null, "", target);
+}
+
+function applyStateFromUrl() {
+  const raw = (window.location.hash || "").replace(/^#/, "");
+  const params = new URLSearchParams(raw.includes("=") ? raw : (raw ? "tab=" + raw : ""));
+  const tab = ["summary", "papers", "analysis", "rules"].includes(params.get("tab")) ? params.get("tab") : "summary";
+  const view = params.get("view") === "flat" ? "flat" : "tree";
+
+  sumView = view;
+  document.querySelectorAll("#sum-view-seg .seg-btn").forEach(b => b.classList.toggle("active", b.dataset.view === sumView));
+  document.getElementById("sum-expand-all").style.display = sumView === "tree" ? "" : "none";
+
+  document.getElementById("filter-area").value = params.get("area") ?? "";
+  populateSubSelect();
+  document.getElementById("filter-sub").value = params.get("sub") ?? "";
+  document.getElementById("filter-venue").value = params.get("venue") ?? "";
+  document.getElementById("filter-status").value = params.get("status") ?? "";
+  paperPage = 1;
+
+  activeTab = tab;
+  document.querySelectorAll(".tab-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === tab));
+  document.querySelectorAll(".panel").forEach(p => p.classList.toggle("active", p.id === "panel-" + tab));
+
+  renderSummary();
+  renderPapers();
+  if (tab === "analysis") { setTimeout(() => { renderCharts(); resizeCharts(); }, 30); }
+}
+
+function switchTab(tabName, push = true) {
   activeTab = tabName;
   document.querySelectorAll(".tab-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === tabName));
   document.querySelectorAll(".panel").forEach(p => p.classList.toggle("active", p.id === "panel-" + tabName));
+  if (push) syncUrl(true);
   if (tabName === "analysis") { setTimeout(() => { renderCharts(); resizeCharts(); }, 30); }
 }
-document.querySelectorAll(".tab-btn").forEach(btn => btn.addEventListener("click", () => switchTab(btn.dataset.tab)));
+window.addEventListener("popstate", applyStateFromUrl);
+document.querySelectorAll(".tab-btn").forEach(btn => btn.addEventListener("click", () => switchTab(btn.dataset.tab, true)));
 document.querySelectorAll(".lang-btn").forEach(btn => btn.addEventListener("click", () => { LANG = btn.dataset.lang; renderAll(); }));
 
 // --- Table 1: Summary (Tree + Flat Sub-area View) ---
@@ -744,7 +797,7 @@ function jumpToArea(areaIdx, subIdx = "") {
   document.getElementById("filter-sub").value = subIdx === "" ? "" : String(subIdx);
   paperPage = 1;
   renderPapers();
-  switchTab("papers");
+  switchTab("papers", true);
 }
 
 document.querySelectorAll("#sum-view-seg .seg-btn").forEach(btn => {
@@ -754,6 +807,7 @@ document.querySelectorAll("#sum-view-seg .seg-btn").forEach(btn => {
     sumView = btn.dataset.view;
     document.getElementById("sum-expand-all").style.display = sumView === "tree" ? "" : "none";
     renderSummary();
+    syncUrl(true);
   });
 });
 document.getElementById("sum-expand-all").addEventListener("click", () => {
@@ -878,8 +932,11 @@ document.querySelectorAll("#papers-table thead th").forEach(th => {
     renderPapers();
   });
 });
-document.getElementById("filter-area").addEventListener("change", () => { populateSubSelect(); paperPage = 1; renderPapers(); });
-["paper-search", "filter-sub", "filter-venue", "filter-status", "page-size"].forEach(id => {
+document.getElementById("filter-area").addEventListener("change", () => { populateSubSelect(); paperPage = 1; renderPapers(); syncUrl(true); });
+["filter-sub", "filter-venue", "filter-status"].forEach(id => {
+  document.getElementById(id).addEventListener("change", () => { paperPage = 1; renderPapers(); syncUrl(true); });
+});
+["paper-search", "page-size"].forEach(id => {
   document.getElementById(id).addEventListener(id === "paper-search" ? "input" : "change", () => { paperPage = 1; renderPapers(); });
 });
 document.getElementById("page-prev").addEventListener("click", () => { paperPage = Math.max(1, paperPage - 1); renderPapers(); });
@@ -894,6 +951,7 @@ document.getElementById("paper-reset").addEventListener("click", () => {
   document.getElementById("filter-status").value = "";
   updateSortHeaders("#papers-table thead th", paperSort);
   renderPapers();
+  syncUrl(true);
 });
 
 function updateSortHeaders(thSel, state) {
@@ -1074,6 +1132,8 @@ function renderAll() {
 }
 
 renderAll();
+if (window.location.hash) applyStateFromUrl();
+else syncUrl(false);
 </script>
 </body>
 </html>
