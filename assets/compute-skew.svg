@@ -1,200 +1,200 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="836" viewBox="0 0 960 836">
 <rect width="960" height="836" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
-<text x="24" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Heavy-Tail Skew (A100-eq): Combined Median vs. Combined Mean</text>
-<text x="24" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#64748b">Sorted by Combined Median (log scale) · Longer bars indicate stronger skew from mega-scale outlier runs</text>
-<circle cx="615" cy="26" r="5" fill="#0ea5e9"/>
-<text x="625" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">Combined Median</text>
-<circle cx="740" cy="26" r="5" fill="#7c3aed"/>
-<text x="750" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">Combined Mean</text>
+<text x="24" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Single-Run vs. Whole-Paper Compute Across 33 Areas (A100-eq Median)</text>
+<text x="24" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#64748b">Sorted by Whole-Paper Median (log scale) · Whole-paper includes baselines, ablations, seeds &amp; eval (~8–14× single run)</text>
+<circle cx="605" cy="26" r="5" fill="#7c3aed"/>
+<text x="615" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">1-Run Median</text>
+<circle cx="722" cy="26" r="5" fill="#e11d48"/>
+<text x="732" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">Whole-Paper Median</text>
 <line x1="315.0" y1="62" x2="315.0" y2="798" stroke="#f1f5f9" stroke-width="1"/>
 <text x="315.0" y="822" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">1 h</text>
-<line x1="434.7" y1="62" x2="434.7" y2="798" stroke="#f1f5f9" stroke-width="1"/>
-<text x="434.7" y="822" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">10 h</text>
-<line x1="554.5" y1="62" x2="554.5" y2="798" stroke="#f1f5f9" stroke-width="1"/>
-<text x="554.5" y="822" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">100 h</text>
-<line x1="674.2" y1="62" x2="674.2" y2="798" stroke="#f1f5f9" stroke-width="1"/>
-<text x="674.2" y="822" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">1,000 h</text>
-<line x1="794.0" y1="62" x2="794.0" y2="798" stroke="#f1f5f9" stroke-width="1"/>
-<text x="794.0" y="822" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">10,000 h</text>
+<line x1="432.4" y1="62" x2="432.4" y2="798" stroke="#f1f5f9" stroke-width="1"/>
+<text x="432.4" y="822" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">10 h</text>
+<line x1="549.8" y1="62" x2="549.8" y2="798" stroke="#f1f5f9" stroke-width="1"/>
+<text x="549.8" y="822" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">100 h</text>
+<line x1="667.2" y1="62" x2="667.2" y2="798" stroke="#f1f5f9" stroke-width="1"/>
+<text x="667.2" y="822" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">1,000 h</text>
+<line x1="784.7" y1="62" x2="784.7" y2="798" stroke="#f1f5f9" stroke-width="1"/>
+<text x="784.7" y="822" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">10,000 h</text>
 <text x="303" y="83.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Harness Learning and Harness–Model Co-Evolution</text>
-<line x1="671.6" y1="79.0" x2="710.6" y2="79.0" stroke="#cbd5e1" stroke-width="2.5"/>
-<circle cx="671.6" cy="79.0" r="4.5" fill="#0ea5e9"/>
-<circle cx="710.6" cy="79.0" r="4.5" fill="#7c3aed"/>
-<text x="840" y="83.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">951 / 2,013</text>
+<line x1="664.7" y1="79.0" x2="786.0" y2="79.0" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="664.7" cy="79.0" r="4.5" fill="#7c3aed"/>
+<circle cx="786.0" cy="79.0" r="4.5" fill="#e11d48"/>
+<text x="830" y="83.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">951 → 10,261 h</text>
 <rect x="16" y="90" width="928" height="22" fill="#f8fafc"/>
 <text x="303" y="105.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Agent Reinforcement Learning</text>
-<line x1="650.5" y1="101.0" x2="722.7" y2="101.0" stroke="#cbd5e1" stroke-width="2.5"/>
-<circle cx="650.5" cy="101.0" r="4.5" fill="#0ea5e9"/>
-<circle cx="722.7" cy="101.0" r="4.5" fill="#7c3aed"/>
-<text x="840" y="105.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">634 / 2,542</text>
+<line x1="644.0" y1="101.0" x2="770.2" y2="101.0" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="644.0" cy="101.0" r="4.5" fill="#7c3aed"/>
+<circle cx="770.2" cy="101.0" r="4.5" fill="#e11d48"/>
+<text x="830" y="105.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">634 → 7,534 h</text>
 <text x="303" y="127.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Reinforcement Learning for Reasoning</text>
-<line x1="650.5" y1="123.0" x2="702.6" y2="123.0" stroke="#cbd5e1" stroke-width="2.5"/>
-<circle cx="650.5" cy="123.0" r="4.5" fill="#0ea5e9"/>
-<circle cx="702.6" cy="123.0" r="4.5" fill="#7c3aed"/>
-<text x="840" y="127.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">634 / 1,725</text>
+<line x1="644.0" y1="123.0" x2="770.2" y2="123.0" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="644.0" cy="123.0" r="4.5" fill="#7c3aed"/>
+<circle cx="770.2" cy="123.0" r="4.5" fill="#e11d48"/>
+<text x="830" y="127.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">634 → 7,534 h</text>
 <rect x="16" y="134" width="928" height="22" fill="#f8fafc"/>
-<text x="303" y="149.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">LLM Pretraining, Architecture and Scaling</text>
-<line x1="638.2" y1="145.0" x2="813.0" y2="145.0" stroke="#cbd5e1" stroke-width="2.5"/>
-<circle cx="638.2" cy="145.0" r="4.5" fill="#0ea5e9"/>
-<circle cx="813.0" cy="145.0" r="4.5" fill="#7c3aed"/>
-<text x="840" y="149.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">500 / 14,412</text>
-<text x="303" y="171.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Diffusion and Visual Generative Models</text>
-<line x1="624.0" y1="167.0" x2="772.2" y2="167.0" stroke="#cbd5e1" stroke-width="2.5"/>
-<circle cx="624.0" cy="167.0" r="4.5" fill="#0ea5e9"/>
-<circle cx="772.2" cy="167.0" r="4.5" fill="#7c3aed"/>
-<text x="840" y="171.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">381 / 6,584</text>
+<text x="303" y="149.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Multi-Agent / Multi-Role Reinforcement Learning</text>
+<line x1="614.6" y1="145.0" x2="748.5" y2="145.0" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="614.6" cy="145.0" r="4.5" fill="#7c3aed"/>
+<circle cx="748.5" cy="145.0" r="4.5" fill="#e11d48"/>
+<text x="830" y="149.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">356 → 4,921 h</text>
+<text x="303" y="171.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">LLM Pretraining, Architecture and Scaling</text>
+<line x1="631.9" y1="167.0" x2="747.0" y2="167.0" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="631.9" cy="167.0" r="4.5" fill="#7c3aed"/>
+<circle cx="747.0" cy="167.0" r="4.5" fill="#e11d48"/>
+<text x="830" y="171.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">500 → 4,777 h</text>
 <rect x="16" y="178" width="928" height="22" fill="#f8fafc"/>
-<text x="303" y="193.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Multi-Agent / Multi-Role Reinforcement Learning</text>
-<line x1="620.5" y1="189.0" x2="675.0" y2="189.0" stroke="#cbd5e1" stroke-width="2.5"/>
-<circle cx="620.5" cy="189.0" r="4.5" fill="#0ea5e9"/>
-<circle cx="675.0" cy="189.0" r="4.5" fill="#7c3aed"/>
-<text x="840" y="193.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">356 / 1,016</text>
+<text x="303" y="193.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Diffusion and Visual Generative Models</text>
+<line x1="618.0" y1="189.0" x2="743.3" y2="189.0" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="618.0" cy="189.0" r="4.5" fill="#7c3aed"/>
+<circle cx="743.3" cy="189.0" r="4.5" fill="#e11d48"/>
+<text x="830" y="193.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">381 → 4,444 h</text>
 <text x="303" y="215.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">On-Policy Distillation</text>
-<line x1="601.1" y1="211.0" x2="660.0" y2="211.0" stroke="#cbd5e1" stroke-width="2.5"/>
-<circle cx="601.1" cy="211.0" r="4.5" fill="#0ea5e9"/>
-<circle cx="660.0" cy="211.0" r="4.5" fill="#7c3aed"/>
-<text x="840" y="215.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">245 / 761</text>
+<line x1="595.5" y1="211.0" x2="730.2" y2="211.0" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="595.5" cy="211.0" r="4.5" fill="#7c3aed"/>
+<circle cx="730.2" cy="211.0" r="4.5" fill="#e11d48"/>
+<text x="830" y="215.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">245 → 3,439 h</text>
 <rect x="16" y="222" width="928" height="22" fill="#f8fafc"/>
-<text x="303" y="237.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Audio, Speech and Music</text>
-<line x1="589.5" y1="233.0" x2="761.6" y2="233.0" stroke="#cbd5e1" stroke-width="2.5"/>
-<circle cx="589.5" cy="233.0" r="4.5" fill="#0ea5e9"/>
-<circle cx="761.6" cy="233.0" r="4.5" fill="#7c3aed"/>
-<text x="840" y="237.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">196 / 5,365</text>
-<text x="303" y="259.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Multimodal and Embodied Models</text>
-<line x1="584.2" y1="255.0" x2="774.4" y2="255.0" stroke="#cbd5e1" stroke-width="2.5"/>
-<circle cx="584.2" cy="255.0" r="4.5" fill="#0ea5e9"/>
-<circle cx="774.4" cy="255.0" r="4.5" fill="#7c3aed"/>
-<text x="840" y="259.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">177 / 6,861</text>
+<text x="303" y="237.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Reasoning and Test-Time Methods (non-RL)</text>
+<line x1="568.4" y1="233.0" x2="716.2" y2="233.0" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="568.4" cy="233.0" r="4.5" fill="#7c3aed"/>
+<circle cx="716.2" cy="233.0" r="4.5" fill="#e11d48"/>
+<text x="830" y="237.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">144 → 2,613 h</text>
+<text x="303" y="259.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Audio, Speech and Music</text>
+<line x1="584.1" y1="255.0" x2="710.5" y2="255.0" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="584.1" cy="255.0" r="4.5" fill="#7c3aed"/>
+<circle cx="710.5" cy="255.0" r="4.5" fill="#e11d48"/>
+<text x="830" y="259.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">196 → 2,336 h</text>
 <rect x="16" y="266" width="928" height="22" fill="#f8fafc"/>
-<text x="303" y="281.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Reasoning and Test-Time Methods (non-RL)</text>
-<line x1="573.4" y1="277.0" x2="605.5" y2="277.0" stroke="#cbd5e1" stroke-width="2.5"/>
-<circle cx="573.4" cy="277.0" r="4.5" fill="#0ea5e9"/>
-<circle cx="605.5" cy="277.0" r="4.5" fill="#7c3aed"/>
-<text x="840" y="281.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">144 / 267</text>
-<text x="303" y="303.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Benchmarking and Evaluation Methodology</text>
-<line x1="554.5" y1="299.0" x2="720.2" y2="299.0" stroke="#cbd5e1" stroke-width="2.5"/>
-<circle cx="554.5" cy="299.0" r="4.5" fill="#0ea5e9"/>
-<circle cx="720.2" cy="299.0" r="4.5" fill="#7c3aed"/>
-<text x="840" y="303.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">100 / 2,423</text>
+<text x="303" y="281.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Multimodal and Embodied Models</text>
+<line x1="578.9" y1="277.0" x2="706.7" y2="277.0" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="578.9" cy="277.0" r="4.5" fill="#7c3aed"/>
+<circle cx="706.7" cy="277.0" r="4.5" fill="#e11d48"/>
+<text x="830" y="281.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">177 → 2,169 h</text>
+<text x="303" y="303.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Agent Failure Attribution and Repair</text>
+<line x1="531.6" y1="299.0" x2="705.5" y2="299.0" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="531.6" cy="299.0" r="4.5" fill="#7c3aed"/>
+<circle cx="705.5" cy="299.0" r="4.5" fill="#e11d48"/>
+<text x="830" y="303.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">70 → 2,118 h</text>
 <rect x="16" y="310" width="928" height="22" fill="#f8fafc"/>
-<text x="303" y="325.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Retrieval, RAG and LLM Applications</text>
-<line x1="549.6" y1="321.0" x2="636.5" y2="321.0" stroke="#cbd5e1" stroke-width="2.5"/>
-<circle cx="549.6" cy="321.0" r="4.5" fill="#0ea5e9"/>
-<circle cx="636.5" cy="321.0" r="4.5" fill="#7c3aed"/>
-<text x="840" y="325.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">91 / 484</text>
-<text x="303" y="347.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Robot Learning and Autonomous Driving</text>
-<line x1="539.5" y1="343.0" x2="657.5" y2="343.0" stroke="#cbd5e1" stroke-width="2.5"/>
-<circle cx="539.5" cy="343.0" r="4.5" fill="#0ea5e9"/>
-<circle cx="657.5" cy="343.0" r="4.5" fill="#7c3aed"/>
-<text x="840" y="347.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">75 / 725</text>
+<text x="303" y="325.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Benchmarking and Evaluation Methodology</text>
+<line x1="549.8" y1="321.0" x2="684.5" y2="321.0" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="549.8" cy="321.0" r="4.5" fill="#7c3aed"/>
+<circle cx="684.5" cy="321.0" r="4.5" fill="#e11d48"/>
+<text x="830" y="325.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">100 → 1,402 h</text>
+<text x="303" y="347.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Retrieval, RAG and LLM Applications</text>
+<line x1="545.0" y1="343.0" x2="683.4" y2="343.0" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="545.0" cy="343.0" r="4.5" fill="#7c3aed"/>
+<circle cx="683.4" cy="343.0" r="4.5" fill="#e11d48"/>
+<text x="830" y="347.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">91 → 1,374 h</text>
 <rect x="16" y="354" width="928" height="22" fill="#f8fafc"/>
 <text x="303" y="369.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Agent Self-Evolution and Search (frozen LLMs)</text>
-<line x1="535.9" y1="365.0" x2="686.9" y2="365.0" stroke="#cbd5e1" stroke-width="2.5"/>
-<circle cx="535.9" cy="365.0" r="4.5" fill="#0ea5e9"/>
-<circle cx="686.9" cy="365.0" r="4.5" fill="#7c3aed"/>
-<text x="840" y="369.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">70 / 1,277</text>
-<text x="303" y="391.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Agent Failure Attribution and Repair</text>
-<line x1="535.9" y1="387.0" x2="547.2" y2="387.0" stroke="#cbd5e1" stroke-width="2.5"/>
-<circle cx="535.9" cy="387.0" r="4.5" fill="#0ea5e9"/>
-<circle cx="547.2" cy="387.0" r="4.5" fill="#7c3aed"/>
-<text x="840" y="391.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">70 / 87</text>
+<line x1="531.6" y1="365.0" x2="680.5" y2="365.0" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="531.6" cy="365.0" r="4.5" fill="#7c3aed"/>
+<circle cx="680.5" cy="365.0" r="4.5" fill="#e11d48"/>
+<text x="830" y="369.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">70 → 1,296 h</text>
+<text x="303" y="391.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">AI for Science and Medicine</text>
+<line x1="527.1" y1="387.0" x2="672.5" y2="387.0" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="527.1" cy="387.0" r="4.5" fill="#7c3aed"/>
+<circle cx="672.5" cy="387.0" r="4.5" fill="#e11d48"/>
+<text x="830" y="391.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">64 → 1,109 h</text>
 <rect x="16" y="398" width="928" height="22" fill="#f8fafc"/>
-<text x="303" y="413.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">AI for Science and Medicine</text>
-<line x1="531.3" y1="409.0" x2="745.8" y2="409.0" stroke="#cbd5e1" stroke-width="2.5"/>
-<circle cx="531.3" cy="409.0" r="4.5" fill="#0ea5e9"/>
-<circle cx="745.8" cy="409.0" r="4.5" fill="#7c3aed"/>
-<text x="840" y="413.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">64 / 3,961</text>
+<text x="303" y="413.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Robot Learning and Autonomous Driving</text>
+<line x1="535.2" y1="409.0" x2="667.7" y2="409.0" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="535.2" cy="409.0" r="4.5" fill="#7c3aed"/>
+<circle cx="667.7" cy="409.0" r="4.5" fill="#e11d48"/>
+<text x="830" y="413.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">75 → 1,010 h</text>
 <text x="303" y="435.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Representation and Self-Supervised Learning</text>
-<line x1="518.4" y1="431.0" x2="713.0" y2="431.0" stroke="#cbd5e1" stroke-width="2.5"/>
-<circle cx="518.4" cy="431.0" r="4.5" fill="#0ea5e9"/>
-<circle cx="713.0" cy="431.0" r="4.5" fill="#7c3aed"/>
-<text x="840" y="435.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">50 / 2,110</text>
+<line x1="514.5" y1="431.0" x2="657.6" y2="431.0" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="514.5" cy="431.0" r="4.5" fill="#7c3aed"/>
+<circle cx="657.6" cy="431.0" r="4.5" fill="#e11d48"/>
+<text x="830" y="435.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">50 → 827 h</text>
 <rect x="16" y="442" width="928" height="22" fill="#f8fafc"/>
 <text x="303" y="457.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Continual Learning and Knowledge Distillation</text>
-<line x1="504.2" y1="453.0" x2="648.4" y2="453.0" stroke="#cbd5e1" stroke-width="2.5"/>
-<circle cx="504.2" cy="453.0" r="4.5" fill="#0ea5e9"/>
-<circle cx="648.4" cy="453.0" r="4.5" fill="#7c3aed"/>
-<text x="840" y="457.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">38 / 609</text>
-<text x="303" y="479.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Computer Vision and 3D</text>
-<line x1="504.2" y1="475.0" x2="633.6" y2="475.0" stroke="#cbd5e1" stroke-width="2.5"/>
-<circle cx="504.2" cy="475.0" r="4.5" fill="#0ea5e9"/>
-<circle cx="633.6" cy="475.0" r="4.5" fill="#7c3aed"/>
-<text x="840" y="479.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">38 / 458</text>
+<line x1="500.5" y1="453.0" x2="650.6" y2="453.0" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="500.5" cy="453.0" r="4.5" fill="#7c3aed"/>
+<circle cx="650.6" cy="453.0" r="4.5" fill="#e11d48"/>
+<text x="830" y="457.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">38 → 722 h</text>
+<text x="303" y="479.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Preference Optimization and Unlearning</text>
+<line x1="494.8" y1="475.0" x2="646.1" y2="475.0" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="494.8" cy="475.0" r="4.5" fill="#7c3aed"/>
+<circle cx="646.1" cy="475.0" r="4.5" fill="#e11d48"/>
+<text x="830" y="479.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">34 → 661 h</text>
 <rect x="16" y="486" width="928" height="22" fill="#f8fafc"/>
-<text x="303" y="501.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Preference Optimization and Unlearning</text>
-<line x1="498.4" y1="497.0" x2="595.0" y2="497.0" stroke="#cbd5e1" stroke-width="2.5"/>
-<circle cx="498.4" cy="497.0" r="4.5" fill="#0ea5e9"/>
-<circle cx="595.0" cy="497.0" r="4.5" fill="#7c3aed"/>
-<text x="840" y="501.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">34 / 218</text>
-<text x="303" y="523.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Time Series and Spatio-Temporal Learning</text>
-<line x1="491.9" y1="519.0" x2="638.3" y2="519.0" stroke="#cbd5e1" stroke-width="2.5"/>
-<circle cx="491.9" cy="519.0" r="4.5" fill="#0ea5e9"/>
-<circle cx="638.3" cy="519.0" r="4.5" fill="#7c3aed"/>
-<text x="840" y="523.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">30 / 501</text>
+<text x="303" y="501.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Computer Vision and 3D</text>
+<line x1="500.5" y1="497.0" x2="644.8" y2="497.0" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="500.5" cy="497.0" r="4.5" fill="#7c3aed"/>
+<circle cx="644.8" cy="497.0" r="4.5" fill="#e11d48"/>
+<text x="830" y="501.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">38 → 644 h</text>
+<text x="303" y="523.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Multi-Agent Communication and Debate Analysis</text>
+<line x1="479.1" y1="519.0" x2="630.7" y2="519.0" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="479.1" cy="519.0" r="4.5" fill="#7c3aed"/>
+<circle cx="630.7" cy="519.0" r="4.5" fill="#e11d48"/>
+<text x="830" y="523.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">25 → 488 h</text>
 <rect x="16" y="530" width="928" height="22" fill="#f8fafc"/>
-<text x="303" y="545.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Multi-Agent Communication and Debate Analysis</text>
-<line x1="482.4" y1="541.0" x2="548.4" y2="541.0" stroke="#cbd5e1" stroke-width="2.5"/>
-<circle cx="482.4" cy="541.0" r="4.5" fill="#0ea5e9"/>
-<circle cx="548.4" cy="541.0" r="4.5" fill="#7c3aed"/>
-<text x="840" y="545.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">25 / 89</text>
+<text x="303" y="545.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Time Series and Spatio-Temporal Learning</text>
+<line x1="488.4" y1="541.0" x2="630.4" y2="541.0" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="488.4" cy="541.0" r="4.5" fill="#7c3aed"/>
+<circle cx="630.4" cy="541.0" r="4.5" fill="#e11d48"/>
+<text x="830" y="545.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">30 → 486 h</text>
 <text x="303" y="567.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Interpretability: Probing, Steering and Intervention</text>
-<line x1="468.1" y1="563.0" x2="614.1" y2="563.0" stroke="#cbd5e1" stroke-width="2.5"/>
-<circle cx="468.1" cy="563.0" r="4.5" fill="#0ea5e9"/>
-<circle cx="614.1" cy="563.0" r="4.5" fill="#7c3aed"/>
-<text x="840" y="567.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">19 / 315</text>
+<line x1="465.1" y1="563.0" x2="621.9" y2="563.0" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="465.1" cy="563.0" r="4.5" fill="#7c3aed"/>
+<circle cx="621.9" cy="563.0" r="4.5" fill="#e11d48"/>
+<text x="830" y="567.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">19 → 411 h</text>
 <rect x="16" y="574" width="928" height="22" fill="#f8fafc"/>
 <text x="303" y="589.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">LLM Fine-Tuning and Adaptation</text>
-<line x1="459.2" y1="585.0" x2="643.6" y2="585.0" stroke="#cbd5e1" stroke-width="2.5"/>
-<circle cx="459.2" cy="585.0" r="4.5" fill="#0ea5e9"/>
-<circle cx="643.6" cy="585.0" r="4.5" fill="#7c3aed"/>
-<text x="840" y="589.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">16 / 555</text>
+<line x1="456.4" y1="585.0" x2="621.9" y2="585.0" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="456.4" cy="585.0" r="4.5" fill="#7c3aed"/>
+<circle cx="621.9" cy="585.0" r="4.5" fill="#e11d48"/>
+<text x="830" y="589.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">16 → 411 h</text>
 <text x="303" y="611.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Learning Theory and Optimization</text>
-<line x1="459.2" y1="607.0" x2="581.1" y2="607.0" stroke="#cbd5e1" stroke-width="2.5"/>
-<circle cx="459.2" cy="607.0" r="4.5" fill="#0ea5e9"/>
-<circle cx="581.1" cy="607.0" r="4.5" fill="#7c3aed"/>
-<text x="840" y="611.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">16 / 167</text>
+<line x1="456.4" y1="607.0" x2="621.9" y2="607.0" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="456.4" cy="607.0" r="4.5" fill="#7c3aed"/>
+<circle cx="621.9" cy="607.0" r="4.5" fill="#e11d48"/>
+<text x="830" y="611.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">16 → 411 h</text>
 <rect x="16" y="618" width="928" height="22" fill="#f8fafc"/>
-<text x="303" y="633.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Other Applications</text>
-<line x1="448.4" y1="629.0" x2="665.1" y2="629.0" stroke="#cbd5e1" stroke-width="2.5"/>
-<circle cx="448.4" cy="629.0" r="4.5" fill="#0ea5e9"/>
-<circle cx="665.1" cy="629.0" r="4.5" fill="#7c3aed"/>
-<text x="840" y="633.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">13 / 840</text>
+<text x="303" y="633.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Reinforcement Learning (non-LLM)</text>
+<line x1="445.8" y1="629.0" x2="608.8" y2="629.0" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="445.8" cy="629.0" r="4.5" fill="#7c3aed"/>
+<circle cx="608.8" cy="629.0" r="4.5" fill="#e11d48"/>
+<text x="830" y="633.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">13 → 318 h</text>
 <text x="303" y="655.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Multi-Agent System Design and Orchestration</text>
-<line x1="448.4" y1="651.0" x2="646.7" y2="651.0" stroke="#cbd5e1" stroke-width="2.5"/>
-<circle cx="448.4" cy="651.0" r="4.5" fill="#0ea5e9"/>
-<circle cx="646.7" cy="651.0" r="4.5" fill="#7c3aed"/>
-<text x="840" y="655.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">13 / 589</text>
+<line x1="445.8" y1="651.0" x2="607.8" y2="651.0" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="445.8" cy="651.0" r="4.5" fill="#7c3aed"/>
+<circle cx="607.8" cy="651.0" r="4.5" fill="#e11d48"/>
+<text x="830" y="655.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">13 → 312 h</text>
 <rect x="16" y="662" width="928" height="22" fill="#f8fafc"/>
-<text x="303" y="677.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Reinforcement Learning (non-LLM)</text>
-<line x1="448.4" y1="673.0" x2="555.0" y2="673.0" stroke="#cbd5e1" stroke-width="2.5"/>
-<circle cx="448.4" cy="673.0" r="4.5" fill="#0ea5e9"/>
-<circle cx="555.0" cy="673.0" r="4.5" fill="#7c3aed"/>
-<text x="840" y="677.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">13 / 101</text>
+<text x="303" y="677.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Other Applications</text>
+<line x1="445.8" y1="673.0" x2="605.0" y2="673.0" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="445.8" cy="673.0" r="4.5" fill="#7c3aed"/>
+<circle cx="605.0" cy="673.0" r="4.5" fill="#e11d48"/>
+<text x="830" y="677.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">13 → 295 h</text>
 <text x="303" y="699.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Safety, Security, Privacy and Fairness</text>
-<line x1="444.2" y1="695.0" x2="564.0" y2="695.0" stroke="#cbd5e1" stroke-width="2.5"/>
-<circle cx="444.2" cy="695.0" r="4.5" fill="#0ea5e9"/>
-<circle cx="564.0" cy="695.0" r="4.5" fill="#7c3aed"/>
-<text x="840" y="699.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">12 / 120</text>
+<line x1="441.7" y1="695.0" x2="602.1" y2="695.0" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="441.7" cy="695.0" r="4.5" fill="#7c3aed"/>
+<circle cx="602.1" cy="695.0" r="4.5" fill="#e11d48"/>
+<text x="830" y="699.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">12 → 279 h</text>
 <rect x="16" y="706" width="928" height="22" fill="#f8fafc"/>
-<text x="303" y="721.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Graph Learning and Geometric Deep Learning</text>
-<line x1="434.7" y1="717.0" x2="527.0" y2="717.0" stroke="#cbd5e1" stroke-width="2.5"/>
-<circle cx="434.7" cy="717.0" r="4.5" fill="#0ea5e9"/>
-<circle cx="527.0" cy="717.0" r="4.5" fill="#7c3aed"/>
-<text x="840" y="721.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">10 / 59</text>
-<text x="303" y="743.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Probabilistic Methods and Uncertainty</text>
-<line x1="434.7" y1="739.0" x2="499.9" y2="739.0" stroke="#cbd5e1" stroke-width="2.5"/>
-<circle cx="434.7" cy="739.0" r="4.5" fill="#0ea5e9"/>
-<circle cx="499.9" cy="739.0" r="4.5" fill="#7c3aed"/>
-<text x="840" y="743.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">10 / 35</text>
+<text x="303" y="721.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Probabilistic Methods and Uncertainty</text>
+<line x1="432.4" y1="717.0" x2="595.1" y2="717.0" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="432.4" cy="717.0" r="4.5" fill="#7c3aed"/>
+<circle cx="595.1" cy="717.0" r="4.5" fill="#e11d48"/>
+<text x="830" y="721.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">10 → 243 h</text>
+<text x="303" y="743.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Graph Learning and Geometric Deep Learning</text>
+<line x1="432.4" y1="739.0" x2="592.3" y2="739.0" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="432.4" cy="739.0" r="4.5" fill="#7c3aed"/>
+<circle cx="592.3" cy="739.0" r="4.5" fill="#e11d48"/>
+<text x="830" y="743.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">10 → 230 h</text>
 <rect x="16" y="750" width="928" height="22" fill="#f8fafc"/>
 <text x="303" y="765.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Efficient Inference</text>
-<line x1="429.3" y1="761.0" x2="611.4" y2="761.0" stroke="#cbd5e1" stroke-width="2.5"/>
-<circle cx="429.3" cy="761.0" r="4.5" fill="#0ea5e9"/>
-<circle cx="611.4" cy="761.0" r="4.5" fill="#7c3aed"/>
-<text x="840" y="765.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">9 / 299</text>
+<line x1="427.0" y1="761.0" x2="589.8" y2="761.0" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="427.0" cy="761.0" r="4.5" fill="#7c3aed"/>
+<circle cx="589.8" cy="761.0" r="4.5" fill="#e11d48"/>
+<text x="830" y="765.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">9 → 219 h</text>
 <text x="303" y="787.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#1e293b">Causal Discovery and Dynamical Systems</text>
-<line x1="315.0" y1="783.0" x2="482.4" y2="783.0" stroke="#cbd5e1" stroke-width="2.5"/>
-<circle cx="315.0" cy="783.0" r="4.5" fill="#0ea5e9"/>
-<circle cx="482.4" cy="783.0" r="4.5" fill="#7c3aed"/>
-<text x="840" y="787.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">1 / 25</text>
+<line x1="315.0" y1="783.0" x2="514.5" y2="783.0" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="315.0" cy="783.0" r="4.5" fill="#7c3aed"/>
+<circle cx="514.5" cy="783.0" r="4.5" fill="#e11d48"/>
+<text x="830" y="787.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">1 → 50 h</text>
 </svg>
