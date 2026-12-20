@@ -64,17 +64,17 @@
 <circle cx="266.9" cy="228.0" r="7.1" fill="#3b82f6" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="171.7" cy="246.2" r="6.4" fill="#3b82f6" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="647.6" cy="339.0" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="268.7" cy="319.1" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="268.7" cy="315.1" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="424.3" cy="261.0" r="6.0" fill="#3b82f6" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="309.0" cy="307.9" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="135.1" cy="86.7" r="6.0" fill="#e11d48" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="215.6" cy="224.2" r="6.0" fill="#3b82f6" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="224.8" cy="213.7" r="6.0" fill="#3b82f6" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="224.8" cy="213.2" r="6.0" fill="#3b82f6" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="136.9" cy="139.9" r="6.0" fill="#e11d48" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="171.7" cy="261.0" r="6.0" fill="#3b82f6" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="226.6" cy="298.6" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="162.5" cy="273.8" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="147.9" cy="319.1" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="147.9" cy="315.1" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="246.7" cy="267.1" r="6.0" fill="#3b82f6" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="312.6" cy="323.4" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="180.8" cy="188.9" r="6.0" fill="#f59e0b" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
@@ -84,7 +84,7 @@
 <circle cx="142.4" cy="333.3" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="94.8" cy="283.7" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="94.8" cy="228.0" r="6.0" fill="#f59e0b" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="104.0" cy="458.0" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="104.0" cy="420.5" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
 <text x="866.6" y="100.2" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">Diffusion &amp; Visual Gen (433, 381h)</text>
 <text x="727.5" y="149.7" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">Multimodal &amp; Embodied (357, 177h)</text>
 <text x="685.4" y="260.8" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">AI for Science &amp; Med (334, 64h)</text>
@@ -99,5 +99,5 @@
 <text x="271.5" y="196.6" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">Benchmarking &amp; Eval (109, 100h)</text>
 <text x="145.1" y="78.7" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">Harness Co-Evolution (29, 951h)</text>
 <text x="146.9" y="153.9" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">Multi-Agent RL (30, 356h)</text>
-<text x="114.0" y="462.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">Causal Discovery (12, 1h)</text>
+<text x="114.0" y="424.5" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">Causal Discovery (12, 1h)</text>
 </svg>
