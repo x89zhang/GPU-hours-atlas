@@ -541,10 +541,10 @@ let charts = { bubble: null, hist: null, compare: null };
 
 function t() { return I18N[LANG]; }
 function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
-function tierColor(m) {
-  if (m <= 25) return "#10b981";
-  if (m <= 100) return "#3b82f6";
-  if (m <= 350) return "#f59e0b";
+function tierColor(totMed) {
+  if (totMed <= 500) return "#10b981";
+  if (totMed <= 1500) return "#3b82f6";
+  if (totMed <= 4000) return "#f59e0b";
   return "#e11d48";
 }
 function venueBadge(vcode) {
@@ -642,7 +642,7 @@ function renderSummary() {
     const meanPct = maxMean ? Math.min(100, Math.round(r.mean / maxMean * 100)) : 0;
     const medPct = maxMedian ? Math.min(100, Math.round(r.median / maxMedian * 100)) : 0;
     return `<tr>
-      <td><span class="tier-dot" style="background:${tierColor(r.comb_median)}"></span><a class="area-link" data-jump-idx="${r.idx}">${esc(r.area)}</a></td>
+      <td><span class="tier-dot" style="background:${tierColor(r.tot_median)}" title="Whole-paper median: ${esc(r.tot_median_str)} A100-eq h"></span><a class="area-link" data-jump-idx="${r.idx}">${esc(r.area)}</a></td>
       <td class="num">${r.surveyed}</td>
       <td class="num">${r.included}</td>
       <td class="num">${r.rate.toFixed(1)}%</td>
@@ -862,7 +862,7 @@ function renderCharts() {
     value: [r.surveyed, Math.max(1, r.comb_median), r.comb_sum],
     name: r.area,
     idx: i,
-    itemStyle: { color: tierColor(r.comb_median), opacity: 0.82, borderColor: "#fff", borderWidth: 1.5 }
+    itemStyle: { color: tierColor(r.tot_median), opacity: 0.82, borderColor: "#fff", borderWidth: 1.5 }
   }));
   charts.bubble.setOption({
     grid: { left: 60, right: 24, top: 24, bottom: 48 },
