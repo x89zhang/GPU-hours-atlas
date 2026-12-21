@@ -45,44 +45,44 @@
 
 ## Summary Table
 
-All figures are in **A100-equivalent GPU-hours** across **all 10,876 accepted ICLR 2027 papers**, sorted by **Full-Coverage Whole-Paper Median** (descending). Columns separately break out **Exact-only** (578 papers with explicit GPU model & hours), **Abstract-Estimated-only** (9,564 papers estimated from title & abstract), and **Full-Coverage combined** (all 10,876 papers). Open the **[Interactive Explorer](https://x89zhang.github.io/GPU-hours-atlas/)** to sort any column, expand all 157 sub-areas, compare Full Coverage vs. the 1,312 Screened Subset, or search individual papers.
+All figures are in **A100-equivalent GPU-hours** across **all 10,876 accepted ICLR 2027 papers**, sorted by **Full-Coverage Whole-Paper Median** (descending). Columns separately break out all four estimation tiers: **Exact Reported** (578 papers with explicit GPU model & hours), **Review-Estimated** (734 papers estimated from paper/rebuttal details), **Screened Combined** (all 1,312 review-screened papers = Exact + Review-Est), **Abstract-Estimated** (9,564 papers from title & abstract), and **Full-Coverage Combined** (all 10,876 papers). Open the **[Interactive Explorer](https://x89zhang.github.io/GPU-hours-atlas/)** to sort any column, expand all 157 sub-areas, or search individual papers.
 
-| Research Area | All | Exact n | **Exact Median (h)** | Exact Mean (h) | Abstract n | **Abstract Median (h)** | **Full 1-Run Median (h)** | Full 1-Run Mean (h) | **Full Whole-Paper Median (h)** |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| **All areas (ICLR 2027)** | **10,876** | **578** | **112** | **3,694** | **9,564** | **20** | **20** | **916** | **412** |
-| Harness Learning and Harness–Model Co-Evolution | 46 | 10 | **1,810** | 2,848 | 31 | **1,585** | **1,585** | 1,957 | **15,168** |
-| Multi-Agent / Multi-Role Reinforcement Learning | 26 | 4 | **1,176** | 1,210 | 18 | **1,426** | **1,347** | 1,345 | **13,784** |
-| Agent Reinforcement Learning | 269 | 36 | **708** | 4,456 | 187 | **1,585** | **1,268** | 2,822 | **12,796** |
-| Reinforcement Learning for Reasoning | 223 | 18 | **702** | 4,251 | 173 | **1,268** | **1,268** | 1,522 | **12,796** |
-| LLM Pretraining, Architecture and Scaling | 389 | 26 | **292** | 17,958 | 321 | **951** | **951** | 7,624 | **10,277** |
-| On-Policy Distillation | 253 | 28 | **141** | 850 | 179 | **634** | **634** | 708 | **7,546** |
-| Diffusion and Visual Generative Models | 836 | 82 | **522** | 2,905 | 673 | **634** | **634** | 2,478 | **7,334** |
-| Multimodal and Embodied Models | 732 | 61 | **264** | 9,304 | 615 | **476** | **318** | 2,363 | **4,037** |
-| Audio, Speech and Music | 69 | 3 | **54** | 11,654 | 59 | **200** | **200** | 2,353 | **2,380** |
-| Preference Optimization and Unlearning | 194 | 7 | **111** | 250 | 163 | **50** | **50** | 309 | **828** |
-| Robot Learning and Autonomous Driving | 258 | 18 | **77** | 512 | 227 | **50** | **50** | 405 | **828** |
-| Reasoning and Test-Time Methods (non-RL) | 162 | 5 | **35** | 426 | 143 | **30** | **30** | 186 | **561** |
-| Computer Vision and 3D | 543 | 24 | **44** | 618 | 486 | **30** | **30** | 252 | **561** |
-| AI for Science and Medicine | 657 | 51 | **79** | 6,903 | 544 | **20** | **30** | 805 | **561** |
-| LLM Fine-Tuning and Adaptation | 186 | 20 | **20** | 619 | 142 | **30** | **26** | 242 | **516** |
-| Benchmarking and Evaluation Methodology | 1,026 | 10 | **195** | 1,606 | 982 | **20** | **20** | 173 | **412** |
-| Efficient Inference | 580 | 62 | **9** | 233 | 466 | **20** | **20** | 189 | **412** |
-| Continual Learning and Knowledge Distillation | 121 | 9 | **16** | 177 | 105 | **20** | **20** | 150 | **412** |
-| Interpretability: Probing, Steering and Intervention | 476 | 15 | **17** | 185 | 447 | **10** | **10** | 49 | **243** |
-| Multi-Agent System Design and Orchestration | 85 | 4 | **11** | 82 | 75 | **10** | **10** | 93 | **243** |
-| Retrieval, RAG and LLM Applications | 228 | 8 | **262** | 821 | 201 | **5** | **10** | 196 | **243** |
-| Safety, Security, Privacy and Fairness | 631 | 17 | **7** | 103 | 595 | **10** | **10** | 51 | **243** |
-| Representation and Self-Supervised Learning | 200 | 6 | **61** | 103 | 184 | **10** | **10** | 591 | **243** |
-| Reinforcement Learning (non-LLM) | 440 | 12 | **12** | 160 | 413 | **10** | **10** | 23 | **218** |
-| Multi-Agent Communication and Debate Analysis | 44 | 0 | **—** | — | 42 | **5** | **8** | 16 | **193** |
-| Agent Failure Attribution and Repair | 28 | 1 | **70** | 70 | 26 | **5** | **5** | 36 | **143** |
-| Time Series and Spatio-Temporal Learning | 207 | 8 | **5** | 96 | 192 | **5** | **5** | 41 | **143** |
-| Other Applications | 469 | 11 | **34** | 6,938 | 435 | **3** | **5** | 266 | **129** |
-| Agent Self-Evolution and Search (frozen LLMs) | 314 | 8 | **26** | 2,165 | 288 | **0** | **2** | 92 | **57** |
-| Probabilistic Methods and Uncertainty | 311 | 3 | **7** | 6 | 301 | **1** | **1** | 32 | **42** |
-| Graph Learning and Geometric Deep Learning | 178 | 3 | **81** | 104 | 167 | **1** | **1** | 10 | **33** |
-| Causal Discovery and Dynamical Systems | 110 | 2 | **1** | 1 | 107 | **<1** | **<1** | 5 | **10** |
-| Learning Theory and Optimization | 585 | 6 | **7** | 17 | 577 | **0** | **0** | 5 | **0** |
+| Research Area | All | Exact n | Exact Med | Exact Mean | Rev-Est n | Rev-Est Med | Rev-Est Mean | **Screened n (1,312)** | **Scr. 1-Run Med** | Scr. 1-Run Mean | **Scr. Whole-Paper Med** | Abstract n | Abstract Med | **Full 1-Run Med** | Full 1-Run Mean | **Full Whole-Paper Med** |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| **All areas (ICLR 2027)** | **10,876** | **578** | **112** | **3,694** | **734** | **100** | **3,632** | **1,312** | **102** | **3,659** | **1,564** | **9,564** | **20** | **20** | **916** | **412** |
+| Harness Learning and Harness–Model Co-Evolution | 46 | 10 | 1,810 | 2,848 | 5 | 891 | 1,769 | **15** | **983** | 2,489 | **10,524** | 31 | 1,585 | **1,585** | 1,957 | **15,168** |
+| Multi-Agent / Multi-Role Reinforcement Learning | 26 | 4 | 1,176 | 1,210 | 4 | 860 | 1,058 | **8** | **1,128** | 1,134 | **13,784** | 18 | 1,426 | **1,347** | 1,345 | **13,784** |
+| Agent Reinforcement Learning | 269 | 36 | 708 | 4,456 | 46 | 738 | 3,540 | **82** | **738** | 3,942 | **7,548** | 187 | 1,585 | **1,268** | 2,822 | **12,796** |
+| Reinforcement Learning for Reasoning | 223 | 18 | 702 | 4,251 | 32 | 634 | 665 | **50** | **653** | 1,956 | **7,534** | 173 | 1,268 | **1,268** | 1,522 | **12,796** |
+| LLM Pretraining, Architecture and Scaling | 389 | 26 | 292 | 17,958 | 42 | 896 | 43,065 | **68** | **500** | 33,465 | **5,259** | 321 | 951 | **951** | 7,624 | **10,277** |
+| On-Policy Distillation | 253 | 28 | 141 | 850 | 46 | 212 | 356 | **74** | **187** | 543 | **2,774** | 179 | 634 | **634** | 708 | **7,546** |
+| Diffusion and Visual Generative Models | 836 | 82 | 522 | 2,905 | 81 | 951 | 3,013 | **163** | **642** | 2,959 | **7,072** | 673 | 634 | **634** | 2,478 | **7,334** |
+| Multimodal and Embodied Models | 732 | 61 | 264 | 9,304 | 56 | 147 | 2,430 | **117** | **220** | 6,014 | **2,644** | 615 | 476 | **318** | 2,363 | **4,037** |
+| Audio, Speech and Music | 69 | 3 | 54 | 11,654 | 7 | 951 | 2,652 | **10** | **676** | 5,353 | **3,947** | 59 | 200 | **200** | 2,353 | **2,380** |
+| Preference Optimization and Unlearning | 194 | 7 | 111 | 250 | 24 | 54 | 263 | **31** | **57** | 260 | **914** | 163 | 50 | **50** | 309 | **828** |
+| Robot Learning and Autonomous Driving | 258 | 18 | 77 | 512 | 13 | 20 | 86 | **31** | **56** | 333 | **752** | 227 | 50 | **50** | 405 | **828** |
+| Reasoning and Test-Time Methods (non-RL) | 162 | 5 | 35 | 426 | 14 | 154 | 154 | **19** | **150** | 225 | **2,613** | 143 | 30 | **30** | 186 | **561** |
+| Computer Vision and 3D | 543 | 24 | 44 | 618 | 33 | 50 | 240 | **57** | **50** | 399 | **743** | 486 | 30 | **30** | 252 | **561** |
+| AI for Science and Medicine | 657 | 51 | 79 | 6,903 | 62 | 66 | 1,483 | **113** | **73** | 3,929 | **1,104** | 544 | 20 | **30** | 805 | **561** |
+| LLM Fine-Tuning and Adaptation | 186 | 20 | 20 | 619 | 24 | 16 | 404 | **44** | **16** | 502 | **423** | 142 | 30 | **26** | 242 | **516** |
+| Benchmarking and Evaluation Methodology | 1,026 | 10 | 195 | 1,606 | 34 | 150 | 2,188 | **44** | **160** | 2,056 | **2,107** | 982 | 20 | **20** | 173 | **412** |
+| Efficient Inference | 580 | 62 | 9 | 233 | 52 | 10 | 492 | **114** | **10** | 351 | **228** | 466 | 20 | **20** | 189 | **412** |
+| Continual Learning and Knowledge Distillation | 121 | 9 | 16 | 177 | 7 | 72 | 690 | **16** | **42** | 401 | **774** | 105 | 20 | **20** | 150 | **412** |
+| Interpretability: Probing, Steering and Intervention | 476 | 15 | 17 | 185 | 14 | 18 | 50 | **29** | **17** | 120 | **349** | 447 | 10 | **10** | 49 | **243** |
+| Multi-Agent System Design and Orchestration | 85 | 4 | 11 | 82 | 6 | 31 | 104 | **10** | **17** | 95 | **420** | 75 | 10 | **10** | 93 | **243** |
+| Retrieval, RAG and LLM Applications | 228 | 8 | 262 | 821 | 19 | 63 | 344 | **27** | **111** | 486 | **1,748** | 201 | 5 | **10** | 196 | **243** |
+| Safety, Security, Privacy and Fairness | 631 | 17 | 7 | 103 | 19 | 20 | 122 | **36** | **10** | 113 | **224** | 595 | 10 | **10** | 51 | **243** |
+| Representation and Self-Supervised Learning | 200 | 6 | 61 | 103 | 10 | 58 | 122 | **16** | **61** | 115 | **1,005** | 184 | 10 | **10** | 591 | **243** |
+| Reinforcement Learning (non-LLM) | 440 | 12 | 12 | 160 | 15 | 16 | 38 | **27** | **16** | 92 | **299** | 413 | 10 | **10** | 23 | **218** |
+| Multi-Agent Communication and Debate Analysis | 44 | 0 | — | — | 2 | 60 | 60 | **2** | **60** | 60 | **1,131** | 42 | 5 | **8** | 16 | **193** |
+| Agent Failure Attribution and Repair | 28 | 1 | 70 | 70 | 1 | 3 | 3 | **2** | **36** | 36 | **3,533** | 26 | 5 | **5** | 36 | **143** |
+| Time Series and Spatio-Temporal Learning | 207 | 8 | 5 | 96 | 7 | 51 | 282 | **15** | **40** | 183 | **561** | 192 | 5 | **5** | 41 | **143** |
+| Other Applications | 469 | 11 | 34 | 6,938 | 23 | 10 | 68 | **34** | **16** | 2,291 | **322** | 435 | 3 | **5** | 266 | **129** |
+| Agent Self-Evolution and Search (frozen LLMs) | 314 | 8 | 26 | 2,165 | 18 | 69 | 267 | **26** | **47** | 851 | **802** | 288 | 0 | **2** | 92 | **57** |
+| Probabilistic Methods and Uncertainty | 311 | 3 | 7 | 6 | 7 | 15 | 23 | **10** | **10** | 18 | **218** | 301 | 1 | **1** | 32 | **42** |
+| Graph Learning and Geometric Deep Learning | 178 | 3 | 81 | 104 | 8 | 6 | 7 | **11** | **11** | 34 | **226** | 167 | 1 | **1** | 10 | **33** |
+| Causal Discovery and Dynamical Systems | 110 | 2 | 1 | 1 | 1 | <1 | <1 | **3** | **<1** | <1 | **25** | 107 | <1 | **<1** | 5 | **10** |
+| Learning Theory and Optimization | 585 | 6 | 7 | 17 | 2 | 5 | 5 | **8** | **6** | 14 | **156** | 577 | 0 | **0** | 5 | **0** |
 
 ---
 
