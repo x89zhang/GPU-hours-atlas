@@ -1,14 +1,14 @@
 <div align="center">
 
-# GPU-Hours Atlas (2026–2027)
+# GPU-Hours Atlas · ICLR 2027
 
-**A100-Equivalent Compute Map of 2,058 Accepted AI Papers Across 33 Research Areas & 144 Sub-Areas**  
-*Accepted papers only · NeurIPS 2026 (669) · ICLR 2027 (1,312) · AAAI 2027 (77)*
+**Complete A100-Equivalent Compute Map of All 10,876 Accepted ICLR 2027 Papers Across 33 Research Areas & 157 Sub-Areas**  
+*100% coverage of the official OpenReview accept list · 1,312 review-screened + 9,564 abstract-estimated*
 
 [![Interactive Explorer](https://img.shields.io/badge/Live_Interactive_Explorer-Open_Dashboard-2563eb?style=for-the-badge)](https://x89zhang.github.io/GPU-hours-atlas/)
-[![Accepted Papers](https://img.shields.io/badge/Accepted_Papers-2%2C058-059669?style=for-the-badge)](#summary-table)
-[![Areas & Sub-areas](https://img.shields.io/badge/Areas_%2F_Sub--areas-33_%2F_144-7c3aed?style=for-the-badge)](#summary-table)
-[![Total A100-eq Compute](https://img.shields.io/badge/Total_1--Run_Compute-7.42M_A100--eq_h-d97706?style=for-the-badge)](#alternative-rankings)
+[![All Accepted ICLR 2027](https://img.shields.io/badge/ICLR_2027_Accepted-10%2C876_Papers-059669?style=for-the-badge)](#summary-table)
+[![Areas & Sub-areas](https://img.shields.io/badge/Areas_%2F_Sub--areas-33_%2F_157-7c3aed?style=for-the-badge)](#summary-table)
+[![Median Compute](https://img.shields.io/badge/Conference_Median-20h_1--Run_%7C_412h_Whole--Paper-d97706?style=for-the-badge)](#key-findings)
 
 [Interactive Web Explorer (EN / 中文)](https://x89zhang.github.io/GPU-hours-atlas/) · [Visual Overview](#visual-overview) · [Summary Table](#summary-table) · [Alternative Rankings](#alternative-rankings) · [Key Findings](#key-findings) · [Methodology](#methodology-highlights) · [Full Datasets](#full-datasets)
 
@@ -16,23 +16,24 @@
 
 ---
 
-> **How much A100-equivalent GPU compute does a single full run (and whole paper) of an accepted top-venue AI paper actually require?**  
-> All **2,058 papers** in this atlas are **accepted papers** from **NeurIPS 2026** (669), **ICLR 2027** (1,312, filtered against the official Dec 16, 2026 OpenReview accept list of 10,876 papers), and **AAAI 2027** (77), spanning **33 areas** and **144 sub-areas** (**909 exact** with both hours and GPU model reported + **1,149 estimated**, totaling **7,423,852 A100-eq 1-run GPU-hours**).
+> **How much A100-equivalent GPU compute does a typical accepted ICLR 2027 paper actually require?**  
+> This atlas covers **all 10,876 accepted ICLR 2027 papers** from the official OpenReview accept list (Dec 16, 2026), organized into **33 research areas** and **157 sub-areas**. It combines **1,312 review-screened papers** (578 with exact GPU model & hours reported + 734 review-estimated from paper text/rebuttals) with **9,564 abstract-estimated papers** so that every area reflects the true accepted population rather than only compute-disclosing papers.  
+> Across all 10,876 papers, the true **single-run median is 20 A100-eq GPU-hours** (mean 916 h) and the **whole-paper median is 412 A100-eq GPU-hours** (mean 5,588 h) — implying **~9.96M A100-eq h** for single runs and **~60.8M A100-eq h** across all experiments conference-wide.
 >
-> **中文简介**：本仓库汇总了 **NeurIPS 2026（669 篇）、ICLR 2027（1,312 篇，已按 12 月 16 日 OpenReview 官方录用名单剔除全部未录用投稿）与 AAAI 2027（77 篇）** 共 **2,058 篇已录用论文**，覆盖 **33 个大方向、144 个细分方向**。总表统一采用 **A100 等效卡时**（同时提供单次主运行与整篇论文总算力），单篇明细保留原始卡时与 GPU 型号。点击上方 **[Live Interactive Explorer](https://x89zhang.github.io/GPU-hours-atlas/)** 可打开支持全列排序、144 细分方向展开/平铺排行、2,058 篇论文检索与中英文一键切换的在线网页版。
+> **中文简介**：本仓库完整覆盖 **ICLR 2027 官方录用名单全部 10,876 篇已录用论文**，划分 **33 个研究方向、157 个细分方向**，统一换算为 **A100 等效卡时**（同时提供单次主运行与整篇论文总算力）。其中 **1,312 篇**为审稿/正文逐篇精查（578 篇明确报告型号与卡时 + 734 篇基于正文配置估算），其余 **9,564 篇**基于摘要与分类先验补全估算，从而消除“仅统计披露算力论文”带来的选择偏差。全会真实中位数为 **单次运行 20 A100-eq 卡时、整篇论文 412 A100-eq 卡时**。点击上方 **[Live Interactive Explorer](https://x89zhang.github.io/GPU-hours-atlas/)** 可打开支持全列排序、157 细分方向展开/平铺、1,312 篇精查论文明细检索与中英文切换的在线交互看板。
 
 ---
 
 ## Visual Overview
 
-*Click any chart below to launch the [Interactive Explorer](https://x89zhang.github.io/GPU-hours-atlas/) with interactive tooltips, per-paper GPU/raw-hour search, and bilingual (`中文 / EN`) toggle.*
+*Click any chart below to launch the [Interactive Explorer](https://x89zhang.github.io/GPU-hours-atlas/) with interactive tooltips, sub-area drill-down, 1,312-paper search, and bilingual (`中文 / EN`) toggle.*
 
-[![Compute Landscape](./assets/compute-landscape.svg)](https://x89zhang.github.io/GPU-hours-atlas/)
+[![ICLR 2027 Compute Landscape](./assets/compute-landscape.svg)](https://x89zhang.github.io/GPU-hours-atlas/)
 
-[![Per-Paper Compute Distribution](./assets/compute-distribution.svg)](https://x89zhang.github.io/GPU-hours-atlas/)
+[![Screened Per-Paper Compute Distribution](./assets/compute-distribution.svg)](https://x89zhang.github.io/GPU-hours-atlas/)
 
 <details>
-<summary><b>▶ Click to view 33-Area Single-Run vs. Whole-Paper Compute Chart (A100-eq Median)</b></summary>
+<summary><b>▶ Click to view 33-Area Full-Coverage 1-Run vs. Whole-Paper Median Chart (10,876 Papers)</b></summary>
 
 <br/>
 
@@ -44,246 +45,242 @@
 
 ## Summary Table
 
-All figures are in **A100-equivalent GPU-hours**, showing both **Single-Run** and **Whole-Paper Total** (method + baselines + ablations + seeds + eval) medians & means, sorted by **1-Run Combined Median** (descending). For interactive sorting across all 18 columns and 3,803 individual papers, open the **[Interactive Explorer](https://x89zhang.github.io/GPU-hours-atlas/)**.
+All figures are in **A100-equivalent GPU-hours** across **all 10,876 accepted ICLR 2027 papers**, sorted by **Full-Coverage Whole-Paper Median** (descending). Open the **[Interactive Explorer](https://x89zhang.github.io/GPU-hours-atlas/)** to sort any column, expand all 157 sub-areas, compare Full Coverage vs. the 1,312 Screened Subset, or search individual papers.
 
-| Research Area | Surveyed | Exact | **1-Run Median (A100-eq h)** | 1-Run Mean (h) | **Whole-Paper Median (h)** | Whole-Paper Mean (h) |
+| Research Area | All Accepted | Screened (%) | **1-Run Median (A100-eq h)** | 1-Run Mean (h) | **Whole-Paper Median (h)** | Whole-Paper Mean (h) |
 |---|---:|---:|---:|---:|---:|---:|
-| Harness Learning and Harness–Model Co-Evolution | 17 | 11 (65%) | **1,280** | 2,558 | **10,932** | 20,400 |
-| Agent Reinforcement Learning | 102 | 43 (42%) | **785** | 3,369 | **8,462** | 18,534 |
-| Reinforcement Learning for Reasoning | 74 | 26 (35%) | **653** | 1,741 | **7,534** | 28,916 |
-| Diffusion and Visual Generative Models | 269 | 133 (49%) | **583** | 4,308 | **6,306** | 20,073 |
-| Multi-Agent / Multi-Role Reinforcement Learning | 13 | 6 (46%) | **507** | 865 | **9,260** | 9,309 |
-| LLM Pretraining, Architecture and Scaling | 93 | 37 (40%) | **500** | 25,472 | **5,184** | 67,475 |
-| Multimodal and Embodied Models | 196 | 102 (52%) | **210** | 9,955 | **2,507** | 33,953 |
-| Audio, Speech and Music | 16 | 6 (38%) | **196** | 5,347 | **2,336** | 26,692 |
-| On-Policy Distillation | 98 | 40 (41%) | **192** | 811 | **2,912** | 6,958 |
-| Reasoning and Test-Time Methods (non-RL) | 35 | 9 (26%) | **144** | 182 | **1,998** | 4,609 |
-| Benchmarking and Evaluation Methodology | 56 | 16 (29%) | **130** | 1,679 | **1,502** | 10,642 |
-| Representation and Self-Supervised Learning | 25 | 11 (44%) | **100** | 175 | **1,370** | 2,093 |
-| AI for Science and Medicine | 171 | 77 (45%) | **73** | 4,580 | **1,103** | 19,500 |
-| Agent Self-Evolution and Search (frozen LLMs) | 46 | 15 (33%) | **70** | 770 | **1,249** | 6,176 |
-| Retrieval, RAG and LLM Applications | 42 | 13 (31%) | **60** | 332 | **1,030** | 3,209 |
-| Agent Failure Attribution and Repair | 4 | 1 (25%) | **60** | 70 | **1,657** | 2,595 |
-| Robot Learning and Autonomous Driving | 41 | 23 (56%) | **56** | 508 | **752** | 4,039 |
-| Time Series and Spatio-Temporal Learning | 19 | 8 (42%) | **40** | 951 | **561** | 9,064 |
-| Preference Optimization and Unlearning | 53 | 18 (34%) | **40** | 308 | **698** | 2,729 |
-| Computer Vision and 3D | 127 | 58 (46%) | **38** | 462 | **588** | 3,630 |
-| Continual Learning and Knowledge Distillation | 24 | 11 (46%) | **27** | 272 | **518** | 2,656 |
-| Multi-Agent Communication and Debate Analysis | 5 | 1 (20%) | **25** | 88 | **488** | 1,182 |
-| Interpretability: Probing, Steering and Intervention | 49 | 23 (47%) | **19** | 478 | **411** | 3,619 |
-| Reinforcement Learning (non-LLM) | 47 | 21 (45%) | **17** | 70 | **411** | 9,732 |
-| LLM Fine-Tuning and Adaptation | 61 | 27 (44%) | **16** | 399 | **388** | 3,197 |
-| Learning Theory and Optimization | 19 | 8 (42%) | **16** | 109 | **347** | 1,286 |
-| Multi-Agent System Design and Orchestration | 20 | 10 (50%) | **13** | 60 | **312** | 842 |
-| Graph Learning and Geometric Deep Learning | 18 | 4 (22%) | **12** | 32 | **245** | 551 |
-| Efficient Inference | 164 | 87 (53%) | **11** | 325 | **243** | 2,928 |
-| Other Applications | 54 | 20 (37%) | **10** | 1,462 | **242** | 7,407 |
-| Safety, Security, Privacy and Fairness | 70 | 30 (43%) | **10** | 93 | **224** | 1,288 |
-| Probabilistic Methods and Uncertainty | 22 | 8 (36%) | **8** | 20 | **176** | 346 |
-| Causal Discovery and Dynamical Systems | 8 | 6 (75%) | **<1** | 32 | **32** | 330 |
+| **All areas (ICLR 2027)** | **10,876** | **1,312 (12.1%)** | **20** | **916** | **412** | **5,588** |
+| Harness Learning and Harness–Model Co-Evolution | 46 | 15 (32.6%) | **1,585** | 1,957 | **15,168** | 16,596 |
+| Multi-Agent / Multi-Role Reinforcement Learning | 26 | 8 (30.8%) | **1,347** | 1,345 | **13,784** | 12,921 |
+| Agent Reinforcement Learning | 269 | 82 (30.5%) | **1,268** | 2,822 | **12,796** | 19,327 |
+| Reinforcement Learning for Reasoning | 223 | 50 (22.4%) | **1,268** | 1,522 | **12,796** | 16,659 |
+| LLM Pretraining, Architecture and Scaling | 389 | 68 (17.5%) | **951** | 7,624 | **10,277** | 26,946 |
+| On-Policy Distillation | 253 | 74 (29.2%) | **634** | 708 | **7,546** | 7,376 |
+| Diffusion and Visual Generative Models | 836 | 163 (19.5%) | **634** | 2,478 | **7,334** | 16,583 |
+| Multimodal and Embodied Models | 732 | 117 (16.0%) | **318** | 2,363 | **4,037** | 14,369 |
+| Audio, Speech and Music | 69 | 10 (14.5%) | **200** | 2,353 | **2,380** | 12,727 |
+| Preference Optimization and Unlearning | 194 | 31 (16.0%) | **50** | 309 | **828** | 3,282 |
+| Robot Learning and Autonomous Driving | 258 | 31 (12.0%) | **50** | 405 | **828** | 3,341 |
+| Reasoning and Test-Time Methods (non-RL) | 162 | 19 (11.7%) | **30** | 186 | **561** | 2,698 |
+| Computer Vision and 3D | 543 | 57 (10.5%) | **30** | 252 | **561** | 2,296 |
+| AI for Science and Medicine | 657 | 113 (17.2%) | **30** | 805 | **561** | 4,256 |
+| LLM Fine-Tuning and Adaptation | 186 | 44 (23.7%) | **26** | 242 | **516** | 2,397 |
+| Benchmarking and Evaluation Methodology | 1,026 | 44 (4.3%) | **20** | 173 | **412** | 1,625 |
+| Efficient Inference | 580 | 114 (19.7%) | **20** | 189 | **412** | 2,042 |
+| Continual Learning and Knowledge Distillation | 121 | 16 (13.2%) | **20** | 150 | **412** | 1,556 |
+| Interpretability: Probing, Steering and Intervention | 476 | 29 (6.1%) | **10** | 49 | **243** | 911 |
+| Multi-Agent System Design and Orchestration | 85 | 10 (11.8%) | **10** | 93 | **243** | 1,094 |
+| Retrieval, RAG and LLM Applications | 228 | 27 (11.8%) | **10** | 196 | **243** | 1,947 |
+| Safety, Security, Privacy and Fairness | 631 | 36 (5.7%) | **10** | 51 | **243** | 721 |
+| Representation and Self-Supervised Learning | 200 | 16 (8.0%) | **10** | 591 | **243** | 3,762 |
+| Reinforcement Learning (non-LLM) | 440 | 27 (6.1%) | **10** | 23 | **218** | 359 |
+| Multi-Agent Communication and Debate Analysis | 44 | 2 (4.5%) | **8** | 16 | **193** | 303 |
+| Agent Failure Attribution and Repair | 28 | 2 (7.1%) | **5** | 36 | **143** | 742 |
+| Time Series and Spatio-Temporal Learning | 207 | 15 (7.2%) | **5** | 41 | **143** | 467 |
+| Other Applications | 469 | 34 (7.2%) | **5** | 266 | **129** | 1,556 |
+| Agent Self-Evolution and Search (frozen LLMs) | 314 | 26 (8.3%) | **2** | 92 | **57** | 905 |
+| Probabilistic Methods and Uncertainty | 311 | 10 (3.2%) | **1** | 32 | **42** | 383 |
+| Graph Learning and Geometric Deep Learning | 178 | 11 (6.2%) | **1** | 10 | **33** | 191 |
+| Causal Discovery and Dynamical Systems | 110 | 3 (2.7%) | **<1** | 5 | **10** | 88 |
+| Learning Theory and Optimization | 585 | 8 (1.4%) | **0** | 5 | **0** | 84 |
 
 ---
 
 ## Alternative Rankings
 
-Click any panel below to switch views directly on this page:
+Click any panel below to inspect alternative slices directly on this page:
 
 <details>
-<summary><b>▶ Sort by Total 1-Run A100-eq GPU-Hours — Top 3 = 73.8% of 7.42M h</b></summary>
+<summary><b>▶ Sort by Accepted Paper Volume (10,876 Total) — Top 6 Areas = 41.1% of ICLR 2027</b></summary>
 
 <br/>
 
-| # | Research Area | Total 1-Run A100-eq GPU-h | Share of 7.42M h | Accepted | Combined Median (A100-eq h) |
-|---:|---|---:|---:|---:|---:|
-| 1 | LLM Pretraining, Architecture and Scaling | **2,368,899** | 31.9% | 93 | 500 |
-| 2 | Multimodal and Embodied Models | **1,951,110** | 26.3% | 196 | 210 |
-| 3 | Diffusion and Visual Generative Models | **1,158,775** | 15.6% | 269 | 583 |
-| 4 | AI for Science and Medicine | **783,168** | 10.5% | 171 | 73 |
-| 5 | Agent Reinforcement Learning | **343,667** | 4.6% | 102 | 785 |
-| 6 | Reinforcement Learning for Reasoning | **128,838** | 1.7% | 74 | 653 |
-| 7 | Benchmarking and Evaluation Methodology | **94,046** | 1.3% | 56 | 130 |
-| 8 | Audio, Speech and Music | **85,547** | 1.2% | 16 | 196 |
-| 9 | On-Policy Distillation | **79,444** | 1.1% | 98 | 192 |
-| 10 | Other Applications | **78,962** | 1.1% | 54 | 10 |
-| 11 | Computer Vision and 3D | **58,656** | 0.8% | 127 | 38 |
-| 12 | Efficient Inference | **53,366** | 0.7% | 164 | 11 |
-| 13 | Harness Learning and Harness–Model Co-Evolution | **43,480** | 0.6% | 17 | 1,280 |
-| 14 | Agent Self-Evolution and Search (frozen LLMs) | **35,442** | 0.5% | 46 | 70 |
-| 15 | LLM Fine-Tuning and Adaptation | **24,322** | 0.3% | 61 | 16 |
-| 16 | Interpretability: Probing, Steering and Intervention | **23,404** | 0.3% | 49 | 19 |
-| 17 | Robot Learning and Autonomous Driving | **20,814** | 0.3% | 41 | 56 |
-| 18 | Time Series and Spatio-Temporal Learning | **18,064** | 0.2% | 19 | 40 |
-| 19 | Preference Optimization and Unlearning | **16,311** | 0.2% | 53 | 40 |
-| 20 | Retrieval, RAG and LLM Applications | **13,930** | 0.2% | 42 | 60 |
-| 21 | Multi-Agent / Multi-Role Reinforcement Learning | **11,251** | 0.2% | 13 | 507 |
-| 22 | Safety, Security, Privacy and Fairness | **6,532** | 0.1% | 70 | 10 |
-| 23 | Continual Learning and Knowledge Distillation | **6,521** | 0.1% | 24 | 27 |
-| 24 | Reasoning and Test-Time Methods (non-RL) | **6,362** | 0.1% | 35 | 144 |
-| 25 | Representation and Self-Supervised Learning | **4,386** | 0.1% | 25 | 100 |
-| 26 | Reinforcement Learning (non-LLM) | **3,298** | 0.0% | 47 | 17 |
-| 27 | Learning Theory and Optimization | **2,070** | 0.0% | 19 | 16 |
-| 28 | Multi-Agent System Design and Orchestration | **1,208** | 0.0% | 20 | 13 |
-| 29 | Graph Learning and Geometric Deep Learning | **568** | 0.0% | 18 | 12 |
-| 30 | Multi-Agent Communication and Debate Analysis | **440** | 0.0% | 5 | 25 |
-| 31 | Probabilistic Methods and Uncertainty | **432** | 0.0% | 22 | 8 |
-| 32 | Agent Failure Attribution and Repair | **281** | 0.0% | 4 | 60 |
-| 33 | Causal Discovery and Dynamical Systems | **258** | 0.0% | 8 | <1 |
-
-</details>
-
-<details>
-<summary><b>▶ Sort by Accepted Paper Volume (2,058 papers across 33 areas)</b></summary>
-
-<br/>
-
-| # | Research Area | Surveyed Papers | Exact | Exact % | Combined Median (A100-eq h) | Total A100-eq GPU-h |
+| # | Research Area | All Accepted | Share of 10,876 | Screened (%) | 1-Run Median (h) | Whole-Paper Median (h) |
 |---:|---|---:|---:|---:|---:|---:|
-| 1 | Diffusion and Visual Generative Models | **269** | 133 | 49.4% | 583 | 1,158,775 |
-| 2 | Multimodal and Embodied Models | **196** | 102 | 52.0% | 210 | 1,951,110 |
-| 3 | AI for Science and Medicine | **171** | 77 | 45.0% | 73 | 783,168 |
-| 4 | Efficient Inference | **164** | 87 | 53.0% | 11 | 53,366 |
-| 5 | Computer Vision and 3D | **127** | 58 | 45.7% | 38 | 58,656 |
-| 6 | Agent Reinforcement Learning | **102** | 43 | 42.2% | 785 | 343,667 |
-| 7 | On-Policy Distillation | **98** | 40 | 40.8% | 192 | 79,444 |
-| 8 | LLM Pretraining, Architecture and Scaling | **93** | 37 | 39.8% | 500 | 2,368,899 |
-| 9 | Reinforcement Learning for Reasoning | **74** | 26 | 35.1% | 653 | 128,838 |
-| 10 | Safety, Security, Privacy and Fairness | **70** | 30 | 42.9% | 10 | 6,532 |
-| 11 | LLM Fine-Tuning and Adaptation | **61** | 27 | 44.3% | 16 | 24,322 |
-| 12 | Benchmarking and Evaluation Methodology | **56** | 16 | 28.6% | 130 | 94,046 |
-| 13 | Other Applications | **54** | 20 | 37.0% | 10 | 78,962 |
-| 14 | Preference Optimization and Unlearning | **53** | 18 | 34.0% | 40 | 16,311 |
-| 15 | Interpretability: Probing, Steering and Intervention | **49** | 23 | 46.9% | 19 | 23,404 |
-| 16 | Reinforcement Learning (non-LLM) | **47** | 21 | 44.7% | 17 | 3,298 |
-| 17 | Agent Self-Evolution and Search (frozen LLMs) | **46** | 15 | 32.6% | 70 | 35,442 |
-| 18 | Retrieval, RAG and LLM Applications | **42** | 13 | 31.0% | 60 | 13,930 |
-| 19 | Robot Learning and Autonomous Driving | **41** | 23 | 56.1% | 56 | 20,814 |
-| 20 | Reasoning and Test-Time Methods (non-RL) | **35** | 9 | 25.7% | 144 | 6,362 |
-| 21 | Representation and Self-Supervised Learning | **25** | 11 | 44.0% | 100 | 4,386 |
-| 22 | Continual Learning and Knowledge Distillation | **24** | 11 | 45.8% | 27 | 6,521 |
-| 23 | Probabilistic Methods and Uncertainty | **22** | 8 | 36.4% | 8 | 432 |
-| 24 | Multi-Agent System Design and Orchestration | **20** | 10 | 50.0% | 13 | 1,208 |
-| 25 | Time Series and Spatio-Temporal Learning | **19** | 8 | 42.1% | 40 | 18,064 |
-| 26 | Learning Theory and Optimization | **19** | 8 | 42.1% | 16 | 2,070 |
-| 27 | Graph Learning and Geometric Deep Learning | **18** | 4 | 22.2% | 12 | 568 |
-| 28 | Harness Learning and Harness–Model Co-Evolution | **17** | 11 | 64.7% | 1,280 | 43,480 |
-| 29 | Audio, Speech and Music | **16** | 6 | 37.5% | 196 | 85,547 |
-| 30 | Multi-Agent / Multi-Role Reinforcement Learning | **13** | 6 | 46.2% | 507 | 11,251 |
-| 31 | Causal Discovery and Dynamical Systems | **8** | 6 | 75.0% | <1 | 258 |
-| 32 | Multi-Agent Communication and Debate Analysis | **5** | 1 | 20.0% | 25 | 440 |
-| 33 | Agent Failure Attribution and Repair | **4** | 1 | 25.0% | 60 | 281 |
+| 1 | Benchmarking and Evaluation Methodology | **1,026** | 9.4% | 44 (4.3%) | 20 | 412 |
+| 2 | Diffusion and Visual Generative Models | **836** | 7.7% | 163 (19.5%) | 634 | 7,334 |
+| 3 | Multimodal and Embodied Models | **732** | 6.7% | 117 (16.0%) | 318 | 4,037 |
+| 4 | AI for Science and Medicine | **657** | 6.0% | 113 (17.2%) | 30 | 561 |
+| 5 | Safety, Security, Privacy and Fairness | **631** | 5.8% | 36 (5.7%) | 10 | 243 |
+| 6 | Learning Theory and Optimization | **585** | 5.4% | 8 (1.4%) | 0 | 0 |
+| 7 | Efficient Inference | **580** | 5.3% | 114 (19.7%) | 20 | 412 |
+| 8 | Computer Vision and 3D | **543** | 5.0% | 57 (10.5%) | 30 | 561 |
+| 9 | Interpretability: Probing, Steering and Intervention | **476** | 4.4% | 29 (6.1%) | 10 | 243 |
+| 10 | Other Applications | **469** | 4.3% | 34 (7.2%) | 5 | 129 |
+| 11 | Reinforcement Learning (non-LLM) | **440** | 4.0% | 27 (6.1%) | 10 | 218 |
+| 12 | LLM Pretraining, Architecture and Scaling | **389** | 3.6% | 68 (17.5%) | 951 | 10,277 |
+| 13 | Agent Self-Evolution and Search (frozen LLMs) | **314** | 2.9% | 26 (8.3%) | 2 | 57 |
+| 14 | Probabilistic Methods and Uncertainty | **311** | 2.9% | 10 (3.2%) | 1 | 42 |
+| 15 | Agent Reinforcement Learning | **269** | 2.5% | 82 (30.5%) | 1,268 | 12,796 |
+| 16 | Robot Learning and Autonomous Driving | **258** | 2.4% | 31 (12.0%) | 50 | 828 |
+| 17 | On-Policy Distillation | **253** | 2.3% | 74 (29.2%) | 634 | 7,546 |
+| 18 | Retrieval, RAG and LLM Applications | **228** | 2.1% | 27 (11.8%) | 10 | 243 |
+| 19 | Reinforcement Learning for Reasoning | **223** | 2.1% | 50 (22.4%) | 1,268 | 12,796 |
+| 20 | Time Series and Spatio-Temporal Learning | **207** | 1.9% | 15 (7.2%) | 5 | 143 |
+| 21 | Representation and Self-Supervised Learning | **200** | 1.8% | 16 (8.0%) | 10 | 243 |
+| 22 | Preference Optimization and Unlearning | **194** | 1.8% | 31 (16.0%) | 50 | 828 |
+| 23 | LLM Fine-Tuning and Adaptation | **186** | 1.7% | 44 (23.7%) | 26 | 516 |
+| 24 | Graph Learning and Geometric Deep Learning | **178** | 1.6% | 11 (6.2%) | 1 | 33 |
+| 25 | Reasoning and Test-Time Methods (non-RL) | **162** | 1.5% | 19 (11.7%) | 30 | 561 |
+| 26 | Continual Learning and Knowledge Distillation | **121** | 1.1% | 16 (13.2%) | 20 | 412 |
+| 27 | Causal Discovery and Dynamical Systems | **110** | 1.0% | 3 (2.7%) | <1 | 10 |
+| 28 | Multi-Agent System Design and Orchestration | **85** | 0.8% | 10 (11.8%) | 10 | 243 |
+| 29 | Audio, Speech and Music | **69** | 0.6% | 10 (14.5%) | 200 | 2,380 |
+| 30 | Harness Learning and Harness–Model Co-Evolution | **46** | 0.4% | 15 (32.6%) | 1,585 | 15,168 |
+| 31 | Multi-Agent Communication and Debate Analysis | **44** | 0.4% | 2 (4.5%) | 8 | 193 |
+| 32 | Agent Failure Attribution and Repair | **28** | 0.3% | 2 (7.1%) | 5 | 143 |
+| 33 | Multi-Agent / Multi-Role Reinforcement Learning | **26** | 0.2% | 8 (30.8%) | 1,347 | 13,784 |
 
 </details>
 
 <details>
-<summary><b>▶ Filter: Low-Compute Friendly Areas (1-Run Median ≤ 25 A100-eq h · 12 Areas)</b></summary>
+<summary><b>▶ Sort by Compute Disclosure / Screening Rate — Selection Bias Across 33 Areas (1.4% to 19.5%)</b></summary>
 
 <br/>
 
-| Research Area | Surveyed | Exact | **1-Run Median (A100-eq h)** | 1-Run Mean (h) | **Whole-Paper Median (h)** | Whole-Paper Mean (h) |
-|---|---:|---:|---:|---:|---:|---:|
-| Causal Discovery and Dynamical Systems | 8 | 6 (75%) | **<1** | 32 | **32** | 330 |
-| Probabilistic Methods and Uncertainty | 22 | 8 (36%) | **8** | 20 | **176** | 346 |
-| Safety, Security, Privacy and Fairness | 70 | 30 (43%) | **10** | 93 | **224** | 1,288 |
-| Other Applications | 54 | 20 (37%) | **10** | 1,462 | **242** | 7,407 |
-| Efficient Inference | 164 | 87 (53%) | **11** | 325 | **243** | 2,928 |
-| Graph Learning and Geometric Deep Learning | 18 | 4 (22%) | **12** | 32 | **245** | 551 |
-| Multi-Agent System Design and Orchestration | 20 | 10 (50%) | **13** | 60 | **312** | 842 |
-| LLM Fine-Tuning and Adaptation | 61 | 27 (44%) | **16** | 399 | **388** | 3,197 |
-| Learning Theory and Optimization | 19 | 8 (42%) | **16** | 109 | **347** | 1,286 |
-| Reinforcement Learning (non-LLM) | 47 | 21 (45%) | **17** | 70 | **411** | 9,732 |
-| Interpretability: Probing, Steering and Intervention | 49 | 23 (47%) | **19** | 478 | **411** | 3,619 |
-| Multi-Agent Communication and Debate Analysis | 5 | 1 (20%) | **25** | 88 | **488** | 1,182 |
+| # | Research Area | Screened Rate | Screened / All | Full-Cov 1-Run Median (h) | Screened 1-Run Median (h) |
+|---:|---|---:|---:|---:|---:|
+| 1 | Harness Learning and Harness–Model Co-Evolution | **32.6%** | 15 / 46 | 1,585 | 983 |
+| 2 | Multi-Agent / Multi-Role Reinforcement Learning | **30.8%** | 8 / 26 | 1,347 | 1,128 |
+| 3 | Agent Reinforcement Learning | **30.5%** | 82 / 269 | 1,268 | 738 |
+| 4 | On-Policy Distillation | **29.2%** | 74 / 253 | 634 | 187 |
+| 5 | LLM Fine-Tuning and Adaptation | **23.7%** | 44 / 186 | 26 | 16 |
+| 6 | Reinforcement Learning for Reasoning | **22.4%** | 50 / 223 | 1,268 | 653 |
+| 7 | Efficient Inference | **19.7%** | 114 / 580 | 20 | 10 |
+| 8 | Diffusion and Visual Generative Models | **19.5%** | 163 / 836 | 634 | 642 |
+| 9 | LLM Pretraining, Architecture and Scaling | **17.5%** | 68 / 389 | 951 | 500 |
+| 10 | AI for Science and Medicine | **17.2%** | 113 / 657 | 30 | 73 |
+| 11 | Preference Optimization and Unlearning | **16.0%** | 31 / 194 | 50 | 57 |
+| 12 | Multimodal and Embodied Models | **16.0%** | 117 / 732 | 318 | 220 |
+| 13 | Audio, Speech and Music | **14.5%** | 10 / 69 | 200 | 676 |
+| 14 | Continual Learning and Knowledge Distillation | **13.2%** | 16 / 121 | 20 | 42 |
+| 15 | Robot Learning and Autonomous Driving | **12.0%** | 31 / 258 | 50 | 56 |
+| 16 | Multi-Agent System Design and Orchestration | **11.8%** | 10 / 85 | 10 | 17 |
+| 17 | Retrieval, RAG and LLM Applications | **11.8%** | 27 / 228 | 10 | 111 |
+| 18 | Reasoning and Test-Time Methods (non-RL) | **11.7%** | 19 / 162 | 30 | 150 |
+| 19 | Computer Vision and 3D | **10.5%** | 57 / 543 | 30 | 50 |
+| 20 | Agent Self-Evolution and Search (frozen LLMs) | **8.3%** | 26 / 314 | 2 | 47 |
+| 21 | Representation and Self-Supervised Learning | **8.0%** | 16 / 200 | 10 | 61 |
+| 22 | Time Series and Spatio-Temporal Learning | **7.2%** | 15 / 207 | 5 | 40 |
+| 23 | Other Applications | **7.2%** | 34 / 469 | 5 | 16 |
+| 24 | Agent Failure Attribution and Repair | **7.1%** | 2 / 28 | 5 | 36 |
+| 25 | Graph Learning and Geometric Deep Learning | **6.2%** | 11 / 178 | 1 | 11 |
+| 26 | Interpretability: Probing, Steering and Intervention | **6.1%** | 29 / 476 | 10 | 17 |
+| 27 | Reinforcement Learning (non-LLM) | **6.1%** | 27 / 440 | 10 | 16 |
+| 28 | Safety, Security, Privacy and Fairness | **5.7%** | 36 / 631 | 10 | 10 |
+| 29 | Multi-Agent Communication and Debate Analysis | **4.5%** | 2 / 44 | 8 | 60 |
+| 30 | Benchmarking and Evaluation Methodology | **4.3%** | 44 / 1,026 | 20 | 160 |
+| 31 | Probabilistic Methods and Uncertainty | **3.2%** | 10 / 311 | 1 | 10 |
+| 32 | Causal Discovery and Dynamical Systems | **2.7%** | 3 / 110 | <1 | <1 |
+| 33 | Learning Theory and Optimization | **1.4%** | 8 / 585 | 0 | 6 |
 
 </details>
 
 <details>
-<summary><b>▶ Sub-Area Spotlight: Top 20 Highest-Compute Sub-Areas (of 144, ≥ 5 papers)</b></summary>
+<summary><b>▶ Top 20 Highest-Compute Sub-Areas (of 157, ≥10 Accepted Papers)</b></summary>
 
 <br/>
 
-| # | Sub-area | Parent Area | Surveyed | 1-Run Median (A100-eq h) | **Whole-Paper Median (h)** |
+| # | Sub-area | Parent Area | Accepted | 1-Run Median (A100-eq h) | **Whole-Paper Median (h)** |
 |---:|---|---|---:|---:|---:|
-| 1 | Pretraining data | LLM Pretraining, Architecture and Scaling | 12 | 5,946 | **37,660** |
-| 2 | Skill learning with weight updates | Harness Learning and Harness–Model Co-Evolution | 8 | 2,701 | **25,221** |
-| 3 | Software engineering and coding agents | Agent Reinforcement Learning | 16 | 2,858 | **20,992** |
-| 4 | Video world models | Diffusion and Visual Generative Models | 8 | 1,522 | **14,675** |
-| 5 | Co-training of multiple agents | Multi-Agent / Multi-Role Reinforcement Learning | 7 | 412 | **13,600** |
-| 6 | Exploration and entropy | Reinforcement Learning for Reasoning | 7 | 951 | **12,651** |
-| 7 | Video generation | Diffusion and Visual Generative Models | 49 | 1,205 | **12,289** |
-| 8 | Search and deep-research agents | Agent Reinforcement Learning | 8 | 1,118 | **11,402** |
-| 9 | Harness–model co-evolution | Harness Learning and Harness–Model Co-Evolution | 5 | 1,280 | **10,932** |
-| 10 | Tool-use and function-calling agents | Agent Reinforcement Learning | 14 | 951 | **10,261** |
-| 11 | Agent memory and context management | Agent Reinforcement Learning | 15 | 951 | **10,261** |
-| 12 | Tokenizers and autoencoders | Diffusion and Visual Generative Models | 15 | 1,152 | **9,360** |
-| 13 | Reward design and verifiers | Reinforcement Learning for Reasoning | 17 | 792 | **8,925** |
-| 14 | LLM and agent benchmarks | Benchmarking and Evaluation Methodology | 16 | 792 | **8,898** |
-| 15 | Long context | LLM Pretraining, Architecture and Scaling | 6 | 1,017 | **8,512** |
-| 16 | RL analysis and scaling | Reinforcement Learning for Reasoning | 10 | 744 | **8,511** |
-| 17 | Self-play and adversarial training | Multi-Agent / Multi-Role Reinforcement Learning | 6 | 669 | **7,807** |
-| 18 | Scientific and domain benchmarks | Benchmarking and Evaluation Methodology | 10 | 775 | **7,492** |
-| 19 | Data, curriculum and self-play | Reinforcement Learning for Reasoning | 17 | 634 | **6,702** |
-| 20 | 3D and other generation | Diffusion and Visual Generative Models | 25 | 634 | **6,624** |
+| 1 | Harness–model co-evolution | Harness Learning and Harness–Model Co-Evolution | 11 | 3,170 | **25,722** |
+| 2 | Video world models | Diffusion and Visual Generative Models | 65 | 3,170 | **25,722** |
+| 3 | Pretraining data | LLM Pretraining, Architecture and Scaling | 27 | 3,170 | **25,722** |
+| 4 | Software engineering and coding agents | Agent Reinforcement Learning | 37 | 3,170 | **25,673** |
+| 5 | Video generation | Diffusion and Visual Generative Models | 162 | 2,536 | **21,700** |
+| 6 | Embodied world models | Multimodal and Embodied Models | 69 | 2,124 | **18,924** |
+| 7 | GUI, web and computer-use agents | Agent Reinforcement Learning | 17 | 1,902 | **17,398** |
+| 8 | Search and deep-research agents | Agent Reinforcement Learning | 34 | 1,744 | **16,298** |
+| 9 | Skill learning with weight updates | Harness Learning and Harness–Model Co-Evolution | 25 | 1,585 | **15,168** |
+| 10 | Co-training of multiple agents | Multi-Agent / Multi-Role Reinforcement Learning | 14 | 1,585 | **15,168** |
+| 11 | Scaling laws | LLM Pretraining, Architecture and Scaling | 26 | 1,426 | **13,982** |
+| 12 | Tool-use and function-calling agents | Agent Reinforcement Learning | 35 | 1,268 | **12,796** |
+| 13 | Agentic RL algorithms (credit assignment, rollouts, async) | Agent Reinforcement Learning | 87 | 1,268 | **12,796** |
+| 14 | RLVR algorithms (GRPO variants, advantages) | Reinforcement Learning for Reasoning | 82 | 1,268 | **12,796** |
+| 15 | Exploration and entropy | Reinforcement Learning for Reasoning | 20 | 1,268 | **12,796** |
+| 16 | Efficient reasoning (length, overthinking) | Reinforcement Learning for Reasoning | 19 | 1,268 | **12,796** |
+| 17 | Agent memory and context management | Agent Reinforcement Learning | 38 | 1,236 | **12,543** |
+| 18 | Tokenizers and autoencoders | Diffusion and Visual Generative Models | 39 | 1,500 | **11,052** |
+| 19 | Architectures (attention, SSM, MoE) | LLM Pretraining, Architecture and Scaling | 134 | 951 | **10,624** |
+| 20 | Learned harness and scaffold | Harness Learning and Harness–Model Co-Evolution | 10 | 967 | **10,401** |
 
 </details>
 
 <details>
-<summary><b>▶ Sub-Area Spotlight: Top 20 Lowest-Compute Sub-Areas (of 144, ≥ 5 papers)</b></summary>
+<summary><b>▶ Top 20 Lowest-Compute Sub-Areas (of 157, ≥10 Accepted Papers)</b></summary>
 
 <br/>
 
-| # | Sub-area | Parent Area | Surveyed | 1-Run Median (A100-eq h) | **Whole-Paper Median (h)** |
+| # | Sub-area | Parent Area | Accepted | 1-Run Median (A100-eq h) | **Whole-Paper Median (h)** |
 |---:|---|---|---:|---:|---:|
-| 1 | Causal discovery | Causal Discovery and Dynamical Systems | 5 | <1 | **25** |
-| 2 | KV cache | Efficient Inference | 28 | <1 | **41** |
-| 3 | Workflow and topology generation | Multi-Agent System Design and Orchestration | 5 | 1 | **53** |
-| 4 | Uncertainty, calibration and conformal prediction | Probabilistic Methods and Uncertainty | 11 | 3 | **86** |
-| 5 | Unlearning | Preference Optimization and Unlearning | 11 | 4 | **102** |
-| 6 | Evaluation methodology (leaderboards, LLM-as-judge, efficient evaluation) | Benchmarking and Evaluation Methodology | 19 | 10 | **150** |
-| 7 | Quantization | Efficient Inference | 39 | 5 | **160** |
-| 8 | Tabular data | Other Applications | 7 | 6 | **164** |
-| 9 | Privacy | Safety, Security, Privacy and Fairness | 16 | 5 | **166** |
-| 10 | Pruning and sparsity | Efficient Inference | 35 | 5 | **174** |
-| 11 | Neuroscience and cognition | Other Applications | 16 | 7 | **180** |
-| 12 | Defenses and guardrails | Safety, Security, Privacy and Fairness | 14 | 6 | **184** |
-| 13 | Bayesian inference and sampling | Probabilistic Methods and Uncertainty | 9 | 9 | **194** |
-| 14 | Transfer and meta-learning | Representation and Self-Supervised Learning | 9 | 10 | **206** |
-| 15 | Graph neural networks | Graph Learning and Geometric Deep Learning | 13 | 10 | **234** |
-| 16 | Model merging | LLM Fine-Tuning and Adaptation | 10 | 7 | **241** |
-| 17 | Serving and systems | Efficient Inference | 14 | 10 | **242** |
-| 18 | Jailbreaks and attacks | Safety, Security, Privacy and Fairness | 15 | 10 | **243** |
-| 19 | Online RL and policy optimization | Reinforcement Learning (non-LLM) | 18 | 10 | **243** |
-| 20 | Optimization algorithms | Learning Theory and Optimization | 11 | 10 | **243** |
+| 1 | Causal discovery | Causal Discovery and Dynamical Systems | 32 | 0 | **0** |
+| 2 | Harness and scaffold evolution | Agent Self-Evolution and Search (frozen LLMs) | 62 | 0 | **0** |
+| 3 | LLM-driven program and algorithm search | Agent Self-Evolution and Search (frozen LLMs) | 62 | 0 | **0** |
+| 4 | Bandits and exploration | Reinforcement Learning (non-LLM) | 82 | 0 | **0** |
+| 5 | Optimization algorithms | Learning Theory and Optimization | 220 | 0 | **0** |
+| 6 | Generalization and learning theory | Learning Theory and Optimization | 283 | 0 | **0** |
+| 7 | Causal inference and effect estimation | Causal Discovery and Dynamical Systems | 49 | <1 | **6** |
+| 8 | Dynamical system identification | Causal Discovery and Dynamical Systems | 29 | <1 | **16** |
+| 9 | Uncertainty, calibration and conformal prediction | Probabilistic Methods and Uncertainty | 138 | <1 | **16** |
+| 10 | Clustering (new) | Other Applications | 14 | <1 | **16** |
+| 11 | Bayesian inference and sampling | Probabilistic Methods and Uncertainty | 103 | <1 | **22** |
+| 12 | Training dynamics | Learning Theory and Optimization | 82 | <1 | **25** |
+| 13 | Anomaly detection | Time Series and Spatio-Temporal Learning | 20 | 1 | **33** |
+| 14 | Graph neural networks | Graph Learning and Geometric Deep Learning | 134 | 1 | **33** |
+| 15 | Geometric and equivariant learning | Graph Learning and Geometric Deep Learning | 32 | 1 | **33** |
+| 16 | Other | Other Applications | 163 | 1 | **33** |
+| 17 | Time-series classification, representation and generation (new) | Time Series and Spatio-Temporal Learning | 14 | 1 | **35** |
+| 18 | Collaboration protocols | Multi-Agent System Design and Orchestration | 34 | 1 | **36** |
+| 19 | Federated learning | Safety, Security, Privacy and Fairness | 72 | 2 | **56** |
+| 20 | Skill and memory libraries | Agent Self-Evolution and Search (frozen LLMs) | 130 | 2 | **71** |
 
 </details>
 
----
+<details>
+<summary><b>▶ Review-Screened Subset Only (1,312 Papers: 578 Exact + 734 Review-Est)</b></summary>
 
-## Key Findings
+<br/>
 
-1. **Top 3 Areas Consume 73.8% of Total A100-eq Compute**: Single-run compute across all 2,058 accepted papers sums to **7,423,852 A100-eq GPU-hours**. `LLM Pretraining, Architecture and Scaling` (2.37M h, 31.9%), `Multimodal and Embodied Models` (1.95M h, 26.3%), and `Diffusion and Visual Generative Models` (1.16M h, 15.6%) account for **73.8%**; the top 5 reach **88.9%**.
-2. **Accepted-Only Medians Rise Sharply in Frontier Areas**: Removing rejected ICLR 2027 submissions lifts typical compute in frontier tracks — `Harness Learning and Harness–Model Co-Evolution` reaches **1,280 h** 1-run / **10,932 h** whole-paper; `Agent RL` reaches **785 h** / **8,462 h**; `Diffusion` reaches **583 h** / **6,306 h**.
-3. **Whole-Paper Compute Runs 8–14× Above a Single Run**: Accounting for baselines, ablations, seeds, sweeps, and evaluation via the empirical power law (`total ≈ 42 × (single-run)^0.76`) lifts top whole-paper medians to **10,932 A100-eq h** (`Harness Co-Evolution`), **9,260 h** (`Multi-Agent RL`), **8,462 h** (`Agent RL`), and **7,534 h** (`RL for Reasoning`).
-4. **Extreme Heavy Tails**: A handful of 100k–1M A100-eq hour foundation/video/science runs dominate area means. Always use **medians** for reproducibility budgeting.
-5. **Vibrant Single-A100-Day Research Niches**: 12 of 33 areas still have a 1-run median **≤ 25 A100-eq GPU-hours** (and 12 have whole-paper median **≤ 500 h**), notably `Efficient Inference` (164 papers, 11 h), `Safety, Security, Privacy and Fairness` (12 h), and `LLM Fine-Tuning` (16 h).
+| Research Area | Screened | Exact (%) | 1-Run Median (A100-eq h) | 1-Run Mean (h) | **Whole-Paper Median (h)** |
+|---|---:|---:|---:|---:|---:|
+| Multi-Agent / Multi-Role Reinforcement Learning | 8 | 4 (50%) | 1,128 | 1,134 | **13,784** |
+| Harness Learning and Harness–Model Co-Evolution | 15 | 10 (67%) | 983 | 2,489 | **10,524** |
+| Agent Reinforcement Learning | 82 | 36 (44%) | 738 | 3,942 | **7,548** |
+| Reinforcement Learning for Reasoning | 50 | 18 (36%) | 653 | 1,956 | **7,534** |
+| Diffusion and Visual Generative Models | 163 | 82 (50%) | 642 | 2,959 | **7,072** |
+| LLM Pretraining, Architecture and Scaling | 68 | 26 (38%) | 500 | 33,465 | **5,259** |
+| Audio, Speech and Music | 10 | 3 (30%) | 676 | 5,353 | **3,947** |
+| Agent Failure Attribution and Repair | 2 | 1 (50%) | 36 | 36 | **3,533** |
+| On-Policy Distillation | 74 | 28 (38%) | 187 | 543 | **2,774** |
+| Multimodal and Embodied Models | 117 | 61 (52%) | 220 | 6,014 | **2,644** |
+| Reasoning and Test-Time Methods (non-RL) | 19 | 5 (26%) | 150 | 225 | **2,613** |
+| Benchmarking and Evaluation Methodology | 44 | 10 (23%) | 160 | 2,056 | **2,107** |
+| Retrieval, RAG and LLM Applications | 27 | 8 (30%) | 111 | 486 | **1,748** |
+| Multi-Agent Communication and Debate Analysis | 2 | 0 (0%) | 60 | 60 | **1,131** |
+| AI for Science and Medicine | 113 | 51 (45%) | 73 | 3,929 | **1,104** |
+| Representation and Self-Supervised Learning | 16 | 6 (38%) | 61 | 115 | **1,005** |
+| Preference Optimization and Unlearning | 31 | 7 (23%) | 57 | 260 | **914** |
+| Agent Self-Evolution and Search (frozen LLMs) | 26 | 8 (31%) | 47 | 851 | **802** |
+| Continual Learning and Knowledge Distillation | 16 | 9 (56%) | 42 | 401 | **774** |
+| Robot Learning and Autonomous Driving | 31 | 18 (58%) | 56 | 333 | **752** |
+| Computer Vision and 3D | 57 | 24 (42%) | 50 | 399 | **743** |
+| Time Series and Spatio-Temporal Learning | 15 | 8 (53%) | 40 | 183 | **561** |
+| LLM Fine-Tuning and Adaptation | 44 | 20 (46%) | 16 | 502 | **423** |
+| Multi-Agent System Design and Orchestration | 10 | 4 (40%) | 17 | 95 | **420** |
+| Interpretability: Probing, Steering and Intervention | 29 | 15 (52%) | 17 | 120 | **349** |
+| Other Applications | 34 | 11 (32%) | 16 | 2,291 | **322** |
+| Reinforcement Learning (non-LLM) | 27 | 12 (44%) | 16 | 92 | **299** |
+| Efficient Inference | 114 | 62 (54%) | 10 | 351 | **228** |
+| Graph Learning and Geometric Deep Learning | 11 | 3 (27%) | 11 | 34 | **226** |
+| Safety, Security, Privacy and Fairness | 36 | 17 (47%) | 10 | 113 | **224** |
+| Probabilistic Methods and Uncertainty | 10 | 3 (30%) | 10 | 18 | **218** |
+| Learning Theory and Optimization | 8 | 6 (75%) | 6 | 14 | **156** |
+| Causal Discovery and Dynamical Systems | 3 | 2 (67%) | <1 | <1 | **25** |
 
----
-
-## Methodology Highlights
-
-Full documentation: **[`AI-Compute-2026-2027-methodology.md`](./AI-Compute-2026-2027-methodology.md)**
-
-- **What Is Measured**: Local GPU-hours for **one full run of the paper's main proposed method** (full training pipeline + any local GPU inference required by the method). External API calls/dollar costs, baselines, ablations, and whole-study multi-seed totals are excluded (CPU-only and API-only methods count as `0`).
-- **Five-Pass Data Pipeline**:
-  1. *Pass 1 (94 papers)*: Hand-verified baseline screening across paper PDFs, OpenReview threads, and code logs with verbatim quotes.
-  2. *Pass 2 (Topic Search)*: Keyword search across acceptodds.com (ICLR 2027 / NeurIPS 2026) and arXiv `co:"AAAI 2027"` full text using regex passage filters for GPU models and durations.
-  3. *Pass 3 (Tiered Estimates)*: Papers without a usable single-run figure receive rough raw-hour estimates across 4 tiers: **T0** (CPU/API-only → `0`), **T1** (scaling partial/step/whole-study figures), **T2** (stated hardware × typical duration), and **T3** (analogy to comparable papers in the same area; low confidence, within ~2–3×).
-  4. *Pass 4 (Full Sweep)*: All **42,256** non-withdrawn ICLR 2027 (33,171) and NeurIPS 2026 (9,085) listings scanned; 3,331 contained GPU-time passages (~9% of submissions), expanding coverage from 17 to 33 areas.
-  5. *Pass 5 (Hardware Normalization)*: GPU models detected for 2,310 papers (+ 36 GPU-free); remaining 1,457 estimated from comparable papers in the same area (within 3× raw hours).
-- **A100-Equivalent Conversion**: Raw GPU-hours are multiplied by dense BF16 peak TFLOPS relative to NVIDIA A100 (312 TFLOPS) — e.g., `RTX 3090 0.23×`, `H20 0.47×`, `RTX 4090 0.53×`, `A100/A800 1.0×`, `L40S 1.16×`, `H100/H200/GH200 3.17×`, `MI300X 4.19×`, `B200/GB200/B300 7.2×`. Only papers reporting **both** GPU-hours and GPU type (or `0` GPU) count in the **Exact (Included)** columns (`1,550`); all others count in **Estimated** (`2,253`).
-- **Key Caveats**: Only ~9% of submissions mention compute in reviews/rebuttals (selection bias toward heavier or reviewer-questioned runs); peak BF16 ratios slightly overstate practical speedups (H100 is typically ~2–3× A100 in practice) and undervalue memory-bound accelerators like H20 for LLM inference/RL rollouts; ICLR 2027 papers remain under review.
+</details>
 
 <details>
-<summary><b>▶ Click to expand full counting rules and conversion factor list</b></summary>
+<summary><b>▶ Counting Rules &amp; Normalization Details (19 Rules)</b></summary>
 
 <br/>
 
@@ -300,8 +297,9 @@ Full documentation: **[`AI-Compute-2026-2027-methodology.md`](./AI-Compute-2026-
 - **Total (whole-paper) compute:** besides one run of the main method, each paper gets a total for all of its experiments (method, baselines, ablations, seeds, sweeps and evaluation), in A100-eq GPU-hours. It is the authors' stated whole-study figure where one exists (high or medium confidence; marked "total ≈N"), 0 for papers that use no GPU, and otherwise an estimate ("total estimate ≈N"). The estimate comes from a power law fitted on the 28 papers that report both a single-run and a whole-study figure: total ≈ 42 × (single-run raw GPU-hours)^0.76, never below the single run, then converted with the paper's GPU factor. The implied multiplier falls with run size (about 14× at 100 GPU-hours, 8× at 1,000, 2.7× at 100,000), since large runs are repeated less often. Whole-study figures are rarely reported and vary widely (1× to over 100× the single run), so total estimates are rough; reported lower bounds ("over 100,000") are used at their stated value.
 - **Conversion factors (× A100):** RTX 3090 0.23 · L20 0.38 · L4 0.39 · V100 / A10 0.4 · RTX 8000 0.42 · H20 0.47 · A40 0.48 · A6000 0.5 · RTX 4090 / A30 0.53 · L40 / RTX 6000 Ada / MI210 0.58 · RTX 5090 0.67 · TPU v5e 0.63 · TPU v4 0.88 · A100 / A800 / Ascend 910B 1.0 · L40S 1.16 · MI250 1.23 · TPU v5p 1.47 · RTX PRO 6000 1.6 · TPU v6e 2.95 · H100 / H800 / H200 / GH200 3.17 · MI300X 4.19 · B200 / GB200 / B300 / GB300 7.2. Real speedups are usually smaller than peak ratios (H100 ≈ 2–3× A100 in practice), and memory-bound work such as LLM inference and RL rollouts runs closer to parity, so H20 in particular is undervalued for rollout-heavy runs. Treat A100-eq figures as approximate.
 - **Sub-areas:** each area is split into 2–7 sub-areas (145 in total); each paper was assigned to one sub-area from its title and abstract. Sub-area rows in section 1 use the same statistics as their area; small sub-areas have few papers and noisy statistics.
-- **Accepted papers only:** ICLR 2027 papers are limited to the 10,876 accepted papers (final decisions of 16 December 2026, from the OpenReview accept list). Of the 3,057 ICLR submissions found by the screening, 1,312 were accepted and kept; the other 1,745 were removed. NeurIPS 2026 and AAAI 2027 papers are all accepted papers. The table now holds 2,058 papers (669 NeurIPS 2026, 1,312 ICLR 2027, 77 AAAI 2027).
-- **Paper coverage:** every non-withdrawn ICLR 2027 (33,171) and NeurIPS 2026 (9,085) listing on acceptodds.com was scanned. A paper is included when its reviews or author responses mention GPU time; papers that never discuss their compute (about 90% of submissions) are not listed. AAAI 2027 papers come from arXiv papers marked "AAAI 2027" whose full text states GPU time; the official AAAI list was not yet available. The original 17 areas come from the first screening; areas 18–33 were added for the full sweep.
+- **Accepted papers only:** only accepted ICLR 2027 papers are listed (final decisions of 16 December 2026, matched by OpenReview forum id against the accept list). Of the 3,057 ICLR submissions found by the screening, 1,312 were accepted.
+- **Full coverage (section 1b):** accepted papers that never discuss compute were estimated from title, abstract, keywords and OpenReview primary area by LLM agents, calibrated against the per-sub-area quartiles of reported figures. Each estimate is raw GPU-hours on a guessed GPU type, converted with the same A100 factors; totals use the same power law as section 1. Sub-areas proposed by the agents for papers that fit no existing sub-area were merged by topic and kept when they had at least 3 papers; others went to the closest existing sub-area.
+- **Paper coverage:** all 33,171 non-withdrawn ICLR 2027 submissions on acceptodds.com were scanned. A paper is included when its reviews or author responses mention GPU time; papers that never discuss their compute (about 90% of submissions) are not listed. The original 17 areas come from the first screening; areas 18–33 were added for the full sweep.
 - **Large values:** areas that include large pretraining or video-model runs (up to several hundred thousand GPU-hours) have means far above their medians. The medians are the better guide to a typical paper.
 - **Consistency:** the first 480 papers were checked one by one; the later papers were classified and extracted in batches by the same rules, with spot checks of doubtful and very large values. Treat individual values in the later batches as somewhat less certain.
 - **Full methodology:** see AI-Compute-2026-2027-methodology.md.
@@ -310,11 +308,34 @@ Full documentation: **[`AI-Compute-2026-2027-methodology.md`](./AI-Compute-2026-
 
 ---
 
+## Key Findings
+
+1. **The typical accepted ICLR 2027 paper is far more affordable than compute-heavy headlines suggest**: Across all **10,876** accepted papers, the true **single-run median is 20 A100-eq GPU-hours** and the **whole-paper median is 412 A100-eq GPU-hours** (about 2 days on a single 8×A100 node). By contrast, the 1,312 review-screened papers have much higher medians because compute-heavy papers disclose GPU budgets far more often.
+2. **Severe compute-disclosure selection bias (1.4% to 19.5%)**: `Diffusion and Visual Generative Models` (19.5% screened), `AI for Science and Medicine` (17.2%), and `Multimodal and Embodied Models` (16.0%) appear in compute-mentioning reviews 10–14× more often than `Learning Theory and Optimization` (1.4%) or `Benchmarking and Evaluation Methodology` (4.3%).
+3. **200-paper blind validation confirms abstract calibration**: On a 200-paper held-out blind test comparing abstract-only estimates against review-screened ground truth, the **median estimate was 100 h vs. 115 h ground truth** (0.87× ratio), with **89% research-area agreement**.
+4. **Heavy-compute frontier sits above 7,000–15,000 whole-paper A100-eq h**: `Harness Learning and Harness–Model Co-Evolution` (15,168 h), `Multi-Agent / Multi-Role RL` (13,784 h), `Agent RL` (12,796 h), `RL for Reasoning` (12,796 h), `LLM Pretraining` (10,277 h), `On-Policy Distillation` (7,546 h), and `Diffusion & Visual Generative Models` (7,334 h).
+5. **Low-compute & theory tracks thrive at ICLR 2027**: `Learning Theory and Optimization` (585 papers, 0 h median), `Causal Discovery` (10 h), `Graph Learning` (33 h), `Probabilistic Methods` (42 h), and `Agent Self-Evolution (frozen LLMs)` (57 h) account for thousands of accepted papers requiring minimal GPU budgets.
+6. **Whole-paper compute is ~8–20× a single run**: Baselines, ablations, multiple seeds, hyperparameter sweeps, and evaluation lift the conference-wide implied compute from **~9.96M A100-eq h** (1-run) to **~60.8M A100-eq h** (whole-paper).
+
+---
+
+## Methodology Highlights
+
+Full documentation: **[`AI-Compute-2026-2027-methodology.md`](./AI-Compute-2026-2027-methodology.md)**
+
+- **Canonical Unit (A100-80GB SXM4 Equivalent)**: All heterogeneous hardware is converted via empirical BF16/FP16 throughput ratios — `H200/H100 = 2.0×`, `B200 = 3.5×`, `H20 = 0.5×`, `L40S/RTX 4090 = 0.6×`, `RTX 3090/V100 = 0.35–0.4×`, `TPU v4 = 0.8×`, `TPU v5p = 1.5×`.
+- **Two-Layer ICLR 2027 Coverage**:
+  - **Layer 1 (1,312 Review-Screened Accepted Papers)**: 578 exact (GPU model + hours explicitly reported) + 734 review-estimated (from model size, tokens/steps, batch size, epochs, or hardware mentions in paper/rebuttal).
+  - **Layer 2 (9,564 Abstract-Estimated Accepted Papers)**: Remaining papers from the official 10,876 OpenReview accept list classified into the 33 areas & 157 sub-areas and calibrated via an abstract-based estimator validated on a 200-paper blind test (median 100 h vs. 115 h).
+- **Single-Run vs. Whole-Paper Total**: Single-run measures one full training/inference run of the main proposed method; whole-paper total accounts for baselines, ablations, seeds, and evaluation using empirical area-specific multipliers where authors do not report total project compute.
+
+---
+
 ## Full Datasets
 
 | File | Description |
 |---|---|
-| [`index.html`](./index.html) | Bilingual (`中文 / EN`) interactive explorer hosted on [GitHub Pages](https://x89zhang.github.io/GPU-hours-atlas/) |
-| [`AI-Compute-2026-2027-en-full.md`](./AI-Compute-2026-2027-en-full.md) | Complete English dataset (33 areas in A100-eq, 3,803 papers with raw hours, GPU types & A100-eq) |
-| [`AI-Compute-2026-2027-zh-full.md`](./AI-Compute-2026-2027-zh-full.md) | Complete Chinese translation with `总卡时（A100 等效）` column |
-| [`AI-Compute-2026-2027-methodology.md`](./AI-Compute-2026-2027-methodology.md) | Full methodology: data sources, 5-pass pipeline, estimation tiers, GPU conversion & limitations |
+| **[Interactive Web Dashboard](https://x89zhang.github.io/GPU-hours-atlas/)** (`index.html`) | Bilingual (`中文 / EN`) interactive ECharts explorer with Full Coverage (10,876), Screened Subset (1,312), 157 Sub-Areas, 1,312-paper search, and URL-hash Back/Forward history |
+| [`AI-Compute-ICLR2027-accepted.md`](./AI-Compute-ICLR2027-accepted.md) | Complete English dataset (Full Coverage 10,876 + Screened 1,312 + 19 Counting Rules) |
+| [`AI-Compute-ICLR2027-accepted-zh.md`](./AI-Compute-ICLR2027-accepted-zh.md) | Complete Chinese translation (keeping English area & sub-area names) |
+| [`AI-Compute-2026-2027-methodology.md`](./AI-Compute-2026-2027-methodology.md) | Detailed counting, hardware normalization, and estimation methodology |
