@@ -459,9 +459,9 @@ const I18N = {
     insights: [
       { t: "1. arXiv 全文精读后，ICLR 2027 真实中位数仅 10 卡时（整篇 243 卡时）", p: "对全部 9,564 篇非审稿披露论文补充 4,632 篇 arXiv 全文读取与统一 T0–T3 估算后，全会 10,876 篇录用论文的单次中位数为 10 A100-eq h（均数 1,090 h），整篇中位数为 243 A100-eq h（约 1 台 8×A100 跑 1.3 天）。" },
       { t: "2. 精确报告论文翻倍至 1,103 篇（审稿 578 + 全文 525）", p: "精确报告论文（含无 GPU）的单次中位数为 76 h、均数 2,980 h；其余 9,773 篇估算论文的单次中位数为 10 h、均数 877 h，清晰揭示“披露算力论文偏向重算力”的选择偏差。" },
-      { t: "3. 录用规模最大的前 5 大方向占全会近 35%", p: "ICLR 2027 录用论文最多的方向为 Benchmarking & Evaluation（1,026 篇）、Diffusion & Visual Gen（836 篇）、Multimodal & Embodied（732 篇）、AI for Science（657 篇）与 Safety & Privacy（631 篇）。" },
-      { t: "4. 最重算力梯队：整篇中位数 3,500–8,100 A100 等效卡时", p: "全文高精度口径下，整篇中位数最高的 5 大方向为 Harness Co-Evolution（8,137 h）、Agent RL（6,297 h）、Multi-Agent RL（4,226 h）、RL for Reasoning（3,713 h）与 Diffusion & Visual Gen（3,514 h）。" },
-      { t: "5. 163 个细分方向支持学术界精准寻找低算力赛道", p: "全会最低算力方向包括 Learning Theory（585 篇，0 h）、Causal Discovery（整篇 9 h）、Probabilistic Methods（30 h）、Graph Learning（30 h）与冻结 LLM 的 Agent Self-Evolution（42 h）。" },
+      { t: "3. 录用规模最大的前 5 大方向占全会近 35%", p: "ICLR 2027 录用论文最多的方向为 Benchmarking & Evaluation（1,028 篇）、Diffusion & Visual Gen（801 篇）、Multimodal & Embodied（725 篇）、AI for Science（645 篇）与 Safety & Privacy（643 篇）。" },
+      { t: "4. 最重算力梯队：整篇中位数 3,700–8,100 A100 等效卡时", p: "全文高精度口径下，整篇中位数最高的 5 大方向为 Harness Co-Evolution（8,137 h）、Agent RL（6,331 h）、Multi-Agent RL（4,416 h）、Diffusion & Visual Gen（3,713 h）与 RL for Reasoning（3,713 h）。" },
+      { t: "5. 163 个细分方向支持学术界精准寻找低算力赛道", p: "全会最低算力方向包括 Learning Theory（521 篇，0 h）、Causal Discovery（整篇 9 h）、Graph Learning（30 h）、Probabilistic Methods（36 h）与冻结 LLM 的 Agent Self-Evolution（42 h）。" },
       { t: "6. 分级盲测精度：正文报告 84% 在 3× 内，T1–T3 偏差均接近 1.0×", p: "盲测显示：正文直接报告 3× 内 84%（10× 内 98%）；部分数据推算 T1 为 73%/93%；硬件×时长 T2 为 56%/80%；含全文细节类比 T3 为 52%/85%；仅摘要类比 T3 为 44%/76%。" }
     ]
   },
@@ -514,9 +514,9 @@ const I18N = {
     insights: [
       { t: "1. Full-Text Precision: True ICLR 2027 Median Is 10 h (243 h Whole-Paper)", p: "Reading 4,632 arXiv full texts and applying uniform T0–T3 estimation across all 10,876 accepted ICLR 2027 papers reveals a true single-run median of 10 A100-eq h (mean 1,090 h) and whole-paper median of 243 h (~1.3 days on 1× 8×A100 node)." },
       { t: "2. Exact-Reported Papers Nearly Doubled to 1,103 (578 Screened + 525 arXiv)", p: "Exact papers (both hours & GPU type reported, or no GPU) have a 1-run median of 76 h (mean 2,980 h), while the 9,773 estimated papers have a 1-run median of 10 h (mean 877 h), quantifying disclosure bias." },
-      { t: "3. Top 5 Largest Areas Account for ~35% of ICLR 2027", p: "By accepted paper volume: Benchmarking & Evaluation (1,026), Diffusion & Visual Gen (836), Multimodal & Embodied (732), AI for Science (657), and Safety & Privacy (631)." },
-      { t: "4. Heaviest Compute Tier: 3,500–8,100 A100-eq h Whole-Paper Median", p: "Top 5 full-coverage whole-paper medians: Harness Co-Evolution (8,137 h), Agent RL (6,297 h), Multi-Agent RL (4,226 h), RL for Reasoning (3,713 h), and Diffusion & Visual Gen (3,514 h)." },
-      { t: "5. 163 Sub-Areas Pinpoint Low-Compute Academic Niches", p: "Lightest areas include Learning Theory (585 papers, 0 h), Causal Discovery (9 h whole-paper), Probabilistic Methods (30 h), Graph Learning (30 h), and frozen-LLM Agent Self-Evolution (42 h)." },
+      { t: "3. Top 5 Largest Areas Account for ~35% of ICLR 2027", p: "By accepted paper volume: Benchmarking & Evaluation (1,028), Diffusion & Visual Gen (801), Multimodal & Embodied (725), AI for Science (645), and Safety & Privacy (643)." },
+      { t: "4. Heaviest Compute Tier: 3,700–8,100 A100-eq h Whole-Paper Median", p: "Top 5 full-coverage whole-paper medians: Harness Co-Evolution (8,137 h), Agent RL (6,331 h), Multi-Agent RL (4,416 h), Diffusion & Visual Gen (3,713 h), and RL for Reasoning (3,713 h)." },
+      { t: "5. 163 Sub-Areas Pinpoint Low-Compute Academic Niches", p: "Lightest areas include Learning Theory (521 papers, 0 h), Causal Discovery (9 h whole-paper), Graph Learning (30 h), Probabilistic Methods (36 h), and frozen-LLM Agent Self-Evolution (42 h)." },
       { t: "6. Tiered Blind Validation: 1.0× Typical Bias Across All Tiers", p: "Blind accuracy: Text-reported 84% within 3× (98% within 10×); Partial-scaled T1 73%/93%; Hardware×duration T2 56%/80%; Full-text analogy T3 52%/85%; Abstract-only T3 44%/76%." }
     ]
   }
