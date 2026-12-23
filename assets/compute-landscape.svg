@@ -44,52 +44,52 @@
 <text x="762" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#475569">1.5k–4k</text>
 <circle cx="835" cy="26" r="5" fill="#e11d48" opacity="0.85"/>
 <text x="844" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#475569">&gt;4k (Total)</text>
-<circle cx="721.9" cy="142.4" r="32.0" fill="#f59e0b" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="642.3" cy="166.9" r="30.6" fill="#f59e0b" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="379.8" cy="175.9" r="28.5" fill="#f59e0b" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="287.9" cy="112.3" r="18.8" fill="#e11d48" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="117.2" cy="99.7" r="18.5" fill="#e11d48" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="252.7" cy="146.3" r="16.1" fill="#f59e0b" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="584.9" cy="275.5" r="15.8" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="235.1" cy="344.1" r="15.6" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="526.0" cy="320.9" r="12.5" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="867.4" cy="344.1" r="11.4" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="275.7" cy="198.5" r="10.5" fill="#f59e0b" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="497.6" cy="289.8" r="10.3" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="695.1" cy="141.6" r="32.0" fill="#f59e0b" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="637.0" cy="166.9" r="30.7" fill="#f59e0b" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="383.6" cy="175.9" r="28.6" fill="#f59e0b" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="284.1" cy="110.4" r="18.8" fill="#e11d48" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="116.4" cy="99.7" r="18.4" fill="#e11d48" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="249.6" cy="146.8" r="15.9" fill="#f59e0b" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="575.7" cy="275.5" r="15.8" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="229.0" cy="335.1" r="15.6" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="519.8" cy="320.9" r="12.5" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="868.9" cy="344.1" r="11.5" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="526.7" cy="275.5" r="10.8" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="273.4" cy="196.9" r="10.5" fill="#f59e0b" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="134.8" cy="175.9" r="9.8" fill="#f59e0b" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="441.0" cy="369.4" r="7.9" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="256.5" cy="344.1" r="7.1" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="279.5" cy="264.5" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="322.4" cy="423.7" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="206.0" cy="275.5" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="565.0" cy="355.1" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="224.4" cy="296.9" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="446.4" cy="344.1" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="230.5" cy="275.5" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="320.1" cy="458.0" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="101.9" cy="135.4" r="6.0" fill="#e11d48" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="174.6" cy="320.9" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="418.8" cy="369.4" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="240.4" cy="389.4" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="147.1" cy="344.1" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="529.8" cy="458.0" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="103.4" cy="344.1" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="218.3" cy="423.7" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="115.7" cy="309.8" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="166.2" cy="458.0" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
-<text x="853.4" y="330.1" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">Benchmarking &amp; Eval (1,026, 5h)</text>
-<text x="703.9" y="120.4" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">Diffusion &amp; Visual Gen (836, 295h)</text>
-<text x="628.3" y="194.9" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">Multimodal &amp; Embodied (732, 180h)</text>
-<text x="596.9" y="265.5" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">AI for Science &amp; Med (657, 20h)</text>
-<text x="577.0" y="367.1" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">Safety &amp; Privacy (631, 4h)</text>
-<text x="541.8" y="450.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">Learning Theory (585, 0h)</text>
-<text x="407.8" y="165.9" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">LLM Pretraining (389, 150h)</text>
-<text x="303.9" y="100.3" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">Agent RL (269, 542h)</text>
-<text x="238.7" y="162.3" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">RL for Reasoning (223, 273h)</text>
-<text x="289.7" y="188.5" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">On-Policy Distillation (253, 95h)</text>
-<text x="129.2" y="91.7" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">Harness Co-Evolution (46, 700h)</text>
-<text x="113.9" y="147.4" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">Multi-Agent RL (26, 340h)</text>
-<text x="511.6" y="281.8" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">CV &amp; 3D (543, 15h)</text>
-<text x="538.0" y="334.9" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">Efficient Inference (580, 8h)</text>
-<text x="230.3" y="417.7" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">Graph Learning (178, 1h)</text>
+<circle cx="572.7" cy="389.4" r="8.4" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="270.3" cy="344.1" r="7.6" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="219.0" cy="275.5" r="6.5" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="278.7" cy="264.5" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="574.2" cy="355.1" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="311.6" cy="423.7" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="443.3" cy="344.1" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="220.5" cy="278.1" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="224.4" cy="300.8" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="301.7" cy="423.7" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="101.1" cy="141.6" r="6.0" fill="#e11d48" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="170.8" cy="315.0" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="396.6" cy="369.4" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="146.3" cy="344.1" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="238.2" cy="423.7" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="480.8" cy="458.0" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="102.7" cy="344.1" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="209.8" cy="423.7" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="112.6" cy="309.8" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="161.6" cy="458.0" r="6.0" fill="#10b981" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.5"/>
+<text x="854.9" y="330.1" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">Benchmarking &amp; Eval (1,028, 5h)</text>
+<text x="677.1" y="119.6" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">Diffusion &amp; Visual Gen (801, 300h)</text>
+<text x="623.0" y="194.9" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">Multimodal &amp; Embodied (725, 180h)</text>
+<text x="587.7" y="265.5" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">AI for Science &amp; Med (645, 20h)</text>
+<text x="586.2" y="367.1" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">Safety &amp; Privacy (643, 4h)</text>
+<text x="492.8" y="450.0" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">Learning Theory (521, 0h)</text>
+<text x="411.6" y="165.9" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">LLM Pretraining (394, 150h)</text>
+<text x="300.1" y="98.4" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">Agent RL (264, 564h)</text>
+<text x="235.6" y="162.8" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">RL for Reasoning (219, 270h)</text>
+<text x="287.4" y="186.9" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">On-Policy Distillation (250, 98h)</text>
+<text x="128.4" y="91.7" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">Harness Co-Evolution (45, 700h)</text>
+<text x="113.1" y="153.6" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">Multi-Agent RL (25, 300h)</text>
+<text x="540.7" y="267.5" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">CV &amp; 3D (581, 20h)</text>
+<text x="531.8" y="334.9" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">Efficient Inference (572, 8h)</text>
+<text x="221.8" y="417.7" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#1e293b">Graph Learning (167, 1h)</text>
 </svg>
