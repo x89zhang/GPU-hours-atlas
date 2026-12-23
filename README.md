@@ -351,7 +351,8 @@ Full documentation: **[`AI-Compute-2026-2027-methodology.md`](./AI-Compute-2026-
 
 | File | Description |
 |---|---|
-| **[Interactive Web Dashboard](https://x89zhang.github.io/GPU-hours-atlas/)** (`index.html`) | Bilingual (`中文 / EN`) interactive ECharts explorer with Full Coverage (10,876), Screened Subset (1,312), 163 Sub-Areas, 1,312-paper search, and URL-hash Back/Forward history |
+| **[Interactive Web Dashboard](https://x89zhang.github.io/GPU-hours-atlas/)** (`index.html`) | Bilingual (`中文 / EN`) interactive ECharts explorer with Full Coverage (10,876), Screened Subset (1,312), 163 Sub-Areas, Agent Safety Collection (209), 1,312-paper search, and URL-hash Back/Forward history |
+| [`iclr2027_agent_safety.md`](./iclr2027_agent_safety.md) / [`.csv`](./iclr2027_agent_safety.csv) | Curated 209 accepted ICLR 2027 Agent Safety, Privacy & Control papers across 11 categories (also browsable in the [Agent Safety tab](https://x89zhang.github.io/GPU-hours-atlas/#tab=agentsafety)) |
 | [`AI-Compute-ICLR2027-accepted.md`](./AI-Compute-ICLR2027-accepted.md) | Complete English dataset (Full Coverage 10,876 with arXiv full-text precision + Screened 1,312 + 19 Counting Rules) |
 | [`AI-Compute-ICLR2027-accepted-zh.md`](./AI-Compute-ICLR2027-accepted-zh.md) | Complete Chinese translation (keeping English area & sub-area names) |
 | [`AI-Compute-2026-2027-methodology.md`](./AI-Compute-2026-2027-methodology.md) | Detailed counting, hardware normalization, and estimation methodology |
