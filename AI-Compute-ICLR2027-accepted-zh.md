@@ -1,6 +1,6 @@
 # ICLR 2027 录用论文 GPU 算力统计（A100 等效卡时）
 
-范围说明：第一节与论文列表涵盖全部 10,876 篇 ICLR 2027 录用论文中在审稿意见或作者回复中讨论了 GPU 耗时的 **1,312 篇**（约 12%，偏向重算力论文），其中 578 篇具有精确数值（同时报告卡时与 GPU 型号），734 篇为基于审稿讨论的估算。第 1b 节补充了其余 9,564 篇录用论文基于标题与摘要的估算，实现全量覆盖。数据、规则与方法论详见 `AI-Compute-2026-2027-methodology.md`。
+统计范围：第一部分与论文明细覆盖全部 10,876 篇 ICLR 2027 录用论文中，审稿意见或作者回复讨论过 GPU 算力的 1,312 篇论文（约占 12%，偏向重算力方向）；其中 578 篇有精确数据（同时报告了卡时与 GPU 型号），734 篇基于审稿讨论进行估算。第 1b 部分覆盖全部 10,876 篇录用论文：其余 9,564 篇尽可能从 arXiv 全文中读取了算力数据（新增 525 篇精确报告，全量精确论文共 1,103 篇），其余按统一分级规则估算。数据、规则与方法与 `AI-Compute-2026-2027-en.md` 一致（详见 `AI-Compute-2026-2027-methodology.md`）。
 
 ## 一、各方向算力统计（审稿披露子集 · A100 等效卡时）
 
@@ -183,201 +183,219 @@
 
 ## 一b、全量覆盖：全部 10,876 篇 ICLR 2027 录用论文（A100 等效卡时）
 
-本表覆盖全部 **10,876 篇** ICLR 2027 录用论文：其中 1,312 篇来自上表审稿筛选（审稿或回复中提及算力），其余 9,564 篇从未讨论算力，仅根据标题与摘要估算（8,206 篇类比估算，1,358 篇因纯理论/仅 API/仅 CPU 记为 0）。在 200 篇具有精确报告算力的录用论文盲测中，该估算器的中位数表现良好（估算 100 vs 报告 115 A100 等效卡时；方向一致率 89%），但单篇落在报告值 3× 以内的比例为 44%、10× 以内为 72%。因此全量表适合反映各方向的整体格局（按方向中位数），不宜用于判断单篇论文。标有 `(new)` 的细分方向为适配未归入原有细分方向的论文而新增。
+本表覆盖全部 **10,876 篇** ICLR 2027 录用论文：包括第一部分审稿筛选的 1,312 篇，以及审稿中未讨论算力的其余 9,564 篇。“精确（Exact）”指论文同时明确报告了 GPU 卡时与 GPU 型号，或明确不使用 GPU；其余均归为估算（Estimated）。全量共有 **1,103 篇精确论文**（审稿筛选 578 篇 + 从 arXiv 全文新读取 525 篇）。
 
-| 方向 / 细分方向 | 全部录用篇数 | 来自审稿筛选 | 摘要估算篇数 | 摘要估算中位数 | 全量范围 | 全量均数 | 全量中位数 | 全量整篇均数 | 全量整篇中位数 |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| **All areas（全部方向汇总）** | 10876 | 1312 | 9564 | 20 | 0–1,458,200 | 916 | 20 | 5,588 | 412 |
-| **Benchmarking and Evaluation Methodology** | 1026 | 44 | 982 | 20 | 0–15,850 | 173 | 20 | 1,625 | 412 |
-| ↳ LLM and agent benchmarks | 394 | 15 | 379 | 10 | 0–15,850 | 168 | 10 | 1,500 | 243 |
-| ↳ Multimodal and vision benchmarks | 299 | 10 | 289 | 50 | 0–1,585 | 154 | 50 | 1,908 | 828 |
-| ↳ Scientific and domain benchmarks | 160 | 10 | 150 | 20 | 0–12,680 | 218 | 20 | 1,752 | 412 |
-| ↳ Evaluation methodology (leaderboards, LLM-as-judge, efficient evaluation) | 173 | 9 | 164 | 5 | 0–13,000 | 176 | 5 | 1,304 | 143 |
-| **Causal Discovery and Dynamical Systems** | 110 | 3 | 107 | <1 | 0–100 | 5 | <1 | 88 | 10 |
-| ↳ Causal discovery | 32 | 1 | 31 | 0 | 0–100 | 5 | 0 | 84 | 0 |
-| ↳ Causal inference and effect estimation | 49 | 0 | 49 | <1 | 0–100 | 6 | <1 | 113 | 6 |
-| ↳ Dynamical system identification | 29 | 2 | 27 | <1 | 0–10 | 2 | <1 | 51 | 16 |
-| **Interpretability: Probing, Steering and Intervention** | 476 | 29 | 447 | 10 | 0–1,540 | 49 | 10 | 911 | 243 |
-| ↳ Probing and representation analysis | 140 | 8 | 132 | 10 | 0–951 | 73 | 10 | 1,009 | 243 |
-| ↳ Steering and activation intervention | 79 | 5 | 74 | 10 | 2–1,540 | 54 | 10 | 1,791 | 243 |
-| ↳ Sparse autoencoders and features | 47 | 4 | 43 | 20 | <1–634 | 57 | 20 | 911 | 412 |
-| ↳ Circuits and mechanistic analysis | 76 | 3 | 73 | 10 | 0–634 | 36 | 10 | 594 | 243 |
-| ↳ Attribution and explanation | 78 | 5 | 73 | 5 | 0–216 | 20 | 5 | 372 | 143 |
-| ↳ Multimodal interpretability | 56 | 4 | 52 | 15 | 5–634 | 36 | 15 | 601 | 367 |
-| **Efficient Inference** | 580 | 114 | 466 | 20 | 0–9,510 | 189 | 20 | 2,042 | 412 |
-| ↳ KV cache | 125 | 16 | 109 | 16 | 0–1,934 | 69 | 16 | 1,045 | 412 |
-| ↳ Speculative and parallel decoding | 78 | 15 | 63 | 63 | <1–6,340 | 384 | 63 | 3,803 | 1,305 |
-| ↳ Quantization | 123 | 31 | 92 | 20 | 0–4,320 | 233 | 16 | 2,460 | 412 |
-| ↳ Pruning and sparsity | 82 | 23 | 59 | 20 | <1–2,500 | 129 | 20 | 1,511 | 412 |
-| ↳ Token reduction and context compression | 100 | 20 | 80 | 10 | 0–9,510 | 197 | 10 | 1,856 | 243 |
-| ↳ Serving and systems | 72 | 9 | 63 | 30 | 0–3,170 | 170 | 25 | 2,013 | 507 |
-| **Agent Failure Attribution and Repair** | 28 | 2 | 26 | 5 | 0–317 | 36 | 5 | 742 | 143 |
-| ↳ Failure attribution | 15 | 1 | 14 | 5 | 0–20 | 7 | 5 | 161 | 143 |
-| ↳ Failure repair | 13 | 1 | 12 | 15 | 0–317 | 71 | 20 | 1,411 | 412 |
-| **Multi-Agent Communication and Debate Analysis** | 44 | 2 | 42 | 5 | 0–158 | 16 | 8 | 303 | 193 |
-| ↳ Multi-agent debate | 13 | 0 | 13 | 5 | 0–20 | 8 | 5 | 173 | 143 |
-| ↳ Communication, disclosure and collusion | 31 | 2 | 29 | 5 | 0–158 | 19 | 10 | 358 | 243 |
-| **Agent Self-Evolution and Search (frozen LLMs)** | 314 | 26 | 288 | 0 | 0–15,850 | 92 | 2 | 905 | 57 |
-| ↳ Harness and scaffold evolution | 62 | 7 | 55 | 0 | 0–1,344 | 60 | 0 | 596 | 0 |
-| ↳ Prompt and workflow optimization | 23 | 3 | 20 | 5 | 0–317 | 31 | 5 | 522 | 143 |
-| ↳ Skill and memory libraries | 130 | 1 | 129 | 2 | 0–634 | 15 | 2 | 256 | 71 |
-| ↳ LLM-driven program and algorithm search | 62 | 6 | 56 | 0 | 0–317 | 31 | 0 | 469 | 0 |
-| ↳ AI scientist and research agents | 37 | 9 | 28 | 1 | 0–15,850 | 558 | 24 | 4,675 | 473 |
-| **Multi-Agent System Design and Orchestration** | 85 | 10 | 75 | 10 | 0–2,536 | 93 | 10 | 1,094 | 243 |
-| ↳ Workflow and topology generation | 14 | 1 | 13 | 10 | 0–634 | 83 | 10 | 1,148 | 243 |
-| ↳ Routing and orchestration | 37 | 6 | 31 | 20 | 0–2,536 | 141 | 20 | 1,554 | 412 |
-| ↳ Collaboration protocols | 34 | 3 | 31 | 0 | 0–500 | 45 | 1 | 570 | 36 |
-| **Harness Learning and Harness–Model Co-Evolution** | 46 | 15 | 31 | 1,585 | 5–9,720 | 1,957 | 1,585 | 16,596 | 15,168 |
-| ↳ Learned harness and scaffold | 10 | 4 | 6 | 1,268 | 10–5,605 | 1,634 | 967 | 13,953 | 10,401 |
-| ↳ Harness–model co-evolution | 11 | 4 | 7 | 3,170 | 5–9,720 | 3,201 | 3,170 | 24,862 | 25,722 |
-| ↳ Skill learning with weight updates | 25 | 7 | 18 | 1,585 | 12–3,842 | 1,538 | 1,585 | 14,016 | 15,168 |
-| **Agent Reinforcement Learning** | 269 | 82 | 187 | 1,585 | 9–79,250 | 2,822 | 1,268 | 19,327 | 12,796 |
-| ↳ Search and deep-research agents | 34 | 7 | 27 | 1,902 | 200–9,510 | 2,446 | 1,744 | 19,307 | 16,298 |
-| ↳ Software engineering and coding agents | 37 | 14 | 23 | 3,170 | 24–79,250 | 7,645 | 3,170 | 42,387 | 25,673 |
-| ↳ Tool-use and function-calling agents | 35 | 8 | 27 | 1,585 | 20–9,510 | 1,983 | 1,268 | 16,343 | 12,796 |
-| ↳ GUI, web and computer-use agents | 17 | 3 | 14 | 2,219 | 50–9,510 | 3,098 | 1,902 | 23,315 | 17,398 |
-| ↳ Embodied, game and text-environment agents | 21 | 5 | 16 | 951 | 9–2,596 | 779 | 951 | 7,971 | 10,277 |
-| ↳ Agent memory and context management | 38 | 11 | 27 | 1,268 | 20–79,250 | 3,735 | 1,236 | 21,851 | 12,543 |
-| ↳ Agentic RL algorithms (credit assignment, rollouts, async) | 87 | 34 | 53 | 1,268 | 10–16,000 | 1,295 | 1,268 | 11,587 | 12,796 |
-| **Multi-Agent / Multi-Role Reinforcement Learning** | 26 | 8 | 18 | 1,426 | 150–4,755 | 1,345 | 1,347 | 12,921 | 13,784 |
-| ↳ Multi-role training of one policy | 7 | 0 | 7 | 1,268 | 200–1,902 | 1,115 | 1,268 | 11,199 | 12,796 |
-| ↳ Co-training of multiple agents | 14 | 4 | 10 | 1,585 | 150–4,755 | 1,586 | 1,585 | 14,812 | 15,168 |
-| ↳ Self-play and adversarial training | 5 | 4 | 1 | 1,902 | 209–1,902 | 994 | 831 | 10,036 | 9,260 |
-| **Preference Optimization and Unlearning** | 194 | 31 | 163 | 50 | 0–6,340 | 309 | 50 | 3,282 | 828 |
-| ↳ DPO and preference-optimization methods | 32 | 6 | 26 | 45 | 0–1,585 | 144 | 40 | 1,782 | 698 |
-| ↳ Reward modeling and RLHF | 59 | 13 | 46 | 317 | 0–1,585 | 504 | 200 | 5,532 | 2,624 |
-| ↳ Safety alignment fine-tuning | 38 | 4 | 34 | 158 | <1–6,340 | 538 | 113 | 5,132 | 1,996 |
-| ↳ Unlearning | 55 | 5 | 50 | 10 | 0–2,500 | 73 | 10 | 771 | 243 |
-| ↳ Alignment data selection and synthesis | 10 | 3 | 7 | 50 | 10–634 | 119 | 54 | 1,577 | 871 |
-| **On-Policy Distillation** | 253 | 74 | 179 | 634 | 0–16,801 | 708 | 634 | 7,376 | 7,546 |
-| ↳ On-policy distillation for reasoning | 75 | 25 | 50 | 951 | 0–1,969 | 764 | 951 | 8,327 | 10,277 |
-| ↳ Self-distillation | 72 | 11 | 61 | 476 | 0–1,268 | 502 | 476 | 5,945 | 6,060 |
-| ↳ Agent and tool-use distillation | 43 | 16 | 27 | 951 | 31–1,585 | 612 | 634 | 6,941 | 7,546 |
-| ↳ Multimodal distillation | 43 | 13 | 30 | 634 | 4–9,510 | 848 | 634 | 8,147 | 7,546 |
-| ↳ Off-policy and cross-architecture LLM distillation | 20 | 9 | 11 | 150 | 10–16,801 | 1,146 | 167 | 8,243 | 2,460 |
-| **Reinforcement Learning for Reasoning** | 223 | 50 | 173 | 1,268 | <1–43,112 | 1,522 | 1,268 | 16,659 | 12,796 |
-| ↳ RLVR algorithms (GRPO variants, advantages) | 82 | 13 | 69 | 1,268 | 10–9,510 | 1,442 | 1,268 | 13,457 | 12,796 |
-| ↳ Exploration and entropy | 20 | 5 | 15 | 1,268 | 792–4,755 | 1,514 | 1,268 | 52,316 | 12,796 |
-| ↳ Efficient reasoning (length, overthinking) | 19 | 2 | 17 | 1,268 | 118–9,510 | 1,549 | 1,268 | 13,872 | 12,796 |
-| ↳ Reward design and verifiers | 44 | 9 | 35 | 951 | 28–13,980 | 1,388 | 951 | 12,600 | 10,277 |
-| ↳ Data, curriculum and self-play | 29 | 13 | 16 | 1,268 | 30–9,510 | 1,230 | 951 | 11,385 | 10,277 |
-| ↳ RL analysis and scaling | 29 | 8 | 21 | 634 | <1–43,112 | 2,234 | 634 | 14,380 | 7,546 |
-| **Multimodal and Embodied Models** | 732 | 117 | 615 | 476 | <1–201,057 | 2,363 | 318 | 14,369 | 4,037 |
-| ↳ Multimodal reasoning | 102 | 24 | 78 | 634 | 2–6,410 | 774 | 300 | 7,260 | 3,321 |
-| ↳ Visual perception and grounding | 101 | 16 | 85 | 150 | 3–30,000 | 1,243 | 150 | 8,278 | 1,912 |
-| ↳ Video understanding | 95 | 14 | 81 | 100 | 5–3,170 | 525 | 100 | 5,156 | 1,404 |
-| ↳ Vision-language-action and robot models | 256 | 29 | 227 | 634 | <1–77,906 | 2,430 | 634 | 16,073 | 7,546 |
-| ↳ Embodied world models | 69 | 20 | 49 | 2,536 | 4–97,382 | 6,715 | 2,124 | 35,904 | 18,924 |
-| ↳ Speech and omni-modal models | 42 | 6 | 36 | 792 | 10–201,057 | 7,899 | 693 | 32,871 | 6,803 |
-| ↳ Spatial and 3D reasoning | 67 | 8 | 59 | 300 | 5–15,850 | 870 | 282 | 7,142 | 3,088 |
-| **Diffusion and Visual Generative Models** | 836 | 163 | 673 | 634 | 0–117,360 | 2,478 | 634 | 16,583 | 7,334 |
-| ↳ Image generation and editing | 224 | 38 | 186 | 200 | 1–63,400 | 1,825 | 300 | 12,290 | 3,242 |
-| ↳ Video generation | 162 | 29 | 133 | 3,170 | 2–63,400 | 4,238 | 2,536 | 27,519 | 21,700 |
-| ↳ Few-step distillation and acceleration | 130 | 45 | 85 | 100 | <1–6,340 | 960 | 139 | 8,197 | 2,079 |
-| ↳ Diffusion RL and alignment | 76 | 21 | 55 | 634 | 5–6,340 | 865 | 634 | 8,165 | 7,540 |
-| ↳ Tokenizers and autoencoders | 39 | 9 | 30 | 1,542 | 10–9,510 | 2,587 | 1,500 | 19,212 | 11,052 |
-| ↳ 3D and other generation | 140 | 14 | 126 | 200 | 0–117,360 | 2,030 | 200 | 13,098 | 2,380 |
-| ↳ Video world models | 65 | 7 | 58 | 3,170 | 2–63,400 | 6,164 | 3,170 | 36,664 | 25,722 |
-| **Continual Learning and Knowledge Distillation** | 121 | 16 | 105 | 20 | 0–4,755 | 150 | 20 | 1,556 | 412 |
-| ↳ Continual and class-incremental learning | 61 | 4 | 57 | 5 | 0–4,755 | 108 | 6 | 1,008 | 165 |
-| ↳ Vision knowledge distillation | 10 | 3 | 7 | 50 | 1–3,519 | 438 | 75 | 3,895 | 1,116 |
-| ↳ LLM continual learning | 50 | 9 | 41 | 40 | <1–1,585 | 143 | 38 | 1,756 | 630 |
-| **LLM Pretraining, Architecture and Scaling** | 389 | 68 | 321 | 951 | 0–1,458,200 | 7,624 | 951 | 26,946 | 10,277 |
-| ↳ Architectures (attention, SSM, MoE) | 134 | 24 | 110 | 1,585 | 3–84,639 | 2,618 | 951 | 17,975 | 10,624 |
-| ↳ Scaling laws | 26 | 4 | 22 | 1,585 | 0–95,100 | 9,936 | 1,426 | 37,906 | 13,982 |
-| ↳ Optimizers and training dynamics | 69 | 8 | 61 | 951 | 18–14,740 | 1,671 | 951 | 13,408 | 10,277 |
-| ↳ Pretraining data | 27 | 9 | 18 | 2,060 | 95–402,590 | 21,881 | 3,170 | 76,132 | 25,722 |
-| ↳ Diffusion language models | 92 | 17 | 75 | 317 | 0–1,458,200 | 17,380 | 317 | 40,300 | 4,449 |
-| ↳ Long context | 23 | 5 | 18 | 951 | 1–4,755 | 1,398 | 1,000 | 12,319 | 10,277 |
-| ↳ Tokenization | 13 | 1 | 12 | 28 | 0–14,131 | 1,366 | 50 | 7,541 | 828 |
-| ↳ Training systems and kernels (new) | 5 | 0 | 5 | 158 | 10–951 | 290 | 158 | 3,609 | 2,624 |
-| **LLM Fine-Tuning and Adaptation** | 186 | 44 | 142 | 30 | 0–7,101 | 242 | 26 | 2,397 | 516 |
-| ↳ Parameter-efficient fine-tuning | 54 | 5 | 49 | 20 | 2–634 | 44 | 20 | 714 | 412 |
-| ↳ Model merging | 34 | 6 | 28 | 4 | <1–1,747 | 130 | 5 | 1,291 | 143 |
-| ↳ Fine-tuning data selection | 32 | 14 | 18 | 55 | 0–1,902 | 272 | 50 | 3,013 | 828 |
-| ↳ SFT and instruction tuning | 45 | 8 | 37 | 150 | 1–6,400 | 430 | 150 | 4,042 | 2,213 |
-| ↳ Domain adaptation | 16 | 11 | 5 | 158 | <1–7,101 | 634 | 45 | 5,226 | 764 |
-| ↳ Knowledge and model editing (new) | 5 | 0 | 5 | 10 | 5–20 | 13 | 10 | 290 | 243 |
-| **Reasoning and Test-Time Methods (non-RL)** | 162 | 19 | 143 | 30 | 0–6,340 | 186 | 30 | 2,698 | 561 |
-| ↳ Test-time scaling and search | 76 | 6 | 70 | 20 | 0–6,340 | 199 | 20 | 3,119 | 412 |
-| ↳ Chain-of-thought analysis | 35 | 5 | 30 | 20 | 0–634 | 103 | 20 | 1,421 | 412 |
-| ↳ Verifiers and process reward models | 19 | 5 | 14 | 63 | 0–634 | 176 | 63 | 2,469 | 1,305 |
-| ↳ Latent reasoning | 32 | 3 | 29 | 63 | 2–1,872 | 251 | 113 | 3,230 | 1,809 |
-| **Retrieval, RAG and LLM Applications** | 228 | 27 | 201 | 5 | 0–6,340 | 196 | 10 | 1,947 | 243 |
-| ↳ Retrieval and embeddings | 91 | 15 | 76 | 5 | 0–3,000 | 260 | 20 | 2,581 | 412 |
-| ↳ Retrieval-augmented generation | 60 | 7 | 53 | 10 | 0–783 | 45 | 10 | 678 | 243 |
-| ↳ Code applications | 34 | 1 | 33 | 5 | 0–6,340 | 332 | 5 | 3,003 | 143 |
-| ↳ Domain applications | 43 | 4 | 39 | 5 | 0–4,755 | 164 | 5 | 1,540 | 143 |
-| **Safety, Security, Privacy and Fairness** | 631 | 36 | 595 | 10 | 0–3,170 | 51 | 10 | 721 | 243 |
-| ↳ Jailbreaks and attacks | 121 | 3 | 118 | 10 | 0–3,170 | 72 | 10 | 892 | 243 |
-| ↳ Defenses and guardrails | 135 | 9 | 126 | 10 | 0–951 | 68 | 10 | 955 | 243 |
-| ↳ Privacy | 107 | 11 | 96 | 10 | 0–951 | 44 | 10 | 625 | 243 |
-| ↳ Watermarking and provenance | 103 | 5 | 98 | 20 | 0–832 | 56 | 20 | 790 | 412 |
-| ↳ Fairness and bias | 42 | 2 | 40 | 5 | 0–476 | 31 | 5 | 489 | 143 |
-| ↳ Federated learning | 72 | 2 | 70 | 2 | 0–127 | 13 | 2 | 387 | 56 |
-| ↳ Robustness | 48 | 4 | 44 | 5 | 0–464 | 27 | 6 | 390 | 143 |
-| ↳ AI alignment, control and agent safety (new) | 3 | 0 | 3 | 0 | 0–158 | 53 | 0 | 875 | 0 |
-| **Computer Vision and 3D** | 543 | 57 | 486 | 30 | 0–9,510 | 252 | 30 | 2,296 | 561 |
-| ↳ Detection and segmentation | 104 | 9 | 95 | 20 | 0–2,536 | 91 | 20 | 1,052 | 440 |
-| ↳ 3D reconstruction and rendering | 233 | 30 | 203 | 50 | 0–9,510 | 477 | 50 | 3,992 | 828 |
-| ↳ Recognition and classification | 68 | 6 | 62 | 20 | 0–800 | 54 | 20 | 686 | 412 |
-| ↳ Video understanding (non-LLM) | 39 | 6 | 33 | 30 | <1–951 | 95 | 38 | 1,224 | 698 |
-| ↳ Low-level vision | 96 | 6 | 90 | 50 | <1–800 | 91 | 50 | 1,124 | 827 |
-| ↳ Human motion and pose (new) | 3 | 0 | 3 | 100 | 16–300 | 139 | 100 | 1,648 | 1,404 |
-| **Representation and Self-Supervised Learning** | 200 | 16 | 184 | 10 | 0–47,550 | 591 | 10 | 3,762 | 243 |
-| ↳ Visual self-supervised learning | 60 | 6 | 54 | 100 | <1–6,340 | 491 | 100 | 4,337 | 1,404 |
-| ↳ Contrastive and multimodal representations | 74 | 3 | 71 | 2 | 0–47,550 | 1,178 | 4 | 6,316 | 120 |
-| ↳ Transfer and meta-learning | 60 | 7 | 53 | 3 | 0–634 | 28 | 6 | 409 | 153 |
-| ↳ Disentangled and identifiable representations (new) | 3 | 0 | 3 | 1 | 1–5 | 2 | 1 | 70 | 33 |
-| ↳ Dimensionality reduction and manifold learning (new) | 3 | 0 | 3 | <1 | <1 | <1 | <1 | 12 | 10 |
-| **Reinforcement Learning (non-LLM)** | 440 | 27 | 413 | 10 | 0–1,440 | 23 | 10 | 359 | 218 |
-| ↳ Offline RL | 64 | 3 | 61 | 10 | 0–50 | 11 | 10 | 238 | 218 |
-| ↳ Model-based RL and world models | 73 | 4 | 69 | 30 | 0–300 | 35 | 20 | 564 | 412 |
-| ↳ Online RL and policy optimization | 158 | 12 | 146 | 11 | 0–600 | 24 | 11 | 373 | 243 |
-| ↳ Multi-agent RL | 63 | 5 | 58 | 5 | 0–1,440 | 38 | 5 | 532 | 129 |
-| ↳ Bandits and exploration | 82 | 3 | 79 | 0 | 0–60 | 6 | 0 | 111 | 0 |
-| **Robot Learning and Autonomous Driving** | 258 | 31 | 227 | 50 | 0–15,850 | 405 | 50 | 3,341 | 828 |
-| ↳ Manipulation policies | 129 | 20 | 109 | 50 | <1–1,585 | 117 | 50 | 1,416 | 828 |
-| ↳ Locomotion and humanoids | 20 | 3 | 17 | 53 | 3–400 | 93 | 53 | 1,174 | 744 |
-| ↳ Autonomous driving | 56 | 7 | 49 | 200 | 5–15,850 | 1,526 | 300 | 11,191 | 3,242 |
-| ↳ Navigation and planning | 53 | 1 | 52 | 18 | 0–200 | 36 | 16 | 552 | 297 |
-| **AI for Science and Medicine** | 657 | 113 | 544 | 20 | 0–193,370 | 805 | 30 | 4,256 | 561 |
-| ↳ Molecules, chemistry and materials | 135 | 31 | 104 | 40 | 0–26,184 | 482 | 50 | 3,634 | 828 |
-| ↳ Proteins, biology and omics | 175 | 33 | 142 | 20 | 0–98,640 | 1,179 | 30 | 6,369 | 561 |
-| ↳ Physics, PDEs and weather | 204 | 36 | 168 | 20 | 0–193,370 | 1,104 | 20 | 4,386 | 412 |
-| ↳ Medicine and healthcare | 143 | 13 | 130 | 20 | <1–9,510 | 225 | 24 | 2,072 | 473 |
-| **Time Series and Spatio-Temporal Learning** | 207 | 15 | 192 | 5 | 0–1,585 | 41 | 5 | 467 | 143 |
-| ↳ Forecasting | 100 | 8 | 92 | 3 | 0–1,478 | 26 | 3 | 191 | 76 |
-| ↳ Anomaly detection | 20 | 2 | 18 | 1 | 0–50 | 5 | 1 | 97 | 33 |
-| ↳ Spatio-temporal and traffic | 25 | 1 | 24 | 10 | 0–300 | 31 | 10 | 479 | 243 |
-| ↳ Time-series foundation models | 45 | 4 | 41 | 20 | 3–1,585 | 107 | 30 | 1,322 | 561 |
-| ↳ Time-series classification, representation and generation (new) | 14 | 0 | 14 | 1 | <1–200 | 18 | 1 | 260 | 35 |
-| ↳ Sequence model architectures (new) | 3 | 0 | 3 | 10 | 1–10 | 7 | 10 | 174 | 243 |
-| **Graph Learning and Geometric Deep Learning** | 178 | 11 | 167 | 1 | 0–198 | 10 | 1 | 191 | 33 |
-| ↳ Graph neural networks | 134 | 7 | 127 | 1 | 0–198 | 8 | 1 | 154 | 33 |
-| ↳ Graph generation | 12 | 2 | 10 | 40 | <1–100 | 32 | 25 | 540 | 486 |
-| ↳ Geometric and equivariant learning | 32 | 2 | 30 | 1 | 0–81 | 12 | 1 | 218 | 33 |
-| **Learning Theory and Optimization** | 585 | 8 | 577 | 0 | 0–200 | 5 | 0 | 84 | 0 |
-| ↳ Optimization algorithms | 220 | 5 | 215 | 0 | 0–200 | 7 | 0 | 119 | 0 |
-| ↳ Generalization and learning theory | 283 | 1 | 282 | 0 | 0–80 | 1 | 0 | 22 | 0 |
-| ↳ Training dynamics | 82 | 2 | 80 | <1 | 0–158 | 12 | <1 | 203 | 25 |
-| **Probabilistic Methods and Uncertainty** | 311 | 10 | 301 | 1 | 0–3,170 | 32 | 1 | 383 | 42 |
-| ↳ Bayesian inference and sampling | 103 | 6 | 97 | <1 | 0–2,536 | 32 | <1 | 357 | 22 |
-| ↳ Uncertainty, calibration and conformal prediction | 138 | 4 | 134 | <1 | 0–3,170 | 36 | <1 | 392 | 16 |
-| ↳ Probabilistic generative models | 70 | 0 | 70 | 5 | 0–300 | 26 | 5 | 401 | 143 |
-| **Audio, Speech and Music** | 69 | 10 | 59 | 200 | <1–63,400 | 2,353 | 200 | 12,727 | 2,380 |
-| ↳ Speech | 27 | 2 | 25 | 50 | 1–6,340 | 659 | 60 | 5,200 | 951 |
-| ↳ Music | 17 | 5 | 12 | 200 | 1–63,400 | 6,646 | 200 | 29,998 | 2,380 |
-| ↳ Audio generation and codecs | 25 | 3 | 22 | 250 | <1–14,515 | 1,262 | 300 | 9,112 | 3,242 |
-| **Other Applications** | 469 | 34 | 435 | 3 | 0–72,000 | 266 | 5 | 1,556 | 129 |
-| ↳ Tabular data | 62 | 5 | 57 | 2 | 0–4,755 | 166 | 2 | 1,337 | 74 |
-| ↳ Recommendation | 43 | 2 | 41 | 20 | 0–72,000 | 2,447 | 20 | 11,848 | 412 |
-| ↳ Neuroscience and cognition | 162 | 10 | 152 | 10 | 0–336 | 33 | 10 | 492 | 243 |
-| ↳ Other | 163 | 17 | 146 | 1 | 0–951 | 19 | 1 | 279 | 33 |
-| ↳ Clustering (new) | 14 | 0 | 14 | <1 | 0–5 | <1 | <1 | 22 | 16 |
-| ↳ Combinatorial and black-box optimization (new) | 17 | 0 | 17 | 5 | 0–100 | 31 | 5 | 480 | 143 |
-| ↳ Spiking and neuromorphic networks (new) | 5 | 0 | 5 | 50 | 5–100 | 45 | 50 | 723 | 828 |
-| ↳ Game theory and mechanism design (new) | 3 | 0 | 3 | 0 | 0–1 | <1 | 0 | 11 | 0 |
+其余 9,564 篇论文的数据来源构成：
+- **arXiv 全文明确给出或可推导算力（2,535 篇）：** 566 篇直接报告（525 篇精确，41 篇 GPU 型号估算）、375 篇由部分实验耗时按比例推算（T1）、1,471 篇按所报告硬件 × 典型运行时长估算（T2）、123 篇明确不使用 GPU（T0）。
+- **arXiv 全文无可用算力信息（2,097 篇）：** 结合正文中的训练细节，与同类报告算力的论文类比估算（T3）。
+- **未上 arXiv，仅凭标题与摘要（4,852 篇）：** 与同类论文类比估算（T3）。
+- **保留首轮摘要估算（80 篇）：** 无法重新估算的论文。
+
+盲测精度（在已知精确算力的论文上进行盲测；前三行对照审稿数据，后两行对照全文数据）：
+
+| 算力获取方式 | 测试篇数 | 典型偏差 | 3× 误差内 | 10× 误差内 |
+|---|---:|---:|---:|---:|
+| 正文直接报告 | 43 | 1.0× | 84% | 98% |
+| 部分数据按比例推算至单次运行（T1） | 15 | 0.95× | 73% | 93% |
+| 报告硬件 × 典型运行时长（T2） | 41 | 1.0× | 56% | 80% |
+| 同类论文类比，含全文训练细节（T3） | 99 | 1.0× | 52% | 85% |
+| 同类论文类比，仅摘要（T3） | 99 | 0.97× | 44% | 76% |
+
+各方向中位数比单篇估算更可靠（单篇估算可能偏差 10× 及以上）。标有 `(new)` 的细分方向为适配原有分类未覆盖的论文而新增。每篇论文的数值、估算方法、原文引用与 arXiv 链接均保存在 `iclr2027_accepted_estimates.csv` 中。
+
+| Research Area / Sub-area | 全部录用篇数 | 精确篇数 | 精确均数 | 精确中位数 | 估算篇数 | 估算均数 | 估算中位数 | 综合范围 | 综合均数 | 综合中位数 | 整篇总均数 | 整篇总中位数 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| **All areas** | 10,876 | 1,103 | 2,980 | 76 | 9,773 | 877 | 10 | 0–1,458,200 | 1,090 | 10 | 5,710 | 243 |
+| **Benchmarking and Evaluation Methodology** | 1,026 | 47 | 1,322 | 37 | 979 | 142 | 5 | 0–36,518 | 196 | 5 | 1,480 | 143 |
+| ↳ LLM and agent benchmarks | 394 | 11 | 3,394 | 37 | 383 | 154 | 0 | 0–36,518 | 244 | 0 | 1,651 | 0 |
+| ↳ Multimodal and vision benchmarks | 299 | 14 | 596 | 69 | 285 | 80 | 20 | 0–4,295 | 104 | 20 | 1,146 | 412 |
+| ↳ Scientific and domain benchmarks | 160 | 11 | 263 | 40 | 149 | 227 | 8 | 0–12,680 | 230 | 8 | 1,677 | 209 |
+| ↳ Evaluation methodology (leaderboards, LLM-as-judge, efficient evaluation) | 173 | 11 | 1,236 | 26 | 162 | 146 | 4 | 0–13,000 | 215 | 4 | 1,485 | 121 |
+| **Causal Discovery and Dynamical Systems** | 110 | 7 | 1 | 0 | 103 | 8 | <1 | 0–212 | 8 | <1 | 124 | 9 |
+| ↳ Causal discovery | 32 | 3 | 0 | 0 | 29 | 10 | 0 | 0–150 | 9 | 0 | 129 | 0 |
+| ↳ Causal inference and effect estimation | 49 | 2 | 3 | 3 | 47 | 8 | <1 | 0–212 | 7 | <1 | 137 | 9 |
+| ↳ Dynamical system identification | 29 | 2 | 1 | 1 | 27 | 7 | <1 | 0–170 | 7 | <1 | 97 | 17 |
+| **Interpretability: Probing, Steering and Intervention** | 476 | 38 | 123 | 12 | 438 | 21 | 5 | 0–1,540 | 29 | 5 | 637 | 143 |
+| ↳ Probing and representation analysis | 140 | 10 | 138 | 31 | 130 | 23 | 5 | 0–864 | 31 | 5 | 510 | 143 |
+| ↳ Steering and activation intervention | 79 | 5 | 320 | 18 | 74 | 9 | 6 | <1–1,540 | 29 | 6 | 1,396 | 165 |
+| ↳ Sparse autoencoders and features | 47 | 7 | 21 | 6 | 40 | 70 | 5 | <1–1,500 | 63 | 6 | 799 | 165 |
+| ↳ Circuits and mechanistic analysis | 76 | 4 | 324 | 276 | 72 | 13 | 4 | 0–745 | 30 | 4 | 617 | 121 |
+| ↳ Attribution and explanation | 78 | 9 | 28 | 6 | 69 | 13 | 2 | 0–216 | 14 | 2 | 272 | 68 |
+| ↳ Multimodal interpretability | 56 | 3 | 4 | 3 | 53 | 14 | 6 | 2–158 | 14 | 6 | 284 | 165 |
+| **Efficient Inference** | 580 | 80 | 215 | 7 | 500 | 682 | 8 | 0–200,000 | 617 | 8 | 3,123 | 205 |
+| ↳ KV cache | 125 | 13 | 233 | 3 | 112 | 28 | 6 | <1–1,934 | 49 | 6 | 783 | 175 |
+| ↳ Speculative and parallel decoding | 78 | 13 | 320 | 58 | 65 | 366 | 26 | 0–4,688 | 359 | 32 | 3,753 | 715 |
+| ↳ Quantization | 123 | 20 | 98 | 3 | 103 | 233 | 4 | 0–14,400 | 211 | 4 | 1,901 | 121 |
+| ↳ Pruning and sparsity | 82 | 17 | 174 | 5 | 65 | 4,108 | 6 | <1–200,000 | 3,292 | 6 | 11,377 | 165 |
+| ↳ Token reduction and context compression | 100 | 12 | 273 | 10 | 88 | 160 | 8 | 0–9,510 | 174 | 8 | 1,485 | 215 |
+| ↳ Serving and systems | 72 | 5 | 364 | 101 | 67 | 131 | 8 | 0–4,121 | 147 | 8 | 1,467 | 217 |
+| **Agent Failure Attribution and Repair** | 28 | 1 | 70 | 70 | 27 | 75 | 5 | 0–500 | 75 | 5 | 1,307 | 143 |
+| ↳ Failure attribution | 15 | 0 | — | — | 15 | 7 | 0 | 0–43 | 7 | 0 | 190 | 0 |
+| ↳ Failure repair | 13 | 1 | 70 | 70 | 12 | 161 | 75 | 0–500 | 154 | 70 | 2,596 | 1,847 |
+| **Multi-Agent Communication and Debate Analysis** | 44 | 0 | — | — | 44 | 23 | 10 | 0–320 | 23 | 10 | 403 | 243 |
+| ↳ Multi-agent debate | 13 | 0 | — | — | 13 | 11 | 12 | 0–25 | 11 | 12 | 254 | 279 |
+| ↳ Communication, disclosure and collusion | 31 | 0 | — | — | 31 | 28 | 10 | 0–320 | 28 | 10 | 465 | 243 |
+| **Agent Self-Evolution and Search (frozen LLMs)** | 314 | 16 | 1,088 | 20 | 298 | 61 | 1 | 0–15,850 | 113 | 1 | 1,117 | 42 |
+| ↳ Harness and scaffold evolution | 62 | 5 | 195 | 28 | 57 | 63 | 0 | 0–1,344 | 73 | 0 | 807 | 0 |
+| ↳ Prompt and workflow optimization | 23 | 0 | — | — | 23 | 26 | 8 | 0–317 | 26 | 8 | 459 | 205 |
+| ↳ Skill and memory libraries | 130 | 1 | 21 | 21 | 129 | 40 | 4 | 0–1,205 | 39 | 4 | 534 | 123 |
+| ↳ LLM-driven program and algorithm search | 62 | 4 | 10 | 10 | 58 | 19 | 0 | 0–605 | 19 | 0 | 484 | 0 |
+| ↳ AI scientist and research agents | 37 | 6 | 2,730 | 22 | 31 | 246 | 2 | 0–15,850 | 649 | 3 | 5,156 | 97 |
+| **Multi-Agent System Design and Orchestration** | 85 | 7 | 91 | 17 | 78 | 81 | 5 | 0–1,205 | 82 | 5 | 1,021 | 143 |
+| ↳ Workflow and topology generation | 14 | 1 | 1 | 1 | 13 | 103 | 5 | 0–1,205 | 95 | 4 | 1,104 | 113 |
+| ↳ Routing and orchestration | 37 | 3 | 205 | 292 | 34 | 99 | 7 | 0–1,014 | 108 | 10 | 1,318 | 243 |
+| ↳ Collaboration protocols | 34 | 3 | 8 | 4 | 31 | 53 | 2 | 0–507 | 49 | 3 | 663 | 93 |
+| **Harness Learning and Harness–Model Co-Evolution** | 46 | 12 | 3,023 | 1,810 | 34 | 1,076 | 700 | 5–9,720 | 1,584 | 700 | 86,091 | 8,137 |
+| ↳ Learned harness and scaffold | 10 | 5 | 1,453 | 456 | 5 | 1,232 | 1,000 | 10–5,605 | 1,342 | 720 | 11,517 | 8,192 |
+| ↳ Harness–model co-evolution | 11 | 4 | 5,901 | 6,910 | 7 | 1,393 | 1,426 | 5–9,720 | 3,032 | 1,500 | 326,915 | 14,544 |
+| ↳ Skill learning with weight updates | 25 | 3 | 1,805 | 2,637 | 22 | 940 | 601 | 10–3,842 | 1,043 | 602 | 9,958 | 7,256 |
+| **Agent Reinforcement Learning** | 269 | 55 | 4,514 | 637 | 214 | 1,849 | 500 | 0–79,250 | 2,394 | 542 | 15,262 | 6,297 |
+| ↳ Search and deep-research agents | 34 | 6 | 6,501 | 2,824 | 28 | 1,411 | 900 | 249–26,729 | 2,310 | 900 | 16,543 | 9,854 |
+| ↳ Software engineering and coding agents | 37 | 11 | 7,886 | 2,688 | 26 | 7,907 | 2,868 | 24–79,250 | 7,901 | 2,736 | 41,830 | 24,785 |
+| ↳ Tool-use and function-calling agents | 35 | 8 | 855 | 563 | 27 | 1,153 | 350 | 20–7,925 | 1,085 | 350 | 9,553 | 5,312 |
+| ↳ GUI, web and computer-use agents | 17 | 4 | 2,255 | 2,062 | 13 | 2,170 | 1,014 | 48–12,680 | 2,190 | 1,500 | 15,977 | 10,795 |
+| ↳ Embodied, game and text-environment agents | 21 | 4 | 1,760 | 96 | 17 | 410 | 250 | 0–6,840 | 667 | 250 | 6,508 | 3,242 |
+| ↳ Agent memory and context management | 38 | 7 | 13,070 | 1,205 | 31 | 1,114 | 500 | 10–79,250 | 3,316 | 600 | 18,421 | 6,966 |
+| ↳ Agentic RL algorithms (credit assignment, rollouts, async) | 87 | 15 | 542 | 441 | 72 | 692 | 400 | 10–16,000 | 666 | 400 | 6,353 | 5,312 |
+| **Multi-Agent / Multi-Role Reinforcement Learning** | 26 | 5 | 1,004 | 831 | 21 | 493 | 295 | 14–2,300 | 591 | 340 | 6,353 | 4,226 |
+| ↳ Multi-role training of one policy | 7 | 1 | 180 | 180 | 6 | 205 | 194 | 42–450 | 201 | 188 | 2,217 | 1,897 |
+| ↳ Co-training of multiple agents | 14 | 1 | 1,980 | 1,980 | 13 | 666 | 400 | 14–2,300 | 760 | 425 | 8,149 | 5,648 |
+| ↳ Self-play and adversarial training | 5 | 3 | 953 | 831 | 2 | 230 | 230 | 209–1,522 | 664 | 507 | 7,115 | 6,354 |
+| **Preference Optimization and Unlearning** | 194 | 19 | 227 | 33 | 175 | 120 | 19 | 0–2,500 | 130 | 20 | 1,560 | 411 |
+| ↳ DPO and preference-optimization methods | 32 | 4 | 85 | 94 | 28 | 124 | 32 | 0–1,500 | 119 | 38 | 1,542 | 664 |
+| ↳ Reward modeling and RLHF | 59 | 4 | 554 | 452 | 55 | 171 | 60 | 0–1,350 | 197 | 75 | 2,412 | 974 |
+| ↳ Safety alignment fine-tuning | 38 | 5 | 341 | 10 | 33 | 109 | 15 | <1–1,217 | 140 | 14 | 1,735 | 319 |
+| ↳ Unlearning | 55 | 5 | 4 | 1 | 50 | 65 | 2 | 0–2,500 | 59 | 2 | 528 | 57 |
+| ↳ Alignment data selection and synthesis | 10 | 1 | 33 | 33 | 9 | 137 | 57 | 3–792 | 127 | 45 | 1,605 | 856 |
+| **On-Policy Distillation** | 253 | 45 | 3,456 | 121 | 208 | 243 | 92 | <1–126,597 | 815 | 95 | 5,041 | 1,613 |
+| ↳ On-policy distillation for reasoning | 75 | 12 | 418 | 84 | 63 | 253 | 90 | 4–1,969 | 280 | 90 | 3,402 | 1,639 |
+| ↳ Self-distillation | 72 | 13 | 156 | 89 | 59 | 153 | 80 | <1–1,522 | 153 | 80 | 2,130 | 1,558 |
+| ↳ Agent and tool-use distillation | 43 | 8 | 182 | 150 | 35 | 244 | 158 | 31–1,400 | 233 | 158 | 3,211 | 2,197 |
+| ↳ Multimodal distillation | 43 | 8 | 15,967 | 140 | 35 | 423 | 85 | 2–126,597 | 3,315 | 89 | 13,560 | 1,558 |
+| ↳ Off-policy and cross-architecture LLM distillation | 20 | 4 | 4,828 | 1,243 | 16 | 143 | 46 | 2–16,801 | 1,080 | 56 | 7,281 | 935 |
+| **Reinforcement Learning for Reasoning** | 223 | 34 | 3,126 | 640 | 189 | 526 | 250 | <1–43,112 | 922 | 273 | 13,477 | 3,713 |
+| ↳ RLVR algorithms (GRPO variants, advantages) | 82 | 14 | 1,623 | 248 | 68 | 566 | 250 | 3–8,640 | 747 | 250 | 9,748 | 3,713 |
+| ↳ Exploration and entropy | 20 | 2 | 866 | 866 | 18 | 562 | 310 | 57–1,953 | 592 | 398 | 44,247 | 4,560 |
+| ↳ Efficient reasoning (length, overthinking) | 19 | 1 | 960 | 960 | 18 | 527 | 230 | 40–5,000 | 550 | 230 | 5,312 | 3,368 |
+| ↳ Reward design and verifiers | 44 | 5 | 5,825 | 4,838 | 39 | 415 | 250 | 10–13,980 | 1,029 | 250 | 8,301 | 3,713 |
+| ↳ Data, curriculum and self-play | 29 | 7 | 944 | 732 | 22 | 692 | 340 | 11–5,389 | 753 | 400 | 18,702 | 4,798 |
+| ↳ RL analysis and scaling | 29 | 5 | 9,026 | 609 | 24 | 415 | 195 | <1–43,112 | 1,899 | 200 | 10,782 | 2,289 |
+| **Multimodal and Embodied Models** | 732 | 114 | 8,504 | 467 | 618 | 1,901 | 150 | 0–201,057 | 2,929 | 180 | 14,883 | 2,379 |
+| ↳ Multimodal reasoning | 102 | 19 | 765 | 238 | 83 | 575 | 120 | 1–15,000 | 610 | 128 | 4,957 | 1,814 |
+| ↳ Visual perception and grounding | 101 | 17 | 6,268 | 256 | 84 | 2,312 | 60 | 4–95,100 | 2,978 | 101 | 13,552 | 1,404 |
+| ↳ Video understanding | 95 | 9 | 1,787 | 400 | 86 | 233 | 60 | 4–12,781 | 380 | 60 | 3,612 | 1,068 |
+| ↳ Vision-language-action and robot models | 256 | 39 | 9,291 | 768 | 217 | 1,329 | 200 | <1–86,016 | 2,542 | 245 | 13,932 | 2,821 |
+| ↳ Embodied world models | 69 | 15 | 14,549 | 2,124 | 54 | 9,005 | 1,470 | 4–97,382 | 10,210 | 1,500 | 48,652 | 14,544 |
+| ↳ Speech and omni-modal models | 42 | 5 | 40,543 | 453 | 37 | 2,301 | 350 | 0–201,057 | 6,854 | 368 | 27,930 | 4,222 |
+| ↳ Spatial and 3D reasoning | 67 | 10 | 4,901 | 160 | 57 | 929 | 150 | 2–40,000 | 1,522 | 150 | 8,664 | 1,912 |
+| **Diffusion and Visual Generative Models** | 836 | 129 | 3,199 | 466 | 707 | 3,697 | 250 | 0–1,368,000 | 3,620 | 295 | 16,051 | 3,514 |
+| ↳ Image generation and editing | 224 | 34 | 2,546 | 464 | 190 | 1,004 | 100 | 0–35,328 | 1,238 | 150 | 8,515 | 1,912 |
+| ↳ Video generation | 162 | 25 | 3,601 | 1,677 | 137 | 12,407 | 900 | 0–1,368,000 | 11,048 | 900 | 36,554 | 9,854 |
+| ↳ Few-step distillation and acceleration | 130 | 29 | 485 | 203 | 101 | 654 | 89 | <1–14,582 | 616 | 102 | 5,462 | 1,606 |
+| ↳ Diffusion RL and alignment | 76 | 12 | 565 | 67 | 64 | 566 | 170 | 3–4,755 | 566 | 135 | 5,337 | 1,762 |
+| ↳ Tokenizers and autoencoders | 39 | 8 | 1,194 | 1,131 | 31 | 3,493 | 900 | 10–30,000 | 3,022 | 1,110 | 20,899 | 9,854 |
+| ↳ 3D and other generation | 140 | 15 | 10,594 | 723 | 125 | 1,840 | 120 | 0–126,800 | 2,778 | 150 | 14,115 | 1,896 |
+| ↳ Video world models | 65 | 6 | 7,800 | 778 | 59 | 4,796 | 800 | 2–43,653 | 5,073 | 800 | 25,887 | 9,009 |
+| **Continual Learning and Knowledge Distillation** | 121 | 15 | 403 | 10 | 106 | 77 | 8 | 0–4,422 | 118 | 8 | 1,256 | 176 |
+| ↳ Continual and class-incremental learning | 61 | 6 | 7 | 1 | 55 | 28 | 3 | 0–951 | 26 | 3 | 369 | 71 |
+| ↳ Vision knowledge distillation | 10 | 1 | 4,422 | 4,422 | 9 | 445 | 60 | <1–4,422 | 843 | 70 | 6,750 | 826 |
+| ↳ LLM continual learning | 50 | 8 | 197 | 21 | 42 | 62 | 18 | <1–1,426 | 84 | 18 | 1,239 | 412 |
+| **LLM Pretraining, Architecture and Scaling** | 389 | 53 | 11,792 | 209 | 336 | 6,158 | 150 | 0–1,458,200 | 6,925 | 150 | 24,244 | 2,380 |
+| ↳ Architectures (attention, SSM, MoE) | 134 | 17 | 3,215 | 197 | 117 | 1,792 | 300 | 0–84,639 | 1,972 | 300 | 12,241 | 3,736 |
+| ↳ Scaling laws | 26 | 2 | 225 | 225 | 24 | 4,611 | 200 | 0–95,100 | 4,273 | 200 | 14,877 | 3,132 |
+| ↳ Optimizers and training dynamics | 69 | 9 | 1,876 | 247 | 60 | 368 | 73 | 1–14,740 | 565 | 80 | 15,125 | 1,184 |
+| ↳ Pretraining data | 27 | 5 | 82,169 | 1,566 | 22 | 5,161 | 225 | 10–402,590 | 19,421 | 250 | 65,053 | 3,713 |
+| ↳ Diffusion language models | 92 | 16 | 8,821 | 168 | 76 | 20,821 | 100 | 0–1,458,200 | 18,734 | 100 | 47,583 | 1,659 |
+| ↳ Long context | 23 | 2 | 323 | 323 | 21 | 767 | 300 | <1–4,755 | 728 | 300 | 6,654 | 3,242 |
+| ↳ Tokenization | 13 | 1 | 69 | 69 | 12 | 1,209 | 7 | 0–14,131 | 1,121 | 10 | 5,158 | 243 |
+| ↳ Training systems and kernels (new) | 5 | 1 | 304 | 304 | 4 | 21 | 12 | 0–304 | 78 | 20 | 1,233 | 412 |
+| **LLM Fine-Tuning and Adaptation** | 186 | 28 | 504 | 12 | 158 | 114 | 13 | 0–7,101 | 173 | 13 | 1,636 | 322 |
+| ↳ Parameter-efficient fine-tuning | 54 | 4 | 231 | 5 | 50 | 19 | 10 | <1–913 | 35 | 10 | 559 | 243 |
+| ↳ Model merging | 34 | 5 | 359 | 12 | 29 | 13 | 2 | <1–1,747 | 64 | 2 | 620 | 71 |
+| ↳ Fine-tuning data selection | 32 | 4 | 13 | 8 | 28 | 136 | 25 | 0–1,217 | 120 | 22 | 1,551 | 450 |
+| ↳ SFT and instruction tuning | 45 | 8 | 223 | 10 | 37 | 334 | 30 | 1–6,400 | 314 | 30 | 2,685 | 492 |
+| ↳ Domain adaptation | 16 | 7 | 1,366 | 50 | 9 | 64 | 40 | <1–7,101 | 633 | 45 | 5,133 | 764 |
+| ↳ Knowledge and model editing (new) | 5 | 0 | — | — | 5 | 3 | 3 | 2–5 | 3 | 3 | 96 | 97 |
+| **Reasoning and Test-Time Methods (non-RL)** | 162 | 7 | 413 | 35 | 155 | 110 | 20 | 0–2,304 | 123 | 20 | 2,064 | 412 |
+| ↳ Test-time scaling and search | 76 | 2 | 381 | 381 | 74 | 136 | 17 | 0–1,902 | 142 | 17 | 2,715 | 396 |
+| ↳ Chain-of-thought analysis | 35 | 1 | 10 | 10 | 34 | 80 | 30 | 0–602 | 78 | 30 | 1,162 | 590 |
+| ↳ Verifiers and process reward models | 19 | 1 | 35 | 35 | 18 | 50 | 18 | 0–190 | 50 | 20 | 914 | 412 |
+| ↳ Latent reasoning | 32 | 3 | 695 | 212 | 29 | 116 | 32 | <1–2,304 | 170 | 33 | 2,186 | 664 |
+| **Retrieval, RAG and LLM Applications** | 228 | 15 | 1,110 | 102 | 213 | 189 | 5 | 0–7,304 | 250 | 5 | 2,598 | 143 |
+| ↳ Retrieval and embeddings | 91 | 10 | 628 | 92 | 81 | 305 | 5 | 0–7,304 | 340 | 8 | 3,873 | 205 |
+| ↳ Retrieval-augmented generation | 60 | 2 | 54 | 54 | 58 | 53 | 5 | 0–783 | 53 | 5 | 754 | 143 |
+| ↳ Code applications | 34 | 3 | 3,417 | 4,907 | 31 | 330 | 0 | 0–4,945 | 603 | 0 | 4,838 | 0 |
+| ↳ Domain applications | 43 | 0 | — | — | 43 | 52 | 5 | 0–493 | 52 | 5 | 699 | 123 |
+| **Safety, Security, Privacy and Fairness** | 631 | 34 | 80 | 7 | 597 | 23 | 4 | 0–1,268 | 26 | 4 | 492 | 121 |
+| ↳ Jailbreaks and attacks | 121 | 6 | 119 | 65 | 115 | 42 | 5 | 0–1,268 | 46 | 6 | 793 | 165 |
+| ↳ Defenses and guardrails | 135 | 9 | 44 | 3 | 126 | 22 | 3 | 0–288 | 24 | 3 | 431 | 102 |
+| ↳ Privacy | 107 | 7 | 32 | 6 | 100 | 24 | 3 | 0–648 | 24 | 4 | 565 | 121 |
+| ↳ Watermarking and provenance | 103 | 6 | 154 | 59 | 97 | 28 | 8 | 0–832 | 35 | 8 | 516 | 205 |
+| ↳ Fairness and bias | 42 | 3 | 3 | <1 | 39 | 12 | 2 | 0–158 | 11 | 2 | 195 | 57 |
+| ↳ Federated learning | 72 | 1 | <1 | <1 | 71 | 4 | 2 | 0–127 | 4 | 2 | 310 | 40 |
+| ↳ Robustness | 48 | 1 | 464 | 464 | 47 | 9 | 3 | 0–464 | 18 | 3 | 240 | 80 |
+| ↳ AI alignment, control and agent safety (new) | 3 | 1 | 10 | 10 | 2 | 0 | 0 | 0–10 | 3 | 0 | 103 | 0 |
+| **Computer Vision and 3D** | 543 | 54 | 481 | 23 | 489 | 239 | 15 | 0–25,920 | 263 | 15 | 2,265 | 284 |
+| ↳ Detection and segmentation | 104 | 6 | 95 | 51 | 98 | 74 | 10 | 0–3,300 | 75 | 10 | 736 | 209 |
+| ↳ 3D reconstruction and rendering | 233 | 32 | 476 | 5 | 201 | 469 | 40 | 0–25,920 | 470 | 38 | 3,769 | 492 |
+| ↳ Recognition and classification | 68 | 2 | 46 | 46 | 66 | 53 | 8 | 0–697 | 53 | 8 | 668 | 168 |
+| ↳ Video understanding (non-LLM) | 39 | 4 | 155 | 148 | 35 | 84 | 16 | <1–1,044 | 91 | 25 | 1,110 | 420 |
+| ↳ Low-level vision | 96 | 10 | 943 | 26 | 86 | 101 | 38 | <1–6,300 | 188 | 36 | 1,907 | 591 |
+| ↳ Human motion and pose (new) | 3 | 0 | — | — | 3 | 83 | 40 | 10–200 | 83 | 40 | 1,096 | 698 |
+| **Representation and Self-Supervised Learning** | 200 | 18 | 231 | 18 | 182 | 5,180 | 5 | 0–864,000 | 4,735 | 5 | 14,110 | 149 |
+| ↳ Visual self-supervised learning | 60 | 6 | 665 | 238 | 54 | 16,631 | 45 | <1–864,000 | 15,034 | 62 | 42,033 | 1,068 |
+| ↳ Contrastive and multimodal representations | 74 | 6 | 16 | 6 | 68 | 644 | 3 | 0–15,000 | 593 | 3 | 3,834 | 97 |
+| ↳ Transfer and meta-learning | 60 | 5 | 15 | 1 | 55 | 16 | 2 | <1–200 | 16 | 2 | 263 | 50 |
+| ↳ Dimensionality reduction and manifold learning (new) | 3 | 0 | — | — | 3 | <1 | <1 | <1 | <1 | <1 | 7 | 9 |
+| ↳ Disentangled and identifiable representations (new) | 3 | 1 | 1 | 1 | 2 | 2 | 2 | 1–2 | 1 | 2 | 194 | 40 |
+| **Reinforcement Learning (non-LLM)** | 440 | 36 | 71 | 5 | 404 | 13 | 3 | 0–2,251 | 18 | 3 | 271 | 68 |
+| ↳ Offline RL | 64 | 7 | 13 | 5 | 57 | 5 | 2 | 0–127 | 6 | 2 | 129 | 60 |
+| ↳ Model-based RL and world models | 73 | 6 | 68 | 7 | 67 | 12 | 8 | 0–241 | 17 | 8 | 317 | 158 |
+| ↳ Online RL and policy optimization | 158 | 15 | 38 | 8 | 143 | 22 | 3 | 0–2,251 | 24 | 3 | 299 | 68 |
+| ↳ Multi-agent RL | 63 | 4 | 364 | 6 | 59 | 14 | 5 | 0–1,440 | 36 | 5 | 571 | 114 |
+| ↳ Bandits and exploration | 82 | 4 | 12 | <1 | 78 | 2 | 0 | 0–48 | 3 | 0 | 56 | 0 |
+| **Robot Learning and Autonomous Driving** | 258 | 42 | 317 | 34 | 216 | 121 | 25 | 0–2,765 | 153 | 25 | 1,630 | 488 |
+| ↳ Manipulation policies | 129 | 24 | 76 | 26 | 105 | 88 | 20 | <1–1,300 | 85 | 20 | 1,112 | 388 |
+| ↳ Locomotion and humanoids | 20 | 4 | 81 | 34 | 16 | 34 | 16 | 2–254 | 43 | 19 | 779 | 352 |
+| ↳ Autonomous driving | 56 | 8 | 1,092 | 642 | 48 | 303 | 110 | 2–2,765 | 416 | 150 | 3,740 | 1,868 |
+| ↳ Navigation and planning | 53 | 6 | 409 | 163 | 47 | 40 | 11 | 0–1,420 | 82 | 11 | 983 | 209 |
+| **AI for Science and Medicine** | 657 | 82 | 4,890 | 87 | 575 | 247 | 20 | 0–193,370 | 827 | 20 | 4,393 | 412 |
+| ↳ Molecules, chemistry and materials | 135 | 30 | 2,080 | 92 | 105 | 78 | 20 | 0–26,184 | 523 | 25 | 3,839 | 488 |
+| ↳ Proteins, biology and omics | 175 | 19 | 6,851 | 63 | 156 | 597 | 20 | 0–98,640 | 1,276 | 28 | 6,976 | 561 |
+| ↳ Physics, PDEs and weather | 204 | 22 | 9,087 | 50 | 182 | 128 | 11 | 0–193,370 | 1,094 | 14 | 4,303 | 366 |
+| ↳ Medicine and healthcare | 143 | 11 | 772 | 507 | 132 | 133 | 20 | <1–5,142 | 182 | 25 | 1,885 | 420 |
+| **Time Series and Spatio-Temporal Learning** | 207 | 16 | 76 | 11 | 191 | 41 | 1 | 0–1,478 | 44 | 2 | 479 | 49 |
+| ↳ Forecasting | 100 | 6 | 113 | 4 | 94 | 18 | <1 | 0–1,478 | 24 | <1 | 146 | 24 |
+| ↳ Anomaly detection | 20 | 2 | 25 | 25 | 18 | <1 | <1 | <1–50 | 3 | <1 | 66 | 21 |
+| ↳ Spatio-temporal and traffic | 25 | 4 | 76 | 9 | 21 | 56 | 2 | 0–919 | 59 | 3 | 800 | 83 |
+| ↳ Time-series foundation models | 45 | 4 | 44 | 20 | 41 | 118 | 15 | 1–1,426 | 111 | 15 | 1,336 | 331 |
+| ↳ Sequence model architectures (new) | 3 | 0 | — | — | 3 | 2 | 3 | <1–3 | 2 | 3 | 65 | 97 |
+| ↳ Time-series classification, representation and generation (new) | 14 | 0 | — | — | 14 | 11 | 1 | <1–127 | 11 | 1 | 207 | 49 |
+| **Graph Learning and Geometric Deep Learning** | 178 | 13 | 39 | 2 | 165 | 6 | 1 | 0–198 | 9 | 1 | 155 | 30 |
+| ↳ Graph neural networks | 134 | 7 | 56 | 3 | 127 | 4 | <1 | 0–198 | 6 | <1 | 119 | 24 |
+| ↳ Graph generation | 12 | 0 | — | — | 12 | 32 | 10 | <1–120 | 32 | 10 | 494 | 201 |
+| ↳ Geometric and equivariant learning | 32 | 6 | 19 | <1 | 26 | 7 | 1 | 0–81 | 10 | 1 | 177 | 35 |
+| **Learning Theory and Optimization** | 585 | 18 | 23 | 4 | 567 | 8 | 0 | 0–3,170 | 9 | 0 | 124 | 0 |
+| ↳ Optimization algorithms | 220 | 6 | 17 | 7 | 214 | 3 | 0 | 0–190 | 3 | <1 | 69 | 2 |
+| ↳ Generalization and learning theory | 283 | 8 | 34 | <1 | 275 | 13 | 0 | 0–3,170 | 14 | 0 | 141 | 0 |
+| ↳ Training dynamics | 82 | 4 | 11 | 8 | 78 | 6 | <1 | 0–317 | 6 | <1 | 211 | 10 |
+| **Probabilistic Methods and Uncertainty** | 311 | 24 | 353 | 5 | 287 | 20 | <1 | 0–6,086 | 46 | <1 | 632 | 30 |
+| ↳ Bayesian inference and sampling | 103 | 9 | 116 | 9 | 94 | 19 | 1 | 0–1,300 | 27 | 1 | 391 | 42 |
+| ↳ Uncertainty, calibration and conformal prediction | 138 | 8 | 17 | <1 | 130 | 7 | <1 | 0–300 | 8 | <1 | 481 | 22 |
+| ↳ Probabilistic generative models | 70 | 7 | 1,043 | 7 | 63 | 48 | 2 | 0–6,086 | 147 | 2 | 1,286 | 54 |
+| **Audio, Speech and Music** | 69 | 3 | 11,654 | 54 | 66 | 3,119 | 175 | 1–145,820 | 3,490 | 150 | 16,015 | 1,912 |
+| ↳ Speech | 27 | 0 | — | — | 27 | 604 | 60 | 5–7,608 | 604 | 60 | 5,073 | 951 |
+| ↳ Music | 17 | 3 | 11,654 | 54 | 14 | 11,067 | 175 | 2–145,820 | 11,170 | 150 | 41,642 | 1,912 |
+| ↳ Audio generation and codecs | 25 | 0 | — | — | 25 | 1,384 | 400 | 1–14,515 | 1,384 | 400 | 10,407 | 5,312 |
+| **Other Applications** | 469 | 36 | 2,409 | 23 | 433 | 57 | 2 | 0–72,000 | 237 | 3 | 1,552 | 71 |
+| ↳ Tabular data | 62 | 11 | 1,160 | 144 | 51 | 152 | 1 | 0–6,000 | 331 | 1 | 2,985 | 48 |
+| ↳ Recommendation | 43 | 1 | 72,000 | 72,000 | 42 | 226 | 4 | 0–72,000 | 1,895 | 4 | 9,510 | 104 |
+| ↳ Neuroscience and cognition | 162 | 14 | 62 | 15 | 148 | 34 | 5 | 0–919 | 36 | 5 | 515 | 143 |
+| ↳ Other | 163 | 9 | 122 | 17 | 154 | 10 | 2 | 0–516 | 16 | 2 | 245 | 50 |
+| ↳ Clustering (new) | 14 | 1 | 24 | 24 | 13 | 1 | <1 | 0–24 | 3 | <1 | 52 | 12 |
+| ↳ Combinatorial and black-box optimization (new) | 17 | 0 | — | — | 17 | 21 | 6 | 0–240 | 21 | 6 | 310 | 141 |
+| ↳ Game theory and mechanism design (new) | 3 | 0 | — | — | 3 | <1 | 0 | 0–<1 | <1 | 0 | 6 | 0 |
+| ↳ Spiking and neuromorphic networks (new) | 5 | 0 | — | — | 5 | 75 | 60 | 7–200 | 75 | 60 | 945 | 951 |
 
 ## 二、已调查论文明细（审稿披露子集 · 1,312 篇）
 
@@ -541,7 +559,7 @@
 - **换算系数（× A100）：** RTX 3090 0.23 · L20 0.38 · L4 0.39 · V100 / A10 0.4 · RTX 8000 0.42 · H20 0.47 · A40 0.48 · A6000 0.5 · RTX 4090 / A30 0.53 · L40 / RTX 6000 Ada / MI210 0.58 · RTX 5090 0.67 · TPU v5e 0.63 · TPU v4 0.88 · A100 / A800 / Ascend 910B 1.0 · L40S 1.16 · MI250 1.23 · TPU v5p 1.47 · RTX PRO 6000 1.6 · TPU v6e 2.95 · H100 / H800 / H200 / GH200 3.17 · MI300X 4.19 · B200 / GB200 / B300 / GB300 7.2。实际加速比通常低于峰值倍率（H100 实际约 2–3× A100），且 LLM 推理与 RL rollout 等访存受限任务更接近 1:1，因此 H20 在重 rollout 任务中会被低估；A100 等效数值应视为近似参考。
 - **论文覆盖范围：** 扫描了 acceptodds.com 上全部 33,171 篇未撤稿 ICLR 2027 投稿；审稿意见或作者回复提及 GPU 耗时即纳入第 1 节（约 10%），其余未讨论算力的录用论文纳入第 1b 节全量估算。前 17 个方向来自初筛，第 18–33 个方向为全量扫描新增。
 - **仅含录用论文：** 仅列出 ICLR 2027 官方录用论文（2026 年 12 月 16 日最终决定，按 OpenReview forum ID 匹配录用名单）。审稿初筛的 3,057 篇 ICLR 投稿中共有 1,312 篇录用。
-- **全量覆盖（第 1b 节）：** 未讨论算力的 9,564 篇录用论文由 LLM 智能体仅根据标题、摘要、关键词与 OpenReview 主领域，对照各细分方向已报告数值的四分位数进行估算；估算为猜测 GPU 型号上的原始卡时并按相同 A100 系数折算，整篇总卡时沿用第一节幂律公式。智能体为未归入现有细分方向的论文新提出的细分方向按主题合并，保留至少包含 3 篇论文的类别（标注 `(new)`），其余归入最相近的现有细分方向。
+- **全量覆盖（第 1b 部分）：** 审稿中未讨论算力的录用论文按标题与摘要匹配至 arXiv，共读取了 4,632 篇全文。直接报告的数值沿用与审稿筛选相同的规则并附原文逐字引用；缺失数值沿用与审稿筛选相同的分级：T0（无 GPU）、T1（部分耗时按比例放大）、T2（报告硬件 × 典型时长）、T3（与最相似的已报告算力论文类比）。GPU 换算系数与整篇总算力幂律公式均与第一部分一致。大方向与细分方向依据标题与摘要归类，新增细分方向在包含至少 3 篇论文时保留。
 - **大数值说明：** 包含大规模预训练或视频模型运行（最高达数十万卡时）的方向，其平均数远高于中位数；中位数更能反映典型论文的算力开销。
 - **一致性说明：** 前 480 篇论文经逐篇人工核对；后续论文按相同规则分批分类与提取，并对存疑及超大数值进行了抽查。后批次中的单篇数值确定性略低于前批次。
 - **细分方向（Sub-areas）：** 每个研究方向细分为 2–7 个细分方向（共 145 个）；每篇论文根据标题与摘要归入其中一个细分方向。
