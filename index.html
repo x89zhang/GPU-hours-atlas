@@ -199,7 +199,14 @@
   .cat-chip .chip-cnt { font-size: 11px; padding: 1px 6px; border-radius: 999px; background: rgba(15,23,42,.08); }
   .cat-chip.active .chip-cnt { background: rgba(255,255,255,.24); color: #fff; }
   .as-note { margin-top: 4px; font-size: 11.8px; color: #5b21b6; background: #f5f3ff; border-left: 3px solid #7c3aed; padding: 4px 8px; border-radius: 4px; }
+  .fp-card { margin-bottom: 16px; border: 1px solid #c7d2fe; background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow-sm); overflow: hidden; }
+  .fp-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 14px; background: #eef2ff; border-bottom: 1px solid #c7d2fe; font-size: 13px; }
+  .fp-head-left { font-weight: 700; color: #312e81; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .fp-head-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .fp-toggle { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; color: #312e81; cursor: pointer; user-select: none; background: #fff; padding: 4px 10px; border-radius: 999px; border: 1px solid #c7d2fe; }
+  .fp-sub-badge { display: inline-block; margin-left: 6px; padding: 1px 6px; border-radius: 999px; font-size: 11px; background: #ede9fe; color: #5b21b6; font-weight: 600; }
 </style>
+<script defer src="./all_papers.js"></script>
 </head>
 <body>
 
@@ -239,6 +246,32 @@
       <button class="btn-ghost" id="full-expand-all"></button>
       <button class="btn-ghost" id="full-reset"></button>
       <span class="meta-hint" id="t-full-hint"></span>
+    </div>
+    <div class="fp-card" id="full-paper-results" style="display:none">
+      <div class="fp-head">
+        <div class="fp-head-left" id="fp-title"></div>
+        <div class="fp-head-right">
+          <label class="fp-toggle"><input type="checkbox" id="fp-only-gpu" /> <span id="fp-only-gpu-lbl"></span></label>
+          <span id="fp-pager-info" style="font-size:12px;color:#475569"></span>
+          <button class="btn-ghost" id="fp-prev" style="padding:4px 10px;font-size:12px"></button>
+          <button class="btn-ghost" id="fp-next" style="padding:4px 10px;font-size:12px"></button>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table id="fp-table">
+          <thead>
+            <tr>
+              <th class="num">#</th>
+              <th id="fpth-title"></th>
+              <th id="fpth-area"></th>
+              <th class="num" id="fpth-1r"></th>
+              <th class="num" id="fpth-wp"></th>
+              <th id="fpth-kw"></th>
+            </tr>
+          </thead>
+          <tbody id="fp-tbody"></tbody>
+        </table>
+      </div>
     </div>
     <div class="card">
       <div class="table-wrap">
@@ -459,7 +492,12 @@ const I18N = {
     asthCat: "安全分类", asthTitle: "论文（OpenReview / PDF）", asthParea: "Primary Area", asth1r: "单次 A100-h", asthWp: "整篇 A100-h", asthKw: "关键词 / 算力备注",
     asHint: (n, tot) => `当前显示 ${n} / ${tot} 篇`, asEmpty: "没有符合筛选条件的 Agent 安全论文", asAllChip: "全部",
     fullBanner: r => `<div><strong>全会汇总（全部 10,876 篇录用论文 · 全文高精度口径）：</strong>共 <strong>${r.exact_n.toLocaleString()} 篇精确报告</strong>（审稿 578 + arXiv 全文新读 525）+ <strong>${r.est_n.toLocaleString()} 篇估算</strong>（共精读 4,632 篇 arXiv 全文，按统一 T0–T3 分级校准）</div><div class="banner-pills"><span class="banner-pill">单次中位数 ${r.med_str} h · 均数 ${r.mean_str} h</span><span class="banner-pill rose">整篇中位数 ${r.tot_med_str} h · 均数 ${r.tot_mean_str} h</span></div>`,
-    fullSearch: "搜索 33 个大方向或 163 个细分方向…",
+    fullSearch: "搜索 33 个大方向、163 个细分方向，或全部 10,876 篇录用论文（标题 / 关键词 / 编号）…",
+    fpTitle: (n, tot) => `全量录用论文命中 ${n.toLocaleString()} / ${tot.toLocaleString()} 篇`,
+    fpLoading: "正在加载 10,876 篇全量论文索引…",
+    fpOnlyGpu: "仅看含单篇 GPU 卡时（1,312）",
+    fpthTitle: "论文（OpenReview / PDF）", fpthArea: "Primary Area / Atlas 分类", fpth1r: "单次 A100-h", fpthWp: "整篇 A100-h", fpthKw: "关键词 / 算力说明",
+    fpEmpty: "全量 10,876 篇录用论文中未找到匹配结果",
     scrSearch: "搜索 33 个大方向或 153 个细分方向…",
     viewTree: "层级视图（33 大方向）", viewFlatFull: "平铺排序（163 细分方向）", viewFlatScr: "平铺排序（153 细分方向）",
     expandAll: "全部展开", collapseAll: "全部折叠", resetSort: "重置排序",
@@ -519,7 +557,12 @@ const I18N = {
     asthCat: "Category", asthTitle: "Paper (OpenReview / PDF)", asthParea: "Primary Area", asth1r: "1-Run A100-h", asthWp: "Whole-Paper A100-h", asthKw: "Keywords / Compute Notes",
     asHint: (n, tot) => `Showing ${n} / ${tot} papers`, asEmpty: "No matching Agent Safety papers", asAllChip: "All",
     fullBanner: r => `<div><strong>All 10,876 Accepted ICLR 2027 Papers (Full-Text Upgraded):</strong> <strong>${r.exact_n.toLocaleString()} exact</strong> (578 review-screened + 525 newly read from arXiv full text) + <strong>${r.est_n.toLocaleString()} estimated</strong> (4,632 arXiv full texts read; uniform T0–T3 tiers)</div><div class="banner-pills"><span class="banner-pill">1-Run Median ${r.med_str} h · Mean ${r.mean_str} h</span><span class="banner-pill rose">Whole-Paper Median ${r.tot_med_str} h · Mean ${r.tot_mean_str} h</span></div>`,
-    fullSearch: "Search 33 areas or 163 sub-areas…",
+    fullSearch: "Search 33 areas, 163 sub-areas, or all 10,876 accepted papers (title / keywords / #)…",
+    fpTitle: (n, tot) => `Matched Accepted Papers: ${n.toLocaleString()} / ${tot.toLocaleString()}`,
+    fpLoading: "Loading 10,876-paper index…",
+    fpOnlyGpu: "With per-paper GPU-h only (1,312)",
+    fpthTitle: "Paper (OpenReview / PDF)", fpthArea: "Primary Area / Atlas Area", fpth1r: "1-Run A100-h", fpthWp: "Whole-Paper A100-h", fpthKw: "Keywords / Compute Notes",
+    fpEmpty: "No matching papers across all 10,876 accepted papers",
     scrSearch: "Search 33 areas or 153 sub-areas…",
     viewTree: "Tree (33 Areas)", viewFlatFull: "Flat Sort (163 Sub-areas)", viewFlatScr: "Flat Sort (153 Sub-areas)",
     expandAll: "Expand All", collapseAll: "Collapse All", resetSort: "Reset sort",
@@ -576,7 +619,7 @@ let activeTab = "full";
 let fullView = "tree", scrView = "tree";
 let fullExpanded = new Set(), scrExpanded = new Set();
 let fullSort = { key: null, dir: 1 }, scrSort = { key: null, dir: 1 }, paperSort = { key: null, dir: 1 }, asSort = { key: null, dir: 1 };
-let paperPage = 1;
+let paperPage = 1, fpPage = 1;
 let compareMode = "one_vs_tot";
 let charts = { bubble: null, hist: null, compare: null };
 
@@ -611,6 +654,8 @@ function applyStaticLabels() {
     "t-tab-full": L.tabFull, "t-tab-scr": L.tabScr, "t-tab-papers": L.tabPapers, "t-tab-as": L.tabAs, "t-tab-analysis": L.tabAnalysis, "t-tab-rules": L.tabRules,
     "as-reset": L.paperReset,
     "asth-cat": L.asthCat, "asth-title": L.asthTitle, "asth-parea": L.asthParea, "asth-1r": L.asth1r, "asth-wp": L.asthWp, "asth-kw": L.asthKw,
+    "fp-only-gpu-lbl": L.fpOnlyGpu, "fp-prev": L.prev, "fp-next": L.next,
+    "fpth-title": L.fpthTitle, "fpth-area": L.fpthArea, "fpth-1r": L.fpth1r, "fpth-wp": L.fpthWp, "fpth-kw": L.fpthKw,
     "btn-fview-tree": L.viewTree, "btn-fview-flat": L.viewFlatFull,
     "full-expand-all": fullExpanded.size === DATA.full_areas.length ? L.collapseAll : L.expandAll,
     "full-reset": L.resetSort, "t-full-hint": L.fullHint,
@@ -828,11 +873,92 @@ document.querySelectorAll("#full-table thead tr.sort-row th").forEach(th => th.a
   updateSortHeaders("#full-table thead tr.sort-row th", fullSort);
   renderFull();
 }));
-document.getElementById("full-search").addEventListener("input", renderFull);
+document.getElementById("full-search").addEventListener("input", () => { fpPage = 1; renderFull(); renderFullPaperSearch(); });
 document.getElementById("full-reset").addEventListener("click", () => {
-  fullSort = { key: null, dir: 1 }; document.getElementById("full-search").value = "";
-  updateSortHeaders("#full-table thead tr.sort-row th", fullSort); renderFull();
+  fullSort = { key: null, dir: 1 }; fpPage = 1; document.getElementById("full-search").value = "";
+  document.getElementById("fp-only-gpu").checked = false;
+  updateSortHeaders("#full-table thead tr.sort-row th", fullSort); renderFull(); renderFullPaperSearch();
 });
+
+function renderFullPaperSearch() {
+  const box = document.getElementById("full-paper-results");
+  const q = document.getElementById("full-search").value.trim().toLowerCase();
+  if (!q) { box.style.display = "none"; return; }
+  box.style.display = "";
+  const L = t();
+  const tbody = document.getElementById("fp-tbody");
+  if (!window.ALL_PAPERS) {
+    document.getElementById("fp-title").textContent = L.fpLoading;
+    document.getElementById("fp-pager-info").textContent = "";
+    tbody.innerHTML = `<tr><td colspan="6" class="empty-state">${L.fpLoading}</td></tr>`;
+    return;
+  }
+  const onlyGpu = document.getElementById("fp-only-gpu").checked;
+  const terms = q.split(/\s+/).filter(Boolean);
+  const pareas = window.ALL_PAPERS.pareas;
+  const allRows = window.ALL_PAPERS.rows;
+  const noteIdx = LANG === "zh" ? 11 : 10;
+  const hits = [];
+  for (let i = 0; i < allRows.length; i++) {
+    const r = allRows[i];
+    if (onlyGpu && r[5] < 0) continue;
+    let hay = `${r[0]} ${r[1]} ${r[2]} ${pareas[r[3]]} ${r[4]}`;
+    if (r[5] >= 0) {
+      const sp = DATA.papers[r[5]];
+      hay += ` ${DATA.scr_areas[sp[0]].area} ${DATA.scr_subs[sp[1]].sub} ${sp[9]} ${sp[noteIdx]}`;
+    }
+    const hayLow = hay.toLowerCase();
+    let ok = true;
+    for (let j = 0; j < terms.length; j++) { if (!hayLow.includes(terms[j])) { ok = false; break; } }
+    if (ok) hits.push(r);
+  }
+  // Sort: papers with GPU-h first, then by submission number
+  hits.sort((a, b) => (b[5] >= 0 ? 1 : 0) - (a[5] >= 0 ? 1 : 0) || a[0] - b[0]);
+
+  const pageSize = 25;
+  const totalPages = Math.max(1, Math.ceil(hits.length / pageSize));
+  if (fpPage > totalPages) fpPage = totalPages;
+  const start = (fpPage - 1) * pageSize;
+  const slice = hits.slice(start, start + pageSize);
+
+  document.getElementById("fp-title").textContent = L.fpTitle(hits.length, allRows.length);
+  document.getElementById("fp-pager-info").textContent = hits.length ? L.pagerInfo(fpPage, totalPages, start + 1, start + slice.length) : "0";
+  document.getElementById("fp-prev").disabled = fpPage <= 1;
+  document.getElementById("fp-next").disabled = fpPage >= totalPages;
+
+  if (!slice.length) {
+    tbody.innerHTML = `<tr><td colspan="6" class="empty-state">${L.fpEmpty}</td></tr>`;
+    return;
+  }
+  tbody.innerHTML = slice.map(r => {
+    const forumUrl = `https://openreview.net/forum?id=${encodeURIComponent(r[1])}`;
+    const pdfUrl = `https://openreview.net/pdf?id=${encodeURIComponent(r[1])}`;
+    let areaCell = esc(pareas[r[3]]);
+    let v1r = `<span style="color:#94a3b8">—</span>`;
+    let vwp = `<span style="color:#94a3b8">—</span>`;
+    let extraNote = "";
+    if (r[5] >= 0) {
+      const sp = DATA.papers[r[5]];
+      areaCell += `<div style="margin-top:3px"><span class="fp-sub-badge">${esc(DATA.scr_areas[sp[0]].area)} › ${esc(DATA.scr_subs[sp[1]].sub)}</span></div>`;
+      v1r = sp[4] ? `<span style="font-weight:700;color:#5b21b6">${esc(sp[6])}</span>` : `<span class="gpu-est-val">${esc(sp[6])}</span>`;
+      vwp = `<span style="font-weight:700;color:#9f1239">${esc(sp[14])}</span>`;
+      const badge = sp[4] ? L.badgeInc : L.badgeEst;
+      extraNote = `<div class="as-note">${badge} · ${esc(sp[9])} · ${esc(sp[noteIdx])}</div>`;
+    }
+    return `<tr>
+      <td class="num" style="color:var(--ink-secondary)">${r[0]}</td>
+      <td><a class="paper-title" href="${forumUrl}" target="_blank" rel="noopener">${esc(r[2])}</a><a class="extra-link" href="${pdfUrl}" target="_blank" rel="noopener">PDF</a></td>
+      <td style="font-size:12px;color:var(--ink-secondary);max-width:240px">${areaCell}</td>
+      <td class="num">${v1r}</td>
+      <td class="num">${vwp}</td>
+      <td class="note-text">${esc(r[4])}${extraNote}</td>
+    </tr>`;
+  }).join("");
+}
+window.onAllPapersLoaded = () => { if (document.getElementById("full-search").value.trim()) renderFullPaperSearch(); };
+document.getElementById("fp-only-gpu").addEventListener("change", () => { fpPage = 1; renderFullPaperSearch(); });
+document.getElementById("fp-prev").addEventListener("click", () => { fpPage = Math.max(1, fpPage - 1); renderFullPaperSearch(); });
+document.getElementById("fp-next").addEventListener("click", () => { fpPage += 1; renderFullPaperSearch(); });
 
 // --- TAB 2: SCREENED SUBSET TABLE ---
 function renderScrCells(r, stageText) {
@@ -1219,6 +1345,7 @@ function renderRules() {
 function renderAll() {
   applyStaticLabels();
   renderFull();
+  renderFullPaperSearch();
   renderScreened();
   renderPapers();
   renderAgentSafety();
